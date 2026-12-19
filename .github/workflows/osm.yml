@@ -1,0 +1,42 @@
+name: OSMからスナックを集める（Geofabrik）
+
+on:
+  push:
+    paths: [scripts/osm_snack.py, .github/workflows/osm.yml]
+  schedule:
+    - cron: "20 17 1 * *"   # 毎月1日 2:20（日本時間）に取り直す
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        region: [kanto, chubu, hokkaido, tohoku, kansai, chugoku, shikoku, kyushu]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+      - name: 抜き出す
+        run: python3 scripts/osm_snack.py ${{ matrix.region }}
+      - name: 保存
+        run: bash scripts/save.sh "OSMのスナック（${{ matrix.region }}）" data/raw/osm/r-${{ matrix.region }}.json.gz
+  merge:
+    needs: osm
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: git pull origin "${GITHUB_REF_NAME}"
+      - name: まとめる
+        run: python3 scripts/merge.py
+      - name: 住所（市区町村）を補う
+        run: python3 scripts/addr.py
+      - name: 保存
+        run: bash scripts/save.sh "スナック一覧をまとめ直す" data/spots.json data/addr.json data/muni.json
