@@ -146,3 +146,80 @@ GLOSSARY = [
  ("Okaikei / Okanjō", "お会計／お勘定", "The bill."),
  ("Shime", "締め", "The last thing you eat or drink of the night — very often ramen."),
 ]
+
+# Inbound hub city guides. center/radius pick the bars listed on each page.
+CITIES = [
+{"slug": "kawaguchiko", "name": "Kawaguchiko & Fujiyoshida", "icon": "🗻", "center": (35.4983, 138.7690), "radius": 9000, "pref": 19,
+ "lead": "Mt Fuji by day, a tiny counter and a mic by night. How to find a snack bar around Lake Kawaguchi — and the old lanes of Fujiyoshida.",
+ "districts": [("Around Kawaguchiko Station", 35.4983, 138.7690), ("Funatsu lakeside (hotel strip)", 35.5040, 138.7640),
+               ("Fujiyoshida Nishiura lanes", 35.4875, 138.8020), ("Shimoyoshida / Gekkoji", 35.4900, 138.7990)],
+ "html": """
+<p>Kawaguchiko is a resort town on the north shore of Lake Kawaguchi, at the foot of Mt Fuji. Its nightlife is small, and that is exactly why the snack bars here matter: after the day-trippers go home, they are where the hotel staff, the boat operators and the farmers end their day.</p>
+<h2>Where to look</h2>
+<ul><li><b>Around Kawaguchiko Station</b> — a handful of bars within a few minutes' walk. Easy to reach, easy to get back to your hotel.</li>
+<li><b>Funatsu lakeside</b> — the hotel strip along the lake. Some bars sit between the inns.</li>
+<li><b>Fujiyoshida, Nishiura</b> — the neighbouring town has an old drinking quarter of narrow lanes near Gekkoji and Shimoyoshida stations, grown in the days when the town was busy with textile trade. Retro signboards, Showa-era atmosphere, very local.</li></ul>
+<h2>Things nobody tells you</h2>
+<ul><li><b>Nights end early.</b> Buses and trains around the lake stop running early in the evening. Check the last train before you sit down.</li>
+<li><b>Taxis are few.</b> Ask the Mama to call one — “<i>Takushī o yonde moraemasu ka?</i>” Most bars have a number they trust.</li>
+<li><b>Roads are dark.</b> Use the 🚶 Walk there button on each bar, and the Nearby list for the closest convenience store and hotel.</li>
+<li><b>Fuji talk works.</b> Locals have climbed it, photographed it, and lived under it. Ask about their favourite view.</li></ul>"""},
+
+{"slug": "kyoto", "name": "Kyoto", "icon": "⛩", "center": (35.0037, 135.7690), "radius": 5000, "pref": 26,
+ "lead": "Gion's closed doors, Kiyamachi's neon, and the neighbourhood counters tourists never find.",
+ "districts": [("Gion", 35.0037, 135.7752), ("Pontocho", 35.0052, 135.7710), ("Kiyamachi", 35.0065, 135.7705),
+               ("Shijo-Kawaramachi", 35.0037, 135.7690), ("Kyoto Station", 34.9858, 135.7588)],
+ "html": """
+<p>Kyoto has a word that explains a lot: <b>ichigen-san okotowari</b> — “no first-timers without an introduction”. Some of the old houses and lounges in Gion still work this way. Do not take it personally; it is centuries old. The good news: most snack bars are not like that.</p>
+<h2>Where to look</h2>
+<ul><li><b>Kiyamachi and the side streets of Shijo-Kawaramachi</b> — zakkyo buildings stacked with small bars. The easiest place for a first snack bar in Kyoto.</li>
+<li><b>Pontocho</b> — the lantern-lit alley by the river. More restaurants and bars than snack bars, and prices to match the view.</li>
+<li><b>Gion</b> — beautiful, but many doors are members only (<i>会員制</i>). Look for bars that answer when you ask the price.</li>
+<li><b>Near Kyoto Station</b> — handy on your last night, and closer to where locals actually drink.</li></ul>
+<h2>Kyoto manners</h2>
+<ul><li>Speak softly in the alleys. Residents live above the bars.</li>
+<li>Never photograph geiko or maiko without asking, and never follow them.</li>
+<li>Kyoto people are famous for indirect “no”. If the Mama says “<i>Kyō wa chotto…</i>” (today is a bit…), it means no. Thank her and go.</li></ul>"""},
+
+{"slug": "osaka", "name": "Osaka", "icon": "🐙", "center": (34.6800, 135.5050), "radius": 6000, "pref": 27,
+ "lead": "The friendliest snack bar city in Japan. Minami, Kitashinchi, Kyobashi, Tenma, Juso — what each one is like.",
+ "districts": [("Namba / Ura-Namba", 34.6660, 135.5010), ("Shinsaibashi / Soemoncho", 34.6695, 135.5030), ("Kitashinchi", 34.6960, 135.4980),
+               ("Tenma", 34.7045, 135.5120), ("Kyobashi", 34.6966, 135.5340), ("Juso", 34.7200, 135.4830), ("Shinsekai", 34.6525, 135.5063)],
+ "html": """
+<p>Osaka talks. People will ask where you are from before you have your coat off, and the joke at the end of every sentence is part of the deal. If you want one snack bar night in Japan, Osaka is a strong pick.</p>
+<h2>The districts</h2>
+<ul><li><b>Minami (Namba, Shinsaibashi, Soemoncho)</b> — the biggest cluster. Soemoncho by the Dotonbori canal is buildings full of small bars. Ura-Namba, the back streets behind Namba, is cheaper and full of tiny places.</li>
+<li><b>Kitashinchi</b> — Osaka's upscale nightlife quarter. Many clubs and lounges with high prices. Always ask before you sit.</li>
+<li><b>Tenma and Kyobashi</b> — casual, cheap, local. Great for a first time.</li>
+<li><b>Juso</b> — one stop from Umeda, old-school and very local.</li>
+<li><b>Shinsekai</b> — retro neon around Tsutenkaku, kushikatsu and day-drinking karaoke bars.</li></ul>
+<h2>Osaka tips</h2>
+<ul><li>Bring your best chorus. Osaka crowds sing along.</li>
+<li>Haggling is a joke here, not a practice. Laugh, then pay the set.</li>
+<li>Last trains around midnight. Taxi stands are on the main streets — see each bar's Nearby list.</li></ul>"""},
+
+{"slug": "tokyo", "name": "Tokyo", "icon": "🗼", "center": (35.6940, 139.7300), "radius": 12000, "pref": 13,
+ "lead": "From Golden Gai's two hundred tiny bars to the salaryman snack bars of Shinbashi and the cheap counters of Akabane.",
+ "districts": [("Shinjuku Golden Gai", 35.6940, 139.7046), ("Shinbashi", 35.6663, 139.7583), ("Ueno / Okachimachi", 35.7100, 139.7740),
+               ("Asakusa", 35.7117, 139.7966), ("Akabane", 35.7777, 139.7210)],
+ "html": """
+<p>Tokyo has every kind of snack bar, but you have to leave the big avenues to find them.</p>
+<h2>Where to look</h2>
+<ul><li><b>Shinjuku Golden Gai</b> — some two hundred tiny bars on six alleys. Many are used to visitors and post a seat charge on the door. Not all are snack bars in the strict sense, but the format — a counter, a host, regulars — is the same.</li>
+<li><b>Shinbashi</b> — salaryman territory. Snack bars on the upper floors of buildings around the station.</li>
+<li><b>Ueno and Asakusa</b> — older Tokyo, karaoke-heavy, friendly to visitors staying nearby.</li>
+<li><b>Akabane</b> — cheap, loud and local, famous for drinking from the afternoon.</li></ul>
+<h2>Tokyo tips</h2>
+<ul><li>Seat charges are common. Ask first, every time.</li>
+<li>Last trains are around midnight to 12:30. After that, taxis — or the first train at 5 am.</li></ul>"""},
+]
+
+SHOW_CARD = [
+ ("はじめて来ました。料金を教えてください。", "It's my first time. Could you tell me the price?"),
+ ("日本語は少しだけです。", "I only speak a little Japanese."),
+ ("1時間だけ飲みたいです。", "I'd like to stay about one hour."),
+ ("カラオケを歌ってもいいですか？", "May I sing karaoke?"),
+ ("この近くでおいしいラーメン屋さんはありますか？", "Is there a good ramen shop near here?"),
+ ("タクシーを呼んでもらえますか？", "Could you call me a taxi?"),
+ ("お会計をお願いします。", "The bill, please."),
+]

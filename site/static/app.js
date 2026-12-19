@@ -16,6 +16,12 @@
   if (P.get("q")) $("q").value = P.get("q");
   if (P.get("pref")) $("pref").value = P.get("pref");
   if (P.get("q") || P.get("pref")) $("radius").value = "0";
+  if (P.get("c")) {
+    me = P.get("c").split(",").map(Number);
+    const r = P.get("r") || "1000", sel = $("radius");
+    if (![...sel.options].some((o) => o.value === r)) sel.add(new Option(EN ? `within ${(+r / 1000).toFixed(1)} km` : `${(+r / 1000).toFixed(1)}km以内`, r));
+    sel.value = r;
+  }
 
   function dist(a, b, c, d) {
     const dy = (a - c) * 111000, dx = (b - d) * 111000 * Math.cos(a * Math.PI / 180);
@@ -62,12 +68,13 @@
     $("status").textContent = list.length ? (me && +$("radius").value ? T.near(list.length, fmt(+$("radius").value)) : T.found(list.length)) : T.none;
     const part = list.slice(0, shown);
     $("list").innerHTML = part.map(([d, s]) => {
+      const url = EN && (s[7] & 1024) ? `/en/s/${s[0]}/` : `/s/${s[0]}/`;
       const ph = s[8] ? `<img src="${esc(s[8])}" alt="" loading="lazy">` : "🍸";
       const where = (EN ? (window.PREFS[s[4] - 1] || "") + (s[5] ? " · " + s[5] : "") : (s[5] || window.PREFS[s[4] - 1] || "")) + (s[9] ? " ・ " + s[9] : "");
       const dd = d != null ? `<div class="meta dist">${T.min(Math.max(1, Math.round(d * 1.25 / 80)), fmt(d))}</div>` : "";
-      return `<div class="card"><a class="ph" href="/s/${s[0]}/">${ph}</a><div class="bd"><h3><a href="/s/${s[0]}/">${esc(s[1])}</a></h3>
+      return `<div class="card"><a class="ph" href="${url}">${ph}</a><div class="bd"><h3><a href="${url}">${esc(s[1])}</a></h3>
 ${EN && s[11] ? `<div class="meta">${esc(s[11])}</div>` : ""}${dd}<div class="meta">${esc(where)}</div><div class="chips">${chips(s)}</div>
-<div class="btns"><a class="btn" href="/s/${s[0]}/">${T.det}</a><a class="btn walk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${s[2]},${s[3]}&travelmode=walking">${T.walk}</a></div></div></div>`;
+<div class="btns"><a class="btn" href="${url}">${T.det}</a><a class="btn walk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${s[2]},${s[3]}&travelmode=walking">${T.walk}</a></div></div></div>`;
     }).join("");
     $("more").hidden = list.length <= shown;
     drawMap(list.slice(0, 500));
@@ -84,7 +91,7 @@ ${EN && s[11] ? `<div class="meta">${esc(s[11])}</div>` : ""}${dd}<div class="me
     const pts = [];
     for (const [, s] of list) {
       const m = L.circleMarker([s[2], s[3]], { radius: 7, color: "#fff", weight: 2, fillColor: s[7] & 1 ? "#ff3d7f" : "#6a4cc2", fillOpacity: .95 });
-      m.bindPopup(`<b><a href="/s/${s[0]}/">${esc(s[1])}</a></b><br>${esc(s[10] || "")}<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${s[2]},${s[3]}&travelmode=walking">${T.walk}</a>`);
+      m.bindPopup(`<b><a href="${EN && (s[7] & 1024) ? "/en/s/" : "/s/"}${s[0]}/">${esc(s[1])}</a></b><br>${esc(s[10] || "")}<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${s[2]},${s[3]}&travelmode=walking">${T.walk}</a>`);
       layer.addLayer(m); pts.push([s[2], s[3]]);
     }
     if (me) {
@@ -113,6 +120,6 @@ ${EN && s[11] ? `<div class="meta">${esc(s[11])}</div>` : ""}${dd}<div class="me
   $("status").textContent = T.loading;
   fetch("/data/s.json").then((r) => r.json()).then((d) => {
     rows = d;
-    if (!P.get("q") && !P.get("pref")) locate(); else render();
+    if (!P.get("q") && !P.get("pref") && !P.get("c")) locate(); else render();
   });
 })();

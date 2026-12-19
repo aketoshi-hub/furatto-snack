@@ -23,7 +23,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from content_en import ARTICLES, GLOSSARY  # noqa: E402
+from content_en import ARTICLES, CITIES, GLOSSARY, SHOW_CARD  # noqa: E402
 from content_ja import GUIDE_JA  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,7 +50,7 @@ AREAS = [("北海道", "Hokkaido", [1]), ("東北", "Tohoku", [2, 3, 4, 5, 6, 7]
          ("四国", "Shikoku", [36, 37, 38, 39]), ("九州・沖縄", "Kyushu & Okinawa", [40, 41, 42, 43, 44, 45, 46, 47])]
 
 # 絞り込みの目印（ビット）。app.js と同じ並び
-F_KARAOKE, F_EN, F_CARD, F_NOSMOKE, F_PHOTO, F_PRIVATE, F_FREEDRINK, F_LATE, F_SMOKE, F_HP = (1 << i for i in range(10))
+F_KARAOKE, F_EN, F_CARD, F_NOSMOKE, F_PHOTO, F_PRIVATE, F_FREEDRINK, F_LATE, F_SMOKE, F_HP, F_ENPAGE = (1 << i for i in range(11))
 
 
 def e(x):
@@ -374,7 +374,7 @@ def page(path, title, body, desc="", lang="ja", canonical=True, extra_head="", n
     en = lang == "en"
     url = SITE_URL + path
     robots = '<meta name="robots" content="noindex">' if (not PUBLIC or noindex) else ""
-    nav = ('<a href="/en/near/">Near me</a><a href="/en/guide/">Guide</a><a href="/en/glossary/">Glossary</a><a href="/">日本語</a>'
+    nav = ('<a href="/en/near/">Near me</a><a href="/en/#cities">Cities</a><a href="/en/guide/">Guide</a><a href="/">日本語</a>'
            if en else '<a href="/near/">近くで探す</a><a href="/guide/">はじめての人へ</a><a href="/en/">English</a>')
     logo = (f'<a class="logo" href="/en/"><span>SNACK</span> OTAKU</a>' if en else f'<a class="logo" href="/">ふらっと<span>スナック</span></a>')
     foot = ("""<footer><div class="wrap">
@@ -420,6 +420,7 @@ def aurl(pref, city=None):
 
 
 def card(s, en=False):
+    link = f"/en/s/{s['id']}/" if en and s["flags"] & F_ENPAGE else surl(s)
     ph = (f'<img src="{e(s["photo_s"] or s["photo"])}" alt="" loading="lazy">' if s.get("photo") else "🍸")
     chips = "".join(f'<span class="chip">{e(c)}</span>' for c in mood(s, en)[:4])
     if s.get("price"):
@@ -429,11 +430,11 @@ def card(s, en=False):
         where = e(PREFS_EN[PREFS.index(s["pref"])] if s["pref"] in PREFS else "") + (" · " + where if where else "")
     det = "Details (JP)" if en else "くわしく"
     wk = "🚶 Walk there" if en else "🚶 歩いて行く"
-    return f"""<div class="card"><a class="ph" href="{surl(s)}">{ph}</a><div class="bd">
-<h3><a href="{surl(s)}">{e(s["name"])}</a></h3>{f'<div class="meta">{e(s["name_en"])}</div>' if en and s.get("name_en") else ''}
+    return f"""<div class="card"><a class="ph" href="{link}">{ph}</a><div class="bd">
+<h3><a href="{link}">{e(s["name"])}</a></h3>{f'<div class="meta">{e(s["name_en"])}</div>' if en and s.get("name_en") else ''}
 <div class="meta">{where}{(" ・ " + e(s["station"])) if s.get("station") else ""}</div>
 <div class="chips">{chips}</div>
-<div class="btns"><a class="btn" href="{surl(s)}">{det}</a><a class="btn walk" href="{walkdir(s['lat'], s['lng'])}" target="_blank" rel="noopener">{wk}</a></div>
+<div class="btns"><a class="btn" href="{link}">{"Details" if link.startswith("/en/") else det}</a><a class="btn walk" href="{walkdir(s['lat'], s['lng'])}" target="_blank" rel="noopener">{wk}</a></div>
 </div></div>"""
 
 
@@ -667,12 +668,14 @@ def en_top(spots, by_pref):
         if links:
             areas.append(f'<div class="area"><b>{en}</b>{links}</div>')
     en_ok = [s for s in spots if s.get("english")][:6]
+    cities = "".join(f'<a href="/en/city/{c["slug"]}/"><i>{c["icon"]}</i><b>{e(c["name"])} <small class="muted">{len(c["items"])} bars</small></b><span>{e(c["lead"])}</span></a>' for c in CITIES)
     body = f"""<section class="hero"><div class="wrap">
 <h1>The tiny bars where Japan<br><em>sings</em> after dark.</h1>
 <p>A <i>sunakku</i> (snack bar) is a room for ten people, one host called “Mama”, a karaoke machine and a bottle with your name on it.
 Japan has something like 100,000 of them. This is the deep-dive guide — and a map of {len(spots):,} of them.</p>
 <a class="bigbtn" href="/en/near/">📍 Find one near me</a> <a class="bigbtn sub" href="/en/guide/what-is-a-snack/">What is a snack bar?</a>
 </div></section><div class="wrap">
+<h2 id="cities">Snack bars in the cities you are visiting</h2><div class="otaku">{cities}</div>
 <h2>The Otaku Guide</h2><div class="otaku">{arts}<a href="/en/glossary/"><i>📖</i><b>Snack Bar Glossary</b><span>Mama, chii-mama, bottle keep, ohako, ichigen-san… every word you will hear inside.</span></a></div>
 {('<h2>English-friendly snack bars</h2>' + list_body(en_ok, en=True)) if en_ok else ''}
 <h2>Browse by prefecture</h2><div class="areas">{''.join(areas)}</div>
@@ -701,6 +704,83 @@ def en_glossary():
     body = f'<div class="wrap"><div class="crumb"><a href="/en/">SNACK OTAKU</a> › Glossary</div><article class="guide"><h1 style="font-size:26px">Snack Bar Glossary</h1><p class="muted">The words you will hear between the door and the last song.</p><dl class="gloss">{dl}</dl></article></div>'
     return page("/en/glossary/", f"Snack Bar Glossary (Mama, bottle keep, ohako…) | {SITE_EN}", body,
                 "Japanese snack bar vocabulary explained: mama, chii-mama, set, bottle keep, otoshi, ohako, ichigen-san and more.", lang="en")
+
+
+def show_card():
+    rows = "".join(f'<tr><td style="padding:8px;border-bottom:1px solid #eee;font-size:18px;font-weight:700">{e(j)}</td>'
+                   f'<td style="padding:8px;border-bottom:1px solid #eee;font-size:13px;color:#6b6070">{e(x)}</td></tr>' for j, x in SHOW_CARD)
+    return ('<h2>Show this to the Mama</h2><p class="muted">Point at a line. The Japanese is written politely for you.</p>'
+            f'<table style="width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px">{rows}</table>')
+
+
+def en_shop_page(s, near):
+    tiles = []
+
+    def tile(k, v, sub=""):
+        if v:
+            tiles.append(f'<div class="tile"><div class="k">{k}</div><div class="v">{v}{f"<small>{sub}</small>" if sub else ""}</div></div>')
+    pe = PREFS_EN[PREFS.index(s["pref"])] if s["pref"] in PREFS else ""
+    tile("💰 Budget", e(s.get("price", "").replace("～", " – ").replace("円", " yen")) or "Not listed", "from HotPepper" if s.get("price") else "Ask at the door: “Ikura desu ka?”")
+    tile("🕗 Hours", e(s.get("hours")) or "Not listed", "in Japanese" if re.search(r"[ぁ-んァ-ン一-龥]", s.get("hours") or "") else "")
+    tile("📅 Closed", e(s.get("holiday")), "in Japanese" if s.get("holiday") else "")
+    k = s.get("karaoke")
+    tile("🎤 Karaoke", "Yes" if k else ("No" if k is False else "Not listed"))
+    tile("🌏 English", "Yes" if s.get("english") else "")
+    pay = s.get("pay") or ""
+    tile("💳 Payment", "Cards OK" if "カード" in pay else ("Cash only" if "現金のみ" in pay else ""))
+    sm = s.get("smoking") or ""
+    tile("🚬 Smoking", "Non-smoking" if re.search(r"^(全面禁煙|禁煙)$", sm) else ("Smoking allowed" if sm else ""))
+    tile("🪑 Seats", e(s["seats"]) if str(s.get("seats") or "").isdigit() else "")
+    tile("🚉 Station", e(s.get("station")))
+    tile("📍 Address (JP)", e(s.get("addr")))
+    chips = "".join(f'<span class="chip">{e(c)}</span>' for c in mood(s, en=True))
+    acts = [f'<a class="btn walk" href="{walkdir(s["lat"], s["lng"])}" target="_blank" rel="noopener">🚶 Walk there</a>',
+            f'<a class="btn" href="{gmap(s["name"], s["lat"], s["lng"])}" target="_blank" rel="noopener">🗺 Google Maps</a>']
+    if s.get("phone"):
+        acts.append(f'<a class="btn" href="tel:{e(re.sub(r"[^0-9+]", "", s["phone"]))}">📞 Call</a>')
+    if s.get("hp_url"):
+        acts.append(f'<a class="btn" href="{e(s["hp_url"])}" target="_blank" rel="noopener">🔥 HotPepper (JP)</a>')
+    if s.get("web"):
+        acts.append(f'<a class="btn" href="{e(s["web"])}" target="_blank" rel="noopener">🌐 Website</a>')
+    photo = (f'<figure class="shop-ph"><img src="{e(s["photo"])}" alt="{e(s["name"])}"><figcaption>Photo: HotPepper Gourmet</figcaption></figure>'
+             if s.get("photo") else "")
+    memo = " ".join(x for x in (s.get("menu"), s.get("freedrink"), s.get("memo")) if x)
+    nb = "".join(f'<li><a href="{"/en/s/" + o["id"] + "/" if o["flags"] & F_ENPAGE else surl(o)}">{e(o["name"])}</a><span>{walk_min(d)} min</span></li>' for d, o in near)
+    body = f"""<div class="wrap"><div class="crumb"><a href="/en/">SNACK OTAKU</a> › <a href="/en/area/{PREFS.index(s["pref"]) + 1 if s["pref"] else ''}/">{pe}</a> › {e(s["name"])}</div>{photo}
+<h1 style="margin:10px 0 2px;font-size:26px;line-height:1.4">{e(s["name"])}</h1>
+{f'<div class="muted">{e(s["name_en"])}</div>' if s.get("name_en") else ''}
+<div class="muted">{e(s["city"])}, {pe} · the sign will be in Japanese: <b>{e(s["name"])}</b></div>
+<div class="chips">{chips}</div>
+<p class="status" id="here">📍 <button class="btn" style="flex:none;padding:4px 10px" onclick="here()">How far from me?</button></p>
+<div class="actions">{''.join(acts)}</div>{NOTICE_EN}
+<div class="tiles">{''.join(tiles)}</div>
+{f'<h2>Price notes (Japanese)</h2><p lang="ja">{e(memo)}</p><p class="muted">Copied from the listing. Prices change — ask at the door.</p>' if memo else ''}
+{show_card()}
+<h2>Map</h2><div id="map"></div>
+<h2>Nearby</h2><p class="muted">Station, convenience store, hotel, late-night ramen, ATM, taxi stand — loaded live from OpenStreetMap.</p>
+<div id="near" class="near-list"><p class="muted">Loading…</p></div>
+{f'<h2>More snack bars nearby</h2><div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
+<p class="muted" style="margin-top:20px"><a href="{surl(s)}">日本語ページ</a> · New to snack bars? Read <a href="/en/guide/walking-in/">Walking in as a first-timer</a>.</p></div>
+<script>window.SHOP={{lat:{s["lat"]},lng:{s["lng"]},name:{json.dumps(s["name"], ensure_ascii=False)}}};window.LANG="en";</script>
+<script src="/static/shop.js" defer></script>"""
+    return page(f"/en/s/{s['id']}/", f'{s["name"]} — snack bar in {s["city"] or pe}, {pe} | {SITE_EN}', body,
+                f'Snack bar {s["name"]} in {pe}, Japan. Karaoke, budget, hours, walking directions, nearby station and hotels.', lang="en",
+                extra_head=leaflet_head())
+
+
+def en_city_page(c):
+    items = c["items"]
+    lat, lng = c["center"]
+    dl = "".join(f'<a class="btn" style="flex:none" href="/en/near/?c={la},{lo}&r=600">📍 {e(n)}</a>' for n, la, lo in c["districts"])
+    body = f"""<section class="hero"><div class="wrap"><h1>{c["icon"]} Snack bars in <em>{e(c["name"])}</em></h1><p>{e(c["lead"])}</p>
+<a class="bigbtn" href="/en/near/?c={lat},{lng}&r={c["radius"]}">🗺 Map of {len(items)} bars</a></div></section>
+<div class="wrap"><h2>Jump to a district</h2><div style="display:flex;flex-wrap:wrap;gap:6px">{dl}</div>
+<article class="guide">{c["html"]}</article>
+<h2>Snack bars in {e(c["name"])}</h2><p class="muted">English-friendly and bars with photos first. Names are shown in Japanese, as on the signboard.</p>
+{list_body(items, en=True, limit=200)}
+{show_card()}{NOTICE_EN}</div>"""
+    return page(f'/en/city/{c["slug"]}/', f'Snack bars in {c["name"]}, Japan — local guide & map | {SITE_EN}', body,
+                f'Where to find a Japanese snack bar in {c["name"]}: districts, manners, prices, and a map of {len(items)} bars with walking directions.', lang="en")
 
 
 def en_pref(n, items):
@@ -734,6 +814,14 @@ def main():
     grid = defaultdict(list)
     for s in spots:
         grid[(int(s["lat"] * 100), int(s["lng"] * 100))].append(s)
+    for c in CITIES:
+        c["items"] = sorted((x for x in spots if dist(x, {"lat": c["center"][0], "lng": c["center"][1]}) <= c["radius"]),
+                            key=lambda x: (-bool(x.get("english")), -bool(x.get("photo")), -len(mood(x))))
+        for x in c["items"]:
+            x["flags"] |= F_ENPAGE
+    for x in spots:
+        if x.get("english"):
+            x["flags"] |= F_ENPAGE
     urls = ["/", "/near/", "/guide/", "/about/", "/en/", "/en/near/", "/en/guide/", "/en/glossary/"]
     for s in spots:
         gy, gx = int(s["lat"] * 100), int(s["lng"] * 100)
@@ -741,6 +829,9 @@ def main():
         near = sorted((c for c in cand if c[0] < 1000), key=lambda c: c[0])[:8]
         write(surl(s), shop_page(s, near))
         urls.append(surl(s))
+        if s["flags"] & F_ENPAGE:
+            write(f"/en/s/{s['id']}/", en_shop_page(s, near))
+            urls.append(f"/en/s/{s['id']}/")
     for pref, items in by_pref.items():
         bc = defaultdict(list)
         for s in items:
@@ -762,6 +853,9 @@ def main():
     write("/en/", en_top(spots, by_pref))
     write("/en/guide/", en_guide_index())
     write("/en/glossary/", en_glossary())
+    for c in CITIES:
+        write(f'/en/city/{c["slug"]}/', en_city_page(c))
+        urls.append(f'/en/city/{c["slug"]}/')
     for a in ARTICLES:
         write(f'/en/guide/{a["slug"]}/', en_article(a))
         urls.append(f'/en/guide/{a["slug"]}/')
