@@ -262,6 +262,8 @@ def load_facilities():
     grid = defaultdict(list)
     for f in sorted((DATA / "raw" / "osm").glob("f-*.json.gz")):
         for k, nm, en, la, lo in json.load(gzip.open(f, "rt", encoding="utf-8")):
+            if k == "ramen" and re.search(r"(うどん|饂飩|そば|蕎麦|丸亀|製麺|はなまる|udon|soba)", nm or "", re.I):
+                continue
             grid[(int(la * 100), int(lo * 100))].append((k, nm, en, la, lo))
     return grid
 
