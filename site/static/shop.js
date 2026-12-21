@@ -34,8 +34,18 @@
     ["👮 交番", "Police box", '[amenity=police]', 700], ["🅿 駐車場", "Parking", '[amenity=parking][name]', 400],
   ];
   const q = "[out:json][timeout:25];(" + CATS.map((c, i) => `nwr(around:${c[3]},${S.lat},${S.lng})${c[2]};`).join("") + ");out center tags 300;";
-  fetch("https://overpass-api.de/api/interpreter", { method: "POST", body: "data=" + encodeURIComponent(q), headers: { "Content-Type": "application/x-www-form-urlencoded" } })
-    .then((r) => r.json()).then((j) => {
+  // Overpass はサーバーが落ちていることがあるので、順に試す
+  const EPS = ["https://overpass.kumi.systems/api/interpreter", "https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
+  async function ask() {
+    for (const u of EPS) {
+      try {
+        const r = await fetch(u + "?data=" + encodeURIComponent(q));
+        if (r.ok) return await r.json();
+      } catch (e) {}
+    }
+    throw new Error("overpass");
+  }
+  ask().then((j) => {
       const box = document.getElementById("near");
       const by = CATS.map(() => []);
       for (const el of j.elements || []) {
