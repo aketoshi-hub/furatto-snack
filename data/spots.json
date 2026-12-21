@@ -1,1 +1,12107 @@
-[]
+[
+{
+"amenity": "bar",
+"id": "on10028543851",
+"lat": 34.924265,
+"lng": 137.153367,
+"name": "カラオケスナック　わさび"
+},
+{
+"addr:block_number": "35",
+"addr:city": "中野区",
+"addr:housenumber": "5",
+"addr:neighbourhood": "3",
+"addr:province": "東京都",
+"addr:quarter": "中野",
+"amenity": "bar",
+"id": "on10031277772",
+"lat": 35.704886,
+"lng": 139.664495,
+"name": "スナック ソウル",
+"phone": "+81-3-3383-0887"
+},
+{
+"addr:block_number": "35",
+"addr:city": "中野区",
+"addr:housenumber": "5",
+"addr:neighbourhood": "3",
+"addr:province": "東京都",
+"addr:quarter": "中野",
+"amenity": "bar",
+"id": "on10031277773",
+"lat": 35.704888,
+"level": "1",
+"lng": 139.664541,
+"name": "スナックかめ",
+"phone": "+81-3-6382-5711",
+"website": "https://nakano-snackkame.business.site/"
+},
+{
+"addr:block_number": "3307-3",
+"addr:city": "白浜町",
+"addr:province": "和歌山県",
+"amenity": "bar",
+"id": "on10087090269",
+"karaoke": "yes",
+"lat": 33.682844,
+"lng": 135.347,
+"name": "スナック セリカ",
+"name:en": "Snack SeRiKa",
+"name:ja-Latn": "Sunakku SeRiKa",
+"opening_hours": "Tu-Su 20:00-01:00",
+"payment:cash": "yes",
+"payment:credit_cards": "yes",
+"payment:paypay": "yes",
+"phone": "+81 739 42 5501",
+"website": "https://snack-serika.com/"
+},
+{
+"amenity": "pub",
+"id": "on10132662150",
+"lat": 36.824463,
+"lng": 139.715958,
+"name": "Kenji karaoke snack"
+},
+{
+"amenity": "pub",
+"id": "on10149267749",
+"lat": 35.76672,
+"lng": 139.723697,
+"name": "カラオケ スナック ゆき"
+},
+{
+"amenity": "bar",
+"check_date": "2022-11-14",
+"id": "on10183278244",
+"lat": 34.743625,
+"level": "1",
+"lng": 135.361753,
+"name": "カラオケスナック ダンディー",
+"wheelchair": "no"
+},
+{
+"amenity": "bar",
+"id": "on10230160084",
+"lat": 34.664978,
+"lng": 135.561162,
+"name": "スナック やすよ"
+},
+{
+"amenity": "bar",
+"id": "on10230176554",
+"lat": 34.664946,
+"lng": 135.560048,
+"name": "スナック忍"
+},
+{
+"amenity": "bar",
+"id": "on10230192192",
+"lat": 34.665114,
+"lng": 135.560746,
+"name": "スナック ちょう"
+},
+{
+"amenity": "pub",
+"id": "on10254808961",
+"lat": 35.658325,
+"lng": 139.314329,
+"name": "スナック 優"
+},
+{
+"amenity": "bar",
+"id": "on10263124102",
+"lat": 35.65947,
+"lng": 139.327921,
+"name": "和風スナック きらく"
+},
+{
+"amenity": "bar",
+"id": "on10263197416",
+"lat": 35.659462,
+"level": "0",
+"lng": 139.329728,
+"name": "新型スナック三代目ユマンチ"
+},
+{
+"addr:block_number": "2",
+"addr:city": "八王子市",
+"addr:neighbourhood": "4",
+"addr:province": "東京都",
+"addr:quarter": "八日町",
+"amenity": "bar",
+"id": "on10263197417",
+"lat": 35.659466,
+"level": "0",
+"lng": 139.329665,
+"name": "新型スナック二代目ユマンチ"
+},
+{
+"amenity": "bar",
+"id": "on10265558658",
+"lat": 35.659112,
+"lng": 139.332758,
+"name": "スナック りんご"
+},
+{
+"amenity": "bar",
+"id": "on10270579630",
+"lat": 35.710909,
+"lng": 139.809032,
+"name": "スナック 幸"
+},
+{
+"amenity": "pub",
+"id": "on10271717091",
+"lat": 35.65859,
+"lng": 139.334442,
+"name": "スナック RCM"
+},
+{
+"amenity": "pub",
+"id": "on10285678421",
+"lat": 35.746962,
+"lng": 139.727339,
+"name": "スナック アップル"
+},
+{
+"amenity": "bar",
+"food": "snacks",
+"id": "on10289019622",
+"lat": 35.612598,
+"level": "5",
+"lng": 140.119653,
+"name": "スナックBar縁"
+},
+{
+"amenity": "bar",
+"id": "on10312993164",
+"lat": 34.665437,
+"level": "1",
+"lng": 135.560269,
+"name": "Snack R"
+},
+{
+"amenity": "bar",
+"id": "on10547799425",
+"lat": 35.562119,
+"level": "1",
+"lng": 139.421638,
+"name": "スナック シエル"
+},
+{
+"amenity": "pub",
+"id": "on10553722976",
+"lat": 35.729032,
+"lng": 139.715718,
+"name": "スナック　洋子"
+},
+{
+"amenity": "pub",
+"id": "on10553722980",
+"lat": 35.729085,
+"lng": 139.715601,
+"name": "スナック　さくら"
+},
+{
+"amenity": "bar",
+"check_date": "2023-01-19",
+"id": "on10566697686",
+"lat": 35.677118,
+"level": "3",
+"lng": 139.736381,
+"name": "スナック唯",
+"wheelchair": "limited"
+},
+{
+"addr:block_number": "4",
+"addr:city": "仙台市",
+"addr:neighbourhood": "1丁目",
+"addr:province": "宮城県",
+"addr:quarter": "通町",
+"amenity": "cafe",
+"id": "on10677316071",
+"lat": 38.27684,
+"lng": 140.86534,
+"name": "喫茶スナックポニー"
+},
+{
+"amenity": "bar",
+"id": "on10680824740",
+"lat": 34.652958,
+"lng": 135.148985,
+"name": "スナック沸々"
+},
+{
+"id": "on10694152071",
+"lat": 35.822839,
+"lng": 140.272712,
+"name": "菓子の店（あまはや）",
+"name:en": "Snack Shop (Amaha-ya)"
+},
+{
+"amenity": "pub",
+"id": "on10734404719",
+"lat": 35.700207,
+"lng": 139.561644,
+"name": "スナックＪ",
+"outdoor_seating": "no"
+},
+{
+"addr:block_number": "17",
+"addr:city": "横浜市",
+"addr:housenumber": "11",
+"addr:neighbourhood": "中川一丁目",
+"addr:province": "神奈川県",
+"amenity": "bar",
+"check_date": "2023-03",
+"id": "on10766157436",
+"lat": 35.562886,
+"level": "0",
+"lng": 139.571561,
+"name": "Pub Snack N"
+},
+{
+"amenity": "bar",
+"id": "on10777656526",
+"lat": 34.788412,
+"lng": 137.77607,
+"name": "スナック グレイス"
+},
+{
+"addr:floor": "0",
+"amenity": "bar",
+"check_date": "2026-06-22",
+"id": "on10777774508",
+"lat": 35.683143,
+"level": "0",
+"lng": 139.815536,
+"name": "スナックきみ子家"
+},
+{
+"amenity": "bar",
+"id": "on10806337634",
+"lat": 35.712062,
+"lng": 139.793641,
+"name": "スナック　ルージュ"
+},
+{
+"amenity": "bar",
+"id": "on10833404213",
+"lat": 35.396379,
+"lng": 139.313599,
+"name": "SNACK ピノ"
+},
+{
+"amenity": "bar",
+"id": "on10833404224",
+"lat": 35.396862,
+"lng": 139.313875,
+"name": "スナック 未来"
+},
+{
+"amenity": "bar",
+"id": "on10833404233",
+"lat": 35.397143,
+"lng": 139.314464,
+"name": "和風スナック 志野"
+},
+{
+"amenity": "bar",
+"id": "on10855617121",
+"lat": 35.58908,
+"lng": 139.728055,
+"name": "スナック久美"
+},
+{
+"amenity": "pub",
+"id": "on10855617124",
+"lat": 35.589229,
+"lng": 139.728068,
+"name": "スナック　むっちゃん"
+},
+{
+"amenity": "bar",
+"id": "on10855617130",
+"lat": 35.5893,
+"lng": 139.728195,
+"name": "スナック　レアー"
+},
+{
+"addr:block_number": "32",
+"addr:housenumber": "15",
+"addr:neighbourhood": "弥生町二丁目",
+"amenity": "bar",
+"id": "on10875809705",
+"lat": 35.690874,
+"lng": 139.674122,
+"name": "マッスルスナック",
+"name:en": "Muscle Snack",
+"opening_hours": "Su-Mo, We-Th 17:00-23:00; Fr-Sa 17:00-01:00",
+"phone": "080-4401-4763"
+},
+{
+"addr:block_number": "1",
+"addr:city": "寒川町",
+"addr:housenumber": "1",
+"addr:neighbourhood": "3783",
+"addr:province": "神奈川県",
+"addr:quarter": "倉見",
+"amenity": "bar",
+"id": "on10929007870",
+"lat": 35.396378,
+"lng": 139.379226,
+"name": "スナック 花紋",
+"phone": "0467-75-5554",
+"website": "https://kamon-snack.com/"
+},
+{
+"amenity": "bar",
+"id": "on10963876961",
+"lat": 35.466989,
+"lng": 139.503378,
+"name": "スナック　ジョイ"
+},
+{
+"amenity": "pub",
+"id": "on10966639644",
+"lat": 35.561868,
+"lng": 139.722698,
+"name": "スナックA"
+},
+{
+"amenity": "nightclub",
+"id": "on10983933919",
+"lat": 35.456452,
+"level": "0",
+"lng": 139.605221,
+"name": "スナック かずや"
+},
+{
+"amenity": "bar",
+"id": "on11003223671",
+"lat": 34.756003,
+"lng": 138.983687,
+"name": "スナック葵",
+"name:en": "Snack Aoi"
+},
+{
+"addr:block_number": "6",
+"addr:housenumber": "2",
+"addr:neighbourhood": "浪花町",
+"amenity": "bar",
+"id": "on11007698866",
+"lat": 34.70771,
+"lng": 135.50992,
+"name": "スナック マキ"
+},
+{
+"addr:block_number": "561",
+"addr:city": "東伊豆町",
+"addr:housenumber": "4",
+"addr:province": "静岡県",
+"addr:quarter": "稲取",
+"amenity": "bar",
+"id": "on11012076222",
+"lat": 34.773956,
+"lng": 139.038282,
+"name": "スナックあおい",
+"name:en": "Snack  Aoi"
+},
+{
+"amenity": "bar",
+"id": "on11036724019",
+"lat": 34.642682,
+"lng": 135.471496,
+"name": "スナック リズ"
+},
+{
+"amenity": "bar",
+"id": "on11039870822",
+"lat": 39.222576,
+"lng": 140.5248,
+"name": "スナック レオ"
+},
+{
+"amenity": "bar",
+"id": "on11065468053",
+"lat": 40.819614,
+"lng": 140.74312,
+"name": "SNACK VIVA"
+},
+{
+"amenity": "pub",
+"id": "on1110037891",
+"lat": 34.904964,
+"lng": 137.493751,
+"name": "スナック春駒"
+},
+{
+"amenity": "bar",
+"check_date": "2023-08-19",
+"id": "on11126578696",
+"lat": 35.697237,
+"level": "1",
+"lng": 139.682212,
+"name": "Snack Yoko"
+},
+{
+"amenity": "bar",
+"id": "on11134237637",
+"lat": 35.477871,
+"lng": 139.566262,
+"name": "スナックゆり"
+},
+{
+"amenity": "bar",
+"id": "on11188464011",
+"lat": 35.474528,
+"lng": 139.572199,
+"name": "カラオケスナック 唄のゆう"
+},
+{
+"amenity": "bar",
+"check_date": "2023-09-19",
+"id": "on11201853246",
+"lat": 35.814588,
+"level": "0",
+"lng": 139.91298,
+"name": "スナックさち"
+},
+{
+"amenity": "bar",
+"check_date": "2023-09-19",
+"id": "on11201853262",
+"lat": 35.814542,
+"level": "0",
+"lng": 139.913068,
+"name": "スナック真"
+},
+{
+"amenity": "cafe",
+"id": "on11212116187",
+"lat": 35.050859,
+"lng": 136.843191,
+"name": "オアシス・スナック"
+},
+{
+"amenity": "bar",
+"id": "on11221711076",
+"lat": 34.661162,
+"lng": 135.547904,
+"name": "スナック ニュー慶"
+},
+{
+"amenity": "bar",
+"id": "on11269401005",
+"lat": 34.700357,
+"level": "0",
+"lng": 137.704377,
+"name": "スナック ふぅ～"
+},
+{
+"amenity": "bar",
+"id": "on11377747037",
+"lat": 35.660305,
+"lng": 140.481035,
+"name": "スナックアイリス"
+},
+{
+"addr:block_number": "8",
+"addr:city": "小田原市",
+"addr:housenumber": "6",
+"addr:neighbourhood": "2丁目",
+"addr:province": "神奈川県",
+"addr:quarter": "本町",
+"amenity": "bar",
+"check_date": "2026-08-25",
+"contact:facebook": "https://www.facebook.com/people/%E3%82%B9%E3%83%8A%E3%83%83%E3%82%AF%E7%84%A1%E9%A7%84/61553422281033/",
+"contact:instagram": "https://www.instagram.com/snack_muda/",
+"id": "on11378827742",
+"lat": 35.249836,
+"lng": 139.160845,
+"name": "スナック無駄",
+"opening_hours": "Fr 19:00-00:00",
+"website": "https://muda.cool/"
+},
+{
+"amenity": "bar",
+"id": "on11392836155",
+"lat": 34.766543,
+"lng": 135.619458,
+"name": "Snack ミスティー"
+},
+{
+"amenity": "bar",
+"id": "on11416381442",
+"lat": 35.495593,
+"lng": 134.231466,
+"name": "スナック満り子"
+},
+{
+"amenity": "bar",
+"id": "on11579539117",
+"lat": 35.858562,
+"lng": 139.412355,
+"name": "スナックたちばな"
+},
+{
+"amenity": "bar",
+"check_date": "2024-02-06",
+"id": "on11593732577",
+"lat": 35.824759,
+"level": "1",
+"lng": 139.920088,
+"name": "スナック未知"
+},
+{
+"amenity": "bar",
+"id": "on11601733474",
+"lat": 35.613906,
+"lng": 140.120458,
+"name": "スナック 待夢 タイム"
+},
+{
+"amenity": "bar",
+"id": "on11659067778",
+"lat": 34.706584,
+"lng": 135.530316,
+"name": "スナック青山"
+},
+{
+"amenity": "bar",
+"check_date": "2024-03-11",
+"id": "on11715938060",
+"lat": 35.862171,
+"lng": 139.968143,
+"name": "スナック櫻"
+},
+{
+"amenity": "bar",
+"id": "on11736730483",
+"lat": 36.149999,
+"lng": 136.267913,
+"name": "スナックほおずき"
+},
+{
+"amenity": "bar",
+"id": "on11736730484",
+"lat": 36.15007,
+"lng": 136.267887,
+"name": "スナックひろこ"
+},
+{
+"amenity": "bar",
+"id": "on11736730486",
+"lat": 36.15023,
+"lng": 136.267859,
+"name": "スナック歩"
+},
+{
+"amenity": "bar",
+"id": "on11736730487",
+"lat": 36.150276,
+"lng": 136.26786,
+"name": "スナックピース"
+},
+{
+"amenity": "bar",
+"id": "on11736730488",
+"lat": 36.150318,
+"lng": 136.267866,
+"name": "スナックシークレット"
+},
+{
+"amenity": "bar",
+"id": "on11736730593",
+"lat": 36.149917,
+"lng": 136.271245,
+"name": "スナックぽんた"
+},
+{
+"amenity": "bar",
+"id": "on11846000140",
+"lat": 38.120023,
+"lng": 139.44875,
+"name": "スナックArisu"
+},
+{
+"amenity": "bar",
+"id": "on11882663803",
+"lat": 35.689615,
+"lng": 139.806796,
+"name": "スナックよいどれ"
+},
+{
+"amenity": "bar",
+"check_date": "2024-05-08",
+"id": "on11888032079",
+"lat": 34.739393,
+"lng": 135.494036,
+"name": "スナック　Kei"
+},
+{
+"amenity": "pub",
+"id": "on11896906475",
+"lat": 35.855573,
+"lng": 139.415323,
+"name": "スナック　コアラ"
+},
+{
+"amenity": "bar",
+"id": "on11913276508",
+"lat": 37.638396,
+"lng": 140.960394,
+"name": "スナック　サラン"
+},
+{
+"id": "on11913554810",
+"lat": 37.639473,
+"lng": 140.962846,
+"name": "スナック恵"
+},
+{
+"amenity": "bar",
+"id": "on11934526582",
+"lat": 35.694158,
+"lng": 139.813032,
+"name": "スナックみゆき"
+},
+{
+"amenity": "bar",
+"id": "on11975249295",
+"lat": 37.637495,
+"lng": 140.96101,
+"name": "スナックエンジェル"
+},
+{
+"amenity": "bar",
+"id": "on11975249296",
+"lat": 37.637495,
+"lng": 140.961045,
+"name": "スナックsmile"
+},
+{
+"amenity": "bar",
+"id": "on11975249297",
+"lat": 37.637493,
+"lng": 140.961085,
+"name": "Snackりんご"
+},
+{
+"amenity": "bar",
+"id": "on11975249443",
+"lat": 37.636866,
+"lng": 140.961603,
+"name": "Snackラヴ"
+},
+{
+"amenity": "bar",
+"id": "on11975348738",
+"lat": 37.637464,
+"lng": 140.963083,
+"name": "スナック AIAI"
+},
+{
+"amenity": "bar",
+"id": "on11993731531",
+"lat": 38.103463,
+"lng": 140.041887,
+"name": "スナックナナ"
+},
+{
+"amenity": "bar",
+"check_date": "2024-06-21",
+"id": "on11998688672",
+"lat": 36.038175,
+"lng": 139.40341,
+"name": "スナックさくら"
+},
+{
+"amenity": "bar",
+"check_date": "2024-06-21",
+"id": "on11998688703",
+"lat": 36.038059,
+"lng": 139.402104,
+"name": "スナック　ベルベ"
+},
+{
+"amenity": "bar",
+"check_date": "2024-06-29",
+"id": "on12018815683",
+"lat": 35.79513,
+"level": "1",
+"lng": 139.953728,
+"name": "スナック さらん"
+},
+{
+"amenity": "bar",
+"check_date": "2024-07-06",
+"id": "on12036154541",
+"lat": 34.785003,
+"level": "0",
+"lng": 135.536955,
+"name": "スナック ブレンド",
+"opening_hours": "Mo-Su,PH 20:00-24:00"
+},
+{
+"amenity": "bar",
+"id": "on12041844185",
+"lat": 34.737436,
+"level": "1",
+"lng": 135.400393,
+"name": "スナック由美"
+},
+{
+"amenity": "bar",
+"id": "on12058821259",
+"lat": 39.4619,
+"lng": 140.476154,
+"name": "SNACKJhony"
+},
+{
+"amenity": "bar",
+"check_date": "2024-07-23",
+"id": "on12069446669",
+"lat": 34.027857,
+"lng": 133.80554,
+"name": "スナック　希愛"
+},
+{
+"amenity": "bar",
+"id": "on12076331691",
+"lat": 34.708654,
+"level": "0",
+"lng": 135.526752,
+"name": "SNACK Az 都島店",
+"start_date": "2024-07-29"
+},
+{
+"amenity": "bar",
+"id": "on12101808319",
+"lat": 35.616305,
+"lng": 139.564063,
+"name": "Snack＆Pub　A"
+},
+{
+"amenity": "bar",
+"check_date": "2024-08-11",
+"id": "on12103946927",
+"lat": 34.791719,
+"level": "0",
+"lng": 135.545595,
+"name": "スナック千里の駅"
+},
+{
+"amenity": "bar",
+"id": "on12145206621",
+"lat": 35.874276,
+"lng": 139.645911,
+"name": "スナックみぃ"
+},
+{
+"addr:block_number": "26",
+"addr:city": "横手市",
+"addr:housenumber": "3",
+"addr:neighbourhood": "本町",
+"addr:province": "秋田県",
+"addr:quarter": "十文字町",
+"amenity": "restaurant",
+"cuisine": "japanese",
+"id": "on12169183340",
+"lat": 39.223408,
+"lng": 140.524533,
+"name": "パブスナック　エアポート",
+"opening_hours": "19:00-00:00",
+"phone": "0182-42-3028"
+},
+{
+"amenity": "bar",
+"id": "on12250606511",
+"lat": 35.381526,
+"lng": 139.921102,
+"name": "パブスナックChez moi",
+"phone": "+81-438-23-5005"
+},
+{
+"amenity": "bar",
+"id": "on12276952731",
+"lat": 35.851096,
+"lng": 139.881981,
+"name": "カラオケスナック れもん"
+},
+{
+"amenity": "bar",
+"check_date": "2024-10-31",
+"id": "on12301197399",
+"lat": 35.68289,
+"lng": 139.815497,
+"name": "カラオケスナックわびすけ"
+},
+{
+"amenity": "bar",
+"check_date": "2024-11-12",
+"id": "on12334218748",
+"lat": 34.791742,
+"level": "1",
+"lng": 135.545596,
+"name": "スナックひよこ"
+},
+{
+"amenity": "bar",
+"check_date": "2024-11-12",
+"id": "on12334218749",
+"lat": 34.791753,
+"level": "1",
+"lng": 135.545614,
+"name": "SNACK Nao"
+},
+{
+"amenity": "bar",
+"check_date": "2024-11-12",
+"id": "on12334218750",
+"lat": 34.79176,
+"level": "2",
+"lng": 135.545591,
+"name": "SNACK BAR Maira"
+},
+{
+"amenity": "bar",
+"check_date": "2024-11-12",
+"id": "on12334218751",
+"lat": 34.791778,
+"level": "3",
+"lng": 135.54556,
+"name": "スナック あ・うん"
+},
+{
+"amenity": "bar",
+"check_date": "2024-11-12",
+"id": "on12334218752",
+"lat": 34.791785,
+"level": "3",
+"lng": 135.545581,
+"name": "スナックみさこ"
+},
+{
+"amenity": "bar",
+"check_date": "2024-11-12",
+"id": "on12334218753",
+"lat": 34.791789,
+"level": "3",
+"lng": 135.545604,
+"name": "カラオケスナック カトレア"
+},
+{
+"amenity": "bar",
+"id": "on12386052855",
+"lat": 36.070805,
+"lng": 136.199863,
+"name": "スナックミッキー"
+},
+{
+"amenity": "bar",
+"id": "on12511672094",
+"lat": 35.52577,
+"lng": 139.718343,
+"name": "バブスナックFUMI"
+},
+{
+"amenity": "bar",
+"check_date": "2025-02-01",
+"id": "on12548037598",
+"lat": 37.231208,
+"lng": 136.907701,
+"name": "スナック 順子"
+},
+{
+"amenity": "bar",
+"check_date": "2025-02-01",
+"id": "on12548497201",
+"lat": 37.229136,
+"lng": 136.90459,
+"name": "スナック マイン"
+},
+{
+"amenity": "bar",
+"id": "on12592417414",
+"lat": 35.727128,
+"lng": 139.523074,
+"name": "スナック あい"
+},
+{
+"amenity": "bar",
+"id": "on12602284109",
+"lat": 35.446296,
+"lng": 139.630099,
+"name": "snack てつ"
+},
+{
+"amenity": "bar",
+"id": "on12609101057",
+"lat": 35.331579,
+"lng": 139.898564,
+"name": "スナックあかり"
+},
+{
+"amenity": "bar",
+"id": "on12609101064",
+"lat": 35.332136,
+"lng": 139.900429,
+"name": "SNACK 美織",
+"name:en": "SNACK miori"
+},
+{
+"amenity": "bar",
+"id": "on12609101068",
+"lat": 35.331268,
+"lng": 139.898973,
+"name": "SNACK FUGA"
+},
+{
+"amenity": "pub",
+"id": "on12622879914",
+"lat": 35.232643,
+"lng": 139.110274,
+"name": "スナック鼓祥"
+},
+{
+"amenity": "bar",
+"id": "on12749365876",
+"lat": 35.720813,
+"lng": 139.856522,
+"name": "スナック　仔猫"
+},
+{
+"amenity": "pub",
+"id": "on12754304043",
+"lat": 35.914445,
+"lng": 139.478093,
+"name": "スナック雫"
+},
+{
+"amenity": "pub",
+"id": "on12770378778",
+"lat": 35.350697,
+"lng": 139.531445,
+"name": "スナックちび"
+},
+{
+"amenity": "bar",
+"id": "on12777784569",
+"lat": 37.891328,
+"lng": 139.020151,
+"name": "カラオケスナックやすらぎ"
+},
+{
+"amenity": "bar",
+"id": "on12783590042",
+"lat": 35.351619,
+"lng": 139.532599,
+"name": "SNACK わっ！"
+},
+{
+"amenity": "bar",
+"id": "on12784643148",
+"lat": 35.699656,
+"lng": 139.769343,
+"name": "ネオスナック メンヘラノカベ"
+},
+{
+"amenity": "bar",
+"id": "on12784643151",
+"lat": 35.699684,
+"lng": 139.769366,
+"name": "スナックラフォーレ"
+},
+{
+"amenity": "bar",
+"id": "on12788197037",
+"lat": 35.3515,
+"lng": 139.532379,
+"name": "スナック シャトン"
+},
+{
+"amenity": "bar",
+"id": "on12788197038",
+"lat": 35.351534,
+"lng": 139.532388,
+"name": "SNACK わっ"
+},
+{
+"amenity": "bar",
+"id": "on12788206103",
+"lat": 35.351542,
+"lng": 139.532355,
+"name": "スナック 淳"
+},
+{
+"amenity": "bar",
+"id": "on12788245725",
+"lat": 35.351765,
+"lng": 139.532287,
+"name": "Snack キャスター"
+},
+{
+"amenity": "bar",
+"id": "on12788548098",
+"lat": 35.351603,
+"lng": 139.532089,
+"name": "パブスナック コリ"
+},
+{
+"amenity": "bar",
+"id": "on12788548099",
+"lat": 35.351624,
+"lng": 139.532102,
+"name": "SNACK さつき"
+},
+{
+"amenity": "bar",
+"id": "on12805573316",
+"lat": 35.408312,
+"lng": 139.591333,
+"name": "スナックきゃんでぃ〜"
+},
+{
+"amenity": "bar",
+"check_date": "2025-05-01",
+"id": "on12805965468",
+"lat": 35.258775,
+"lng": 139.159103,
+"name": "スナックべにばな"
+},
+{
+"amenity": "bar",
+"id": "on12843624021",
+"lat": 35.602473,
+"level": "1",
+"lng": 139.617377,
+"name": "スナックNORA"
+},
+{
+"amenity": "bar",
+"id": "on12873245026",
+"lat": 35.352214,
+"lng": 139.532861,
+"name": "Pub snack 絵理香"
+},
+{
+"amenity": "bar",
+"id": "on12873245030",
+"lat": 35.352252,
+"lng": 139.532822,
+"name": "スナック 都"
+},
+{
+"amenity": "bar",
+"id": "on12873263511",
+"lat": 35.35211,
+"lng": 139.532844,
+"name": "スナック チェリー"
+},
+{
+"amenity": "bar",
+"id": "on12873488157",
+"lat": 35.352029,
+"lng": 139.532638,
+"name": "スナック ぼいす"
+},
+{
+"addr:block_number": "4",
+"addr:city": "鴻巣市",
+"addr:housenumber": "26",
+"addr:neighbourhood": "筑波二丁目",
+"addr:province": "埼玉県",
+"amenity": "bar",
+"id": "on12873701548",
+"lat": 36.099301,
+"lng": 139.462764,
+"name": "カラオケ・スナック まゆみ",
+"opening_hours": "Mo-Su 13:00-23:00",
+"phone": "+81-80-5013-3206"
+},
+{
+"amenity": "bar",
+"id": "on12874452088",
+"lat": 35.351913,
+"lng": 139.532185,
+"name": "スナック 綾穂"
+},
+{
+"amenity": "bar",
+"id": "on12874572520",
+"lat": 35.351909,
+"lng": 139.532409,
+"name": "Snack Honey Rose"
+},
+{
+"amenity": "bar",
+"id": "on12874572526",
+"lat": 35.351894,
+"lng": 139.532379,
+"name": "小さなスナック"
+},
+{
+"amenity": "bar",
+"id": "on12874572532",
+"lat": 35.35188,
+"lng": 139.532488,
+"name": "入りやすいスナック大船"
+},
+{
+"amenity": "bar",
+"id": "on12874595210",
+"lat": 35.351958,
+"lng": 139.532252,
+"name": "スナック 由美子"
+},
+{
+"amenity": "bar",
+"id": "on12875317734",
+"lat": 35.351856,
+"lng": 139.532756,
+"name": "スナック ふれんど"
+},
+{
+"amenity": "bar",
+"id": "on12875320359",
+"lat": 35.351526,
+"lng": 139.532447,
+"name": "和風スナック 鎌倉"
+},
+{
+"addr:block_number": "3418",
+"addr:city": "鴻巣市",
+"addr:neighbourhood": "下忍",
+"addr:province": "埼玉県",
+"amenity": "bar",
+"id": "on12876829329",
+"lat": 36.104704,
+"lng": 139.462098,
+"name": "Snack bar KG",
+"opening_hours": "Tu-Su 20:00-24:00",
+"phone": "+81-90-9969-0878"
+},
+{
+"amenity": "bar",
+"id": "on12877104187",
+"lat": 35.353272,
+"lng": 139.532298,
+"name": "スナック つばさ"
+},
+{
+"amenity": "bar",
+"id": "on12882582870",
+"lat": 35.352692,
+"lng": 139.533741,
+"name": "スナック Melody"
+},
+{
+"addr:block_number": "2番",
+"addr:city": "大阪市",
+"addr:housenumber": "15号",
+"addr:neighbourhood": "3丁目",
+"addr:province": "大阪府",
+"addr:quarter": "西三国",
+"amenity": "bar",
+"check_date": "2025-06-07",
+"contact:instagram": "snack.shizu",
+"id": "on12893878419",
+"lat": 34.73838,
+"lng": 135.485829,
+"name": "スナック　静"
+},
+{
+"amenity": "bar",
+"check_date": "2025-06-07",
+"id": "on12893903080",
+"lat": 34.73842,
+"lng": 135.485797,
+"name": "スナック　美月"
+},
+{
+"addr:block_number": "2番",
+"addr:city": "大阪市",
+"addr:housenumber": "15号2F",
+"addr:neighbourhood": "3丁目",
+"addr:province": "大阪府",
+"addr:quarter": "西三国",
+"amenity": "bar",
+"check_date": "2025-10-28",
+"contact:instagram": "kanna.min",
+"contact:twitter": "k_setani",
+"id": "on12893905089",
+"lat": 34.738339,
+"lng": 135.485791,
+"name": "スナック 和灯",
+"opening_hours": "20:00-24:00; Sa-Su 11:00-24:00; We off"
+},
+{
+"amenity": "bar",
+"check_date": "2025-06-12",
+"id": "on12912651692",
+"lat": 34.776045,
+"lng": 135.547837,
+"name": "喫茶&スナック里佳"
+},
+{
+"amenity": "bar",
+"check_date": "2025-06-22",
+"id": "on12944216402",
+"lat": 35.568827,
+"lng": 139.551842,
+"name": "スナック ベルベットハーツ",
+"name:en": "Velvet hearts"
+},
+{
+"amenity": "bar",
+"id": "on12944688947",
+"lat": 34.695885,
+"lng": 135.194354,
+"name": "LIQUR&SNACK HALF TIME"
+},
+{
+"amenity": "bar",
+"id": "on13016674766",
+"lat": 37.918542,
+"lng": 139.060938,
+"name": "スナック来"
+},
+{
+"amenity": "bar",
+"check_date": "2026-04-28",
+"id": "on13018379964",
+"lat": 34.75811,
+"lng": 135.385729,
+"name": "スナック　ルナ"
+},
+{
+"amenity": "bar",
+"check_date": "2025-07-27",
+"id": "on13028157597",
+"lat": 34.720592,
+"lng": 135.483252,
+"name": "スナックK子",
+"name:en": "Snack Keiko"
+},
+{
+"amenity": "bar",
+"check_date": "2025-07-30",
+"id": "on13036603911",
+"lat": 36.106084,
+"lng": 139.972843,
+"name": "スナックパッション"
+},
+{
+"amenity": "bar",
+"id": "on13037049874",
+"lat": 35.735406,
+"lng": 139.75189,
+"name": "スナック らんちゃん♪"
+},
+{
+"amenity": "bar",
+"id": "on13039252911",
+"lat": 34.823916,
+"lng": 137.377046,
+"name": "スナック ロマンス"
+},
+{
+"amenity": "cafe",
+"check_date": "2025-08-10",
+"cuisine": "coffee_shop",
+"id": "on13060988924",
+"lat": 34.048016,
+"lng": 134.547807,
+"name": "スナック雑談",
+"opening_hours": "Su 06:00-12:00",
+"outdoor_seating": "yes",
+"payment:cash": "yes",
+"payment:credit_cards": "no"
+},
+{
+"amenity": "bar",
+"id": "on13086541989",
+"lat": 35.695814,
+"lng": 139.812647,
+"name": "スナックALU ALU"
+},
+{
+"amenity": "bar",
+"id": "on13086541995",
+"lat": 35.695753,
+"lng": 139.812643,
+"name": "スナック夢美"
+},
+{
+"amenity": "bar",
+"check_date": "2025-08-21",
+"id": "on13086871093",
+"lat": 34.776847,
+"level": "0",
+"lng": 135.547701,
+"name": "スナックミルキー"
+},
+{
+"amenity": "bar",
+"id": "on13115718833",
+"lat": 37.920669,
+"lng": 139.10656,
+"name": "スナック寿じゅ"
+},
+{
+"amenity": "pub",
+"id": "on13132528651",
+"lat": 37.922994,
+"lng": 139.122435,
+"name": "スナック　より道"
+},
+{
+"amenity": "pub",
+"id": "on13176877922",
+"lat": 37.910295,
+"lng": 140.113817,
+"name": "スナックマドンナ"
+},
+{
+"amenity": "bar",
+"check_date": "2025-10-02",
+"id": "on13188799303",
+"lat": 34.788681,
+"level": "1",
+"lng": 135.529282,
+"name": "カラオケスナック デジャヴ"
+},
+{
+"amenity": "bar",
+"check_date": "2025-10-05",
+"id": "on13197431134",
+"lat": 35.568267,
+"level": "0",
+"lng": 139.548979,
+"name": "スナック ジジ",
+"name:en": "SNACK jiji",
+"opening_hours": "Mo-Sa 12:00-17:00,19:00-24:00; Su off"
+},
+{
+"addr:block_number": "17",
+"addr:city": "青梅市",
+"addr:housenumber": "1",
+"addr:neighbourhood": "5",
+"addr:province": "東京都",
+"addr:quarter": "河辺町",
+"amenity": "pub",
+"id": "on13198153726",
+"lat": 35.781843,
+"level": "0",
+"lng": 139.286008,
+"name": "スナックひろみ",
+"phone": "+81-428-24-7745"
+},
+{
+"amenity": "bar",
+"id": "on13206154306",
+"lat": 37.926709,
+"lng": 139.095068,
+"name": "スナック　タウン"
+},
+{
+"amenity": "bar",
+"id": "on13370945320",
+"lat": 37.863678,
+"lng": 139.016487,
+"name": "スナック歩歩"
+},
+{
+"addr:city": "千歳市",
+"addr:province": "北海道",
+"addr:quarter": "清水町",
+"amenity": "bar",
+"id": "on13378199155",
+"lat": 42.822858,
+"lng": 141.64827,
+"name": "スナックcherNoir",
+"website": "https://kh84smga.autosns.app/line"
+},
+{
+"amenity": "bar",
+"id": "on13378207797",
+"lat": 34.708715,
+"level": "0",
+"lng": 137.712686,
+"name": "スナック M",
+"name:ja-Hira": "えむ"
+},
+{
+"amenity": "pub",
+"id": "on13427931208",
+"lat": 35.698478,
+"lng": 139.814643,
+"name": "スナックみちのく"
+},
+{
+"amenity": "pub",
+"id": "on13427931210",
+"lat": 35.69848,
+"lng": 139.814668,
+"name": "スナックMARINE.S"
+},
+{
+"amenity": "bar",
+"id": "on13428047444",
+"lat": 34.541156,
+"lng": 133.59437,
+"name": "スナックパントマイム"
+},
+{
+"amenity": "bar",
+"id": "on13428548509",
+"lat": 34.684486,
+"lng": 133.958551,
+"name": "スナック 赤坂",
+"phone": "+81-86-275-5017"
+},
+{
+"amenity": "bar",
+"id": "on13432284515",
+"lat": 34.731507,
+"lng": 134.850645,
+"name": "スナックちゃちゃ"
+},
+{
+"amenity": "bar",
+"id": "on13432284516",
+"lat": 34.731506,
+"lng": 134.850658,
+"name": "カラオケ&スナックかよ"
+},
+{
+"amenity": "bar",
+"id": "on13436809251",
+"lat": 37.844925,
+"lng": 139.009256,
+"name": "スナック　レ　ミューズ"
+},
+{
+"amenity": "pub",
+"id": "on13444744240",
+"lat": 35.698749,
+"lng": 139.814244,
+"name": "スナック ヒロ"
+},
+{
+"amenity": "bar",
+"id": "on13536381074",
+"lat": 35.705126,
+"lng": 139.776554,
+"name": "Korea snack bar"
+},
+{
+"amenity": "bar",
+"id": "on13565912672",
+"lat": 35.738286,
+"lng": 139.489749,
+"name": "スナック ロッヂ"
+},
+{
+"amenity": "bar",
+"id": "on13588965700",
+"lat": 34.563929,
+"lng": 135.637363,
+"name": "スナック優"
+},
+{
+"amenity": "bar",
+"id": "on13626080243",
+"lat": 35.713315,
+"lng": 139.36104,
+"name": "スナックふれんど"
+},
+{
+"amenity": "pub",
+"id": "on1366707046",
+"lat": 35.730619,
+"lng": 139.476267,
+"name": "スナック みち",
+"name:ja-Hira": "スナック みち"
+},
+{
+"amenity": "bar",
+"check_date": "2026-03-26",
+"id": "on13679671188",
+"lat": 38.248002,
+"lng": 140.339235,
+"name": "SNACKのうぶる"
+},
+{
+"amenity": "bar",
+"id": "on13687418142",
+"lat": 35.920351,
+"lng": 139.482093,
+"name": "スナックれん"
+},
+{
+"amenity": "bar",
+"check_date": "2026-03-31",
+"id": "on13694820109",
+"lat": 34.694317,
+"lng": 135.472833,
+"name": "Snack Yumuko"
+},
+{
+"amenity": "bar",
+"description": "Japanese snack bar with karaoke",
+"id": "on13703318853",
+"karaoke": "yes",
+"lat": 35.85365,
+"lng": 139.322287,
+"name": "Snack Tsubaki",
+"phone": "+81-90-3598-4012"
+},
+{
+"amenity": "bar",
+"id": "on13739427125",
+"lat": 35.808053,
+"level": "0",
+"lng": 139.455298,
+"name": "スナック スミレ"
+},
+{
+"amenity": "bar",
+"id": "on13739427127",
+"lat": 35.808009,
+"level": "0",
+"lng": 139.455347,
+"name": "スナック 遊"
+},
+{
+"amenity": "bar",
+"id": "on13788780088",
+"lat": 35.590354,
+"lng": 139.617548,
+"name": "スナックいざかや　タイム2"
+},
+{
+"amenity": "bar",
+"id": "on13810213168",
+"lat": 36.136688,
+"lng": 139.389176,
+"name": "スナックFELIZ"
+},
+{
+"amenity": "bar",
+"id": "on13848008184",
+"lat": 34.66997,
+"lng": 134.093237,
+"name": "カラオケスナック 烏城千恵の店",
+"phone": "+81-869-22-0334"
+},
+{
+"amenity": "bar",
+"id": "on13872531806",
+"lat": 34.681661,
+"level": "6",
+"lng": 135.46627,
+"name": "スナックわがまま"
+},
+{
+"amenity": "bar",
+"id": "on13890430522",
+"lat": 37.891962,
+"lng": 138.99218,
+"name": "スナック　Woman"
+},
+{
+"addr:floor": "1",
+"amenity": "bar",
+"check_date": "2026-05-31",
+"id": "on13897951801",
+"lat": 34.73824,
+"lng": 135.484756,
+"name": "スナック エイト",
+"phone": "08091697251",
+"website": "https://www.instagram.com/eig_ht392"
+},
+{
+"addr:floor": "0",
+"amenity": "bar",
+"check_date": "2026-05-31",
+"id": "on13897974760",
+"lat": 34.73843,
+"lng": 135.486551,
+"name": "スナック　Kana"
+},
+{
+"amenity": "pub",
+"id": "on1393610712",
+"lat": 35.714878,
+"lng": 139.68539,
+"name": "スナック K"
+},
+{
+"amenity": "pub",
+"id": "on1393610715",
+"lat": 35.714962,
+"lng": 139.686204,
+"name": "スナックさち"
+},
+{
+"addr:block_number": "2-21",
+"addr:city": "宇都宮市",
+"addr:housenumber": "304",
+"addr:province": "栃木県",
+"addr:quarter": "泉町",
+"amenity": "bar",
+"id": "on13959226268",
+"lat": 36.562786,
+"lng": 139.879844,
+"name": "うっちゃりスナックポチャリス"
+},
+{
+"amenity": "restaurant",
+"check_date": "2026-06-27",
+"contact:facebook": "https://www.facebook.com/people/%E3%82%B9%E3%83%8A%E3%83%83%E3%82%AF%E9%87%8E%E3%81%84%E3%81%A1%E3%81%94/100045247013422/",
+"contact:instagram": "https://www.instagram.com/noichigo1125",
+"id": "on13962105426",
+"lat": 35.734614,
+"lng": 139.81976,
+"name": "スナック野いちご",
+"name:en": "Snack"
+},
+{
+"amenity": "bar",
+"id": "on14013703936",
+"lat": 37.875833,
+"lng": 138.963276,
+"name": "スナック　まき"
+},
+{
+"addr:block_number": "350",
+"addr:city": "鴻巣市",
+"addr:neighbourhood": "三ツ木",
+"addr:province": "埼玉県",
+"amenity": "bar",
+"id": "on14055975054",
+"lat": 36.09346,
+"lng": 139.471973,
+"name": "スナックUran",
+"opening_hours": "We-Su 19:00-24:00",
+"phone": "+81-48-547-3115"
+},
+{
+"addr:housenumber": "１一６",
+"amenity": "pub",
+"contact:facebook": "6丁目川反ルーム巣",
+"contact:instagram": "6___rooms___6",
+"contact:twitter": "abu95800083",
+"id": "on14072129701",
+"lat": 39.711988,
+"lng": 140.116618,
+"name": "ネオスナック 花園",
+"opening_hours": "We-Mo 21:00-03:00",
+"phone": "050-1507-3763"
+},
+{
+"addr:housenumber": "1丁目１４",
+"amenity": "pub",
+"contact:instagram": "iris6.19",
+"id": "on14072542801",
+"lat": 35.907209,
+"lng": 139.625634,
+"name": "スナックキャバクラ IRIS",
+"opening_hours": "Mo-Su 20:00-00:00",
+"phone": "090-1188-8539"
+},
+{
+"amenity": "pub",
+"id": "on14076015557",
+"lat": 37.83824,
+"lng": 138.944825,
+"name": "居酒屋スナック伊助"
+},
+{
+"amenity": "restaurant",
+"check_date": "2026-08-08",
+"id": "on14079679608",
+"lat": 34.672421,
+"lng": 134.533623,
+"name": "スナック鎌倉"
+},
+{
+"amenity": "bar",
+"check_date": "2026-08-14",
+"id": "on14095862324",
+"lat": 35.14126,
+"lng": 139.089125,
+"name": "スナック銀河"
+},
+{
+"addr:block_number": "16",
+"addr:city": "青梅市",
+"addr:housenumber": "7",
+"addr:neighbourhood": "5",
+"addr:province": "東京都",
+"addr:quarter": "河辺町",
+"amenity": "bar",
+"id": "on14113261855",
+"lat": 35.782708,
+"level": "0",
+"lng": 139.285972,
+"name": "スナック KOT"
+},
+{
+"amenity": "cafe",
+"id": "on14118127568",
+"lat": 37.849358,
+"lng": 138.918689,
+"name": "スナック　喫茶　狸穴"
+},
+{
+"amenity": "bar",
+"check_date": "2026-08-31",
+"id": "on14135333082",
+"lat": 34.958307,
+"lng": 137.086635,
+"name": "snack Mellow"
+},
+{
+"amenity": "bar",
+"check_date": "2026-08-31",
+"id": "on14136952213",
+"lat": 34.952413,
+"lng": 137.091317,
+"name": "スナック Room"
+},
+{
+"amenity": "bar",
+"check_date": "2026-09-05",
+"id": "on14152962414",
+"lat": 34.957652,
+"lng": 137.090187,
+"name": "タイスナック タイタイ"
+},
+{
+"amenity": "bar",
+"check_date": "2026-09-10",
+"id": "on14169848715",
+"lat": 34.98727,
+"lng": 137.082534,
+"name": "スナック チャーミング"
+},
+{
+"amenity": "bar",
+"check_date": "2026-09-10",
+"id": "on14169848716",
+"lat": 34.987317,
+"lng": 137.082571,
+"name": "スナック New M&A"
+},
+{
+"amenity": "bar",
+"id": "on14177882281",
+"lat": 35.73318,
+"level": "2",
+"lng": 139.712049,
+"name": "スナック パンザマスト"
+},
+{
+"amenity": "bar",
+"id": "on14178830826",
+"lat": 38.229174,
+"lng": 140.884201,
+"name": "スナック もも"
+},
+{
+"amenity": "bar",
+"check_date": "2026-08-02",
+"id": "on14180573879",
+"lat": 34.394207,
+"lng": 132.445986,
+"name": "カラオケスナック 久美"
+},
+{
+"amenity": "bar",
+"id": "on14180710118",
+"lat": 38.229169,
+"lng": 140.884336,
+"name": "スナック 麗"
+},
+{
+"amenity": "bar",
+"id": "on1421876363",
+"lat": 35.548317,
+"lng": 139.718727,
+"name": "スナック やよい"
+},
+{
+"amenity": "bar",
+"check_date": "2026-10-04",
+"id": "on14247847310",
+"lat": 34.963154,
+"lng": 137.08988,
+"name": "スナック ラブ"
+},
+{
+"amenity": "bar",
+"check_date": "2026-10-04",
+"id": "on14247847315",
+"lat": 34.963123,
+"lng": 137.089376,
+"name": "スナック ユミ"
+},
+{
+"amenity": "bar",
+"id": "on14252455314",
+"lat": 35.598332,
+"lng": 139.33236,
+"name": "Snack Plum"
+},
+{
+"amenity": "bar",
+"check_date": "2026-10-06",
+"id": "on14252953921",
+"lat": 34.960693,
+"lng": 137.094842,
+"name": "スナック モンブラン"
+},
+{
+"amenity": "bar",
+"check_date": "2026-06-19",
+"id": "on14277154819",
+"lat": 34.06584,
+"lng": 134.549928,
+"name": "スナック 元禄"
+},
+{
+"addr:floor": "4",
+"amenity": "bar",
+"check_date": "2026-06-19",
+"id": "on14277282427",
+"lat": 34.066553,
+"level": "3",
+"lng": 134.549489,
+"name": "SNACK 春"
+},
+{
+"addr:floor": "2",
+"amenity": "bar",
+"check_date": "2026-06-19",
+"id": "on14280531776",
+"lat": 34.066433,
+"level": "1",
+"lng": 134.549498,
+"name": "SNACK Cheri"
+},
+{
+"addr:floor": "1",
+"amenity": "bar",
+"check_date": "2026-06-19",
+"id": "on14283590838",
+"lat": 34.065568,
+"level": "0",
+"lng": 134.54933,
+"name": "スナック 華日和"
+},
+{
+"amenity": "bar",
+"id": "on14285460457",
+"lat": 37.761788,
+"lng": 138.893843,
+"name": "スナックサンパギータ"
+},
+{
+"addr:block_number": "11-25",
+"addr:city": "天童市東本町",
+"addr:housenumber": "994-0026",
+"addr:neighbourhood": "2丁目",
+"addr:province": "山形県",
+"addr:quarter": "東本町",
+"amenity": "bar",
+"contact:instagram": "https://www.instagram.com/urara_tendo?dlrf=MWJ0ZzBkYTBpZGxoaA%3D%3D&utm_source=qr",
+"id": "on14285461087",
+"lat": 38.361026,
+"lng": 140.380311,
+"name": "スナック麗～うらら～",
+"opening_hours": "20:00-24:00",
+"payment:cash": "yes",
+"payment:credit_cards": "yes",
+"smoking": "yes",
+"website": "https://snack-urara.raiki1131.chatgpt.site/",
+"wheelchair": "limited"
+},
+{
+"addr:floor": "4",
+"amenity": "bar",
+"check_date": "2026-06-19",
+"id": "on14287123443",
+"lat": 34.065503,
+"level": "3",
+"lng": 134.549791,
+"name": "SNACK MIKO"
+},
+{
+"amenity": "bar",
+"check_date": "2026-06-19",
+"id": "on14290342453",
+"lat": 34.064873,
+"level": "0",
+"lng": 134.549285,
+"name": "スナック フレンド"
+},
+{
+"amenity": "bar",
+"id": "on1429601999",
+"lat": 37.346779,
+"lng": 139.319164,
+"name": "スナック優"
+},
+{
+"amenity": "cafe",
+"check_date": "2026-10-22",
+"id": "on14309326529",
+"lat": 34.682816,
+"level": "0",
+"lng": 135.451744,
+"name": "喫茶・スナック鈴らん",
+"phone": "+81 6-6464-3313"
+},
+{
+"amenity": "bar",
+"id": "on14322500696",
+"lat": 37.757785,
+"lng": 138.886228,
+"name": "スナック　ジャピーノ"
+},
+{
+"amenity": "bar",
+"id": "on14324644725",
+"lat": 37.755765,
+"lng": 138.888778,
+"name": "スナック　ヤン"
+},
+{
+"amenity": "bar",
+"id": "on1433169650",
+"lat": 35.152374,
+"lng": 137.538062,
+"name": "スナック　ミッキー"
+},
+{
+"amenity": "bar",
+"id": "on14344910992",
+"karaoke": "yes",
+"lat": 34.704806,
+"level": "0",
+"lng": 137.709061,
+"name": "スナック 春夏冬",
+"name:ja-Hira": "あきない"
+},
+{
+"amenity": "bar",
+"id": "on14356268409",
+"lat": 34.751794,
+"lng": 138.775661,
+"name": "スナックラッキー"
+},
+{
+"addr:block_number": "2-20",
+"addr:city": "渋谷区",
+"addr:neighbourhood": "円山町",
+"addr:province": "東京都",
+"amenity": "bar",
+"contact:instagram": "https://www.instagram.com/shibuya_yawaragi/",
+"id": "on14380641301",
+"lat": 35.658777,
+"lng": 139.694922,
+"name": "スナック 和",
+"name:en": "Snack Yawaragi",
+"opening_hours": "Mo-Th 19:00-03:00; Fr 19:00-05:00"
+},
+{
+"amenity": "bar",
+"check_date": "2026-11-19",
+"id": "on14395394769",
+"lat": 34.671546,
+"level": "0",
+"lng": 135.461319,
+"name": "SNACKすきやねんTONKO",
+"opening_hours": "18:00-23:00"
+},
+{
+"amenity": "pub",
+"id": "on1441129093",
+"lat": 35.659148,
+"lng": 139.531584,
+"name": "スナックK"
+},
+{
+"amenity": "pub",
+"id": "on1441129167",
+"lat": 35.656891,
+"lng": 139.531471,
+"name": "スナック せみ",
+"name:en": "Snack Semi"
+},
+{
+"amenity": "bar",
+"id": "on14432285796",
+"lat": 35.587877,
+"lng": 139.629933,
+"name": "スナックバー　星晴"
+},
+{
+"amenity": "pub",
+"id": "on1444212681",
+"lat": 35.542282,
+"lng": 139.459274,
+"name": "スナック ひまわり"
+},
+{
+"amenity": "bar",
+"check_date": "2026-12-09",
+"id": "on14471158566",
+"lat": 34.684115,
+"level": "0",
+"lng": 135.458042,
+"name": "カラオケスナックのん"
+},
+{
+"amenity": "pub",
+"id": "on1569197412",
+"lat": 35.700942,
+"lng": 139.584208,
+"name": "スナック ぴかそ",
+"outdoor_seating": "no"
+},
+{
+"amenity": "pub",
+"id": "on1610282136",
+"lat": 35.502088,
+"lng": 139.408021,
+"name": "唄スナック ミチ"
+},
+{
+"addr:block_number": "16",
+"addr:city": "青梅市",
+"addr:housenumber": "8",
+"addr:neighbourhood": "5",
+"addr:province": "東京都",
+"addr:quarter": "河辺町",
+"amenity": "bar",
+"id": "on1655928921",
+"lat": 35.782635,
+"level": "0",
+"lng": 139.28596,
+"name": "歌謡スナック 美山",
+"phone": "+81-428-84-0696"
+},
+{
+"amenity": "pub",
+"id": "on1663548617",
+"lat": 35.066326,
+"lng": 137.553598,
+"name": "スナック崎"
+},
+{
+"amenity": "pub",
+"id": "on1683031168",
+"lat": 35.537912,
+"lng": 139.670089,
+"name": "スナック ゆり",
+"opening_hours": "Th off"
+},
+{
+"amenity": "pub",
+"id": "on1881824294",
+"lat": 35.746575,
+"level": "1",
+"lng": 139.719414,
+"name": "スナック ルポ",
+"name:en": "Rupo"
+},
+{
+"amenity": "pub",
+"id": "on1881824295",
+"lat": 35.746504,
+"level": "1",
+"lng": 139.719359,
+"name": "スナック 恋",
+"name:en": "Koi"
+},
+{
+"amenity": "pub",
+"id": "on1900408925",
+"lat": 35.777836,
+"level": "1",
+"lng": 139.685879,
+"name": "スナック みやび",
+"name:ja-Hira": "スナック みやび"
+},
+{
+"amenity": "pub",
+"id": "on1998546739",
+"lat": 35.661817,
+"level": "-1",
+"lng": 139.412442,
+"name": "カラオケスナック はとぽっぽ"
+},
+{
+"amenity": "pub",
+"id": "on2008300958",
+"lat": 34.971323,
+"lng": 139.095,
+"name": "スナック パートナー"
+},
+{
+"amenity": "pub",
+"id": "on2027819289",
+"lat": 35.563952,
+"lng": 139.409201,
+"name": "スナック カルチェ",
+"name:en": "Snack Cartier",
+"name:ja-Hira": "スナック カルチェ"
+},
+{
+"amenity": "bar",
+"id": "on2052385226",
+"lat": 37.50649,
+"lng": 139.934004,
+"name": "スナックエール",
+"wheelchair": "limited"
+},
+{
+"amenity": "pub",
+"id": "on2061455294",
+"lat": 35.688932,
+"lng": 139.599904,
+"name": "SNACK ゆき",
+"outdoor_seating": "no"
+},
+{
+"amenity": "pub",
+"id": "on2119013392",
+"lat": 34.68396,
+"lng": 139.435499,
+"name": "スナック福助"
+},
+{
+"amenity": "pub",
+"id": "on2130165760",
+"lat": 35.67137,
+"lng": 139.489893,
+"name": "スナック 香奈"
+},
+{
+"amenity": "pub",
+"id": "on2138601201",
+"lat": 35.655052,
+"lng": 139.33676,
+"name": "スナック ニューマイヤミ"
+},
+{
+"amenity": "bar",
+"id": "on2140100285",
+"lat": 35.768088,
+"lng": 139.30854,
+"name": "スナック しづか"
+},
+{
+"amenity": "bar",
+"id": "on2147784463",
+"lat": 35.996931,
+"lng": 139.559338,
+"name": "スナック 忍",
+"phone": "+81 48-786-6862"
+},
+{
+"amenity": "cafe",
+"id": "on2168880951",
+"lat": 36.063047,
+"lng": 136.222455,
+"name": "喫茶&スナック 古城"
+},
+{
+"amenity": "pub",
+"id": "on2168885934",
+"lat": 35.671848,
+"lng": 139.609693,
+"name": "スナック フェート"
+},
+{
+"amenity": "bar",
+"id": "on2187253815",
+"lat": 36.066976,
+"lng": 136.215015,
+"name": "スナックtotto",
+"wheelchair": "no"
+},
+{
+"amenity": "bar",
+"id": "on2188483714",
+"lat": 36.066977,
+"lng": 136.214333,
+"name": "和風スナック 広小路"
+},
+{
+"amenity": "bar",
+"id": "on2188484268",
+"lat": 36.06665,
+"lng": 136.214563,
+"name": "スナック 稚"
+},
+{
+"amenity": "bar",
+"id": "on2204189490",
+"lat": 35.433369,
+"lng": 139.6047,
+"name": "スナック ふーみん"
+},
+{
+"amenity": "bar",
+"id": "on2204347151",
+"lat": 35.437273,
+"lng": 139.614471,
+"name": "スナック萩"
+},
+{
+"amenity": "bar",
+"id": "on2207925140",
+"lat": 35.394774,
+"lng": 139.610213,
+"name": "ファミリースナック 光子",
+"name:en": "Snack Mitsuko"
+},
+{
+"amenity": "bar",
+"id": "on2209576008",
+"lat": 35.393861,
+"lng": 139.614206,
+"name": "スナック ココナッツ"
+},
+{
+"amenity": "pub",
+"id": "on2228875915",
+"lat": 35.38599,
+"lng": 139.618229,
+"name": "スナック&小料理 螢"
+},
+{
+"amenity": "bar",
+"id": "on2251483992",
+"lat": 35.343425,
+"lng": 139.622979,
+"name": "喫茶スナック ぬくぬく"
+},
+{
+"amenity": "bar",
+"id": "on2251485505",
+"lat": 35.343452,
+"lng": 139.622991,
+"name": "スナック有里"
+},
+{
+"amenity": "bar",
+"id": "on2262626510",
+"lat": 35.433097,
+"lng": 139.604974,
+"name": "カラオケ スナック 押し花"
+},
+{
+"amenity": "nightclub",
+"id": "on2264274065",
+"lat": 35.43308,
+"lng": 139.603361,
+"name": "フィリピンスナック マラカニャン"
+},
+{
+"amenity": "bar",
+"id": "on2264274846",
+"lat": 35.433137,
+"lng": 139.603434,
+"name": "パブ スナック ひまわり"
+},
+{
+"amenity": "bar",
+"id": "on2272361670",
+"lat": 35.875623,
+"lng": 139.430464,
+"name": "スナック麓"
+},
+{
+"amenity": "bar",
+"id": "on2275015989",
+"lat": 36.326959,
+"lng": 138.422289,
+"name": "スナックこぶし"
+},
+{
+"amenity": "bar",
+"id": "on2275122259",
+"lat": 36.327421,
+"lng": 138.422877,
+"name": "スナック ラブリー"
+},
+{
+"amenity": "bar",
+"id": "on2276767974",
+"lat": 35.397157,
+"lng": 139.616126,
+"name": "スナック極楽とんぼ"
+},
+{
+"amenity": "bar",
+"id": "on2276768467",
+"lat": 35.397196,
+"lng": 139.61616,
+"name": "スナック 絹"
+},
+{
+"amenity": "bar",
+"id": "on2276828209",
+"lat": 35.396834,
+"lng": 139.614935,
+"name": "カラオケスナック ボン"
+},
+{
+"amenity": "bar",
+"id": "on2276829224",
+"lat": 35.396847,
+"lng": 139.614775,
+"name": "カラオケスナックひまわり"
+},
+{
+"amenity": "bar",
+"id": "on2276829542",
+"lat": 35.396792,
+"lng": 139.614773,
+"name": "スナック 花束ブーケ"
+},
+{
+"amenity": "bar",
+"id": "on2276829757",
+"lat": 35.396824,
+"lng": 139.614644,
+"name": "パブスナック 姫香"
+},
+{
+"amenity": "bar",
+"id": "on2277973931",
+"lat": 37.495441,
+"lng": 139.92602,
+"name": "スナックアトリエ",
+"wheelchair": "limited"
+},
+{
+"amenity": "bar",
+"id": "on2287636286",
+"lat": 38.2272,
+"lng": 140.721392,
+"name": "スナック エム"
+},
+{
+"amenity": "bar",
+"id": "on2288730940",
+"lat": 38.329536,
+"lng": 140.616229,
+"name": "スナック喫茶 ツーセブン80"
+},
+{
+"amenity": "bar",
+"id": "on2290006511",
+"lat": 38.744779,
+"lng": 140.718401,
+"name": "スナック ドルフィン"
+},
+{
+"amenity": "bar",
+"id": "on2290016149",
+"lat": 38.742245,
+"lng": 140.715695,
+"name": "フィリピンスナック エマリ"
+},
+{
+"amenity": "bar",
+"id": "on2290060437",
+"lat": 38.744049,
+"lng": 140.718201,
+"name": "和風スナック 遊"
+},
+{
+"amenity": "bar",
+"id": "on2290063456",
+"lat": 38.743461,
+"lng": 140.71731,
+"name": "スナック 蓮"
+},
+{
+"amenity": "bar",
+"id": "on2290064249",
+"lat": 38.743389,
+"lng": 140.717182,
+"name": "スナック 乾杯"
+},
+{
+"amenity": "pub",
+"id": "on2292318700",
+"lat": 35.942739,
+"lng": 136.181503,
+"name": "スナック喫茶 かくれんぼ",
+"wheelchair": "no"
+},
+{
+"amenity": "pub",
+"id": "on2314473397",
+"lat": 35.748416,
+"lng": 139.827012,
+"name": "スナック真利",
+"name:en": "Mari"
+},
+{
+"amenity": "pub",
+"id": "on2315877288",
+"lat": 35.745988,
+"lng": 139.826742,
+"name": "スナック花旺日"
+},
+{
+"amenity": "restaurant",
+"id": "on2318092482",
+"lat": 35.527799,
+"lng": 139.696938,
+"name": "珈琲＆スナック カプリーヌ"
+},
+{
+"amenity": "pub",
+"id": "on2340430340",
+"lat": 35.554433,
+"lng": 139.728389,
+"name": "SNACK FUJI"
+},
+{
+"amenity": "pub",
+"id": "on2425318017",
+"lat": 43.231707,
+"lng": 143.292331,
+"name": "スナック話"
+},
+{
+"amenity": "pub",
+"id": "on2509109901",
+"lat": 35.303376,
+"lng": 136.802703,
+"name": "スナック　コマヤ"
+},
+{
+"amenity": "pub",
+"id": "on2547716522",
+"lat": 35.693421,
+"lng": 139.569723,
+"name": "スナック ちょこっと"
+},
+{
+"amenity": "pub",
+"id": "on2554188890",
+"lat": 35.498334,
+"lng": 139.448392,
+"name": "パブスナック ヒロ",
+"name:en": "Hiro"
+},
+{
+"amenity": "bar",
+"id": "on2558158433",
+"lat": 35.779543,
+"lng": 139.723481,
+"name": "スナックポケット"
+},
+{
+"amenity": "bar",
+"food": "no",
+"id": "on2558184697",
+"lat": 35.782757,
+"lng": 139.721943,
+"name": "Snack Sele"
+},
+{
+"amenity": "pub",
+"id": "on2560716757",
+"lat": 34.699721,
+"lng": 135.778454,
+"name": "バー & スナック くにひろ"
+},
+{
+"amenity": "pub",
+"id": "on2573216223",
+"lat": 35.780089,
+"lng": 139.72659,
+"name": "Snack ニューセレ",
+"name:en": "Snack New Sere"
+},
+{
+"amenity": "pub",
+"id": "on2573216225",
+"lat": 35.780099,
+"lng": 139.726613,
+"name": "スナック リーベ",
+"name:en": "Snack Liebe"
+},
+{
+"amenity": "pub",
+"id": "on2573216226",
+"lat": 35.780147,
+"lng": 139.726594,
+"name": "スナック 英恵",
+"name:en": "Snack Hanae"
+},
+{
+"amenity": "bar",
+"id": "on2636302224",
+"lat": 37.496573,
+"lng": 139.925259,
+"name": "和風スナック英"
+},
+{
+"amenity": "bar",
+"id": "on2639756889",
+"lat": 37.495061,
+"lng": 139.930832,
+"name": "スナック 香おる"
+},
+{
+"amenity": "pub",
+"id": "on2665232694",
+"lat": 34.697131,
+"lng": 135.779745,
+"name": "スナック 篠"
+},
+{
+"amenity": "pub",
+"id": "on2700024250",
+"lat": 35.684907,
+"lng": 137.926543,
+"name": "スナックスズラン"
+},
+{
+"amenity": "pub",
+"id": "on2700024460",
+"lat": 35.676359,
+"lng": 137.925644,
+"name": "スナック和"
+},
+{
+"amenity": "pub",
+"id": "on2701216301",
+"lat": 35.694254,
+"lng": 137.91535,
+"name": "和風スナックちむちむ"
+},
+{
+"amenity": "bar",
+"id": "on2847439476",
+"lat": 35.429848,
+"lng": 139.61016,
+"name": "スナック まどか"
+},
+{
+"amenity": "bar",
+"id": "on2849693263",
+"lat": 35.429672,
+"lng": 139.609035,
+"name": "スナック 風船"
+},
+{
+"amenity": "bar",
+"id": "on2876407821",
+"lat": 35.287245,
+"lng": 136.772277,
+"name": "スナック　シルバースプーン"
+},
+{
+"amenity": "bar",
+"id": "on2949086934",
+"lat": 35.430906,
+"lng": 139.609272,
+"name": "スナック オアシス"
+},
+{
+"amenity": "bar",
+"id": "on2954047833",
+"lat": 35.425688,
+"lng": 139.60323,
+"name": "スナック フレンチ"
+},
+{
+"amenity": "bar",
+"id": "on2972944616",
+"lat": 38.050184,
+"lng": 140.167859,
+"name": "スナック白龍"
+},
+{
+"amenity": "pub",
+"id": "on2980501935",
+"lat": 42.343016,
+"lng": 141.026898,
+"name": "スナックアバウト"
+},
+{
+"amenity": "bar",
+"id": "on3021543482",
+"lat": 35.436226,
+"lng": 139.617549,
+"name": "snack むーんばりー"
+},
+{
+"amenity": "nightclub",
+"id": "on3040772470",
+"lat": 35.457338,
+"lng": 139.601882,
+"name": "パブスナック アローザ"
+},
+{
+"amenity": "nightclub",
+"id": "on3040831327",
+"lat": 35.454602,
+"lng": 139.605125,
+"name": "スナック ジュテーム"
+},
+{
+"amenity": "nightclub",
+"id": "on3043570053",
+"lat": 35.456322,
+"lng": 139.605972,
+"name": "スナック 再会"
+},
+{
+"amenity": "bar",
+"id": "on3053488056",
+"lat": 35.423171,
+"lng": 139.601382,
+"name": "スナック モーリ"
+},
+{
+"amenity": "nightclub",
+"id": "on3076179257",
+"lat": 35.45685,
+"lng": 139.605025,
+"name": "カラオケスナック チェルシー"
+},
+{
+"amenity": "nightclub",
+"id": "on3076179260",
+"lat": 35.45674,
+"lng": 139.604972,
+"name": "パブスナック ブーゲン"
+},
+{
+"amenity": "bar",
+"id": "on3077735193",
+"lat": 35.439448,
+"lng": 139.613489,
+"name": "スナック 和"
+},
+{
+"amenity": "bar",
+"id": "on3079574067",
+"lat": 42.550055,
+"lng": 140.76344,
+"name": "スナックゆめじ",
+"name:en": "Yumeji",
+"name:ja-Hira": "すなっくゆめじ"
+},
+{
+"amenity": "bar",
+"id": "on3081951824",
+"lat": 42.696077,
+"lng": 143.132604,
+"name": "スナックあおい",
+"name:en": "Snack Aoi",
+"name:ja-Hira": "すなっくあおい"
+},
+{
+"amenity": "bar",
+"id": "on3081951825",
+"lat": 42.649266,
+"lng": 143.187901,
+"name": "スナックびざん",
+"name:en": "Bizan",
+"name:ja-Hira": "すなっくびざん"
+},
+{
+"amenity": "nightclub",
+"id": "on3086851758",
+"lat": 35.456582,
+"lng": 139.604051,
+"name": "スナック 黄昏"
+},
+{
+"amenity": "nightclub",
+"id": "on3092416940",
+"lat": 35.458729,
+"lng": 139.603213,
+"name": "スナック群"
+},
+{
+"amenity": "bar",
+"id": "on3093803579",
+"lat": 35.452316,
+"lng": 139.556544,
+"name": "パブスナック かすみ草"
+},
+{
+"amenity": "bar",
+"id": "on3101891874",
+"lat": 36.372166,
+"lng": 140.473662,
+"name": "スナック オリーブ"
+},
+{
+"amenity": "bar",
+"id": "on3122140878",
+"lat": 35.721382,
+"lng": 139.97971,
+"name": "スナックピエロ",
+"name:en": "Snack Pierrot",
+"name:ja-Hira": "すなっくぴえろ"
+},
+{
+"amenity": "bar",
+"id": "on3134441267",
+"lat": 35.699802,
+"lng": 139.980477,
+"name": "スナックふくちゃん"
+},
+{
+"amenity": "bar",
+"id": "on3174724280",
+"lat": 35.69794,
+"lng": 139.98012,
+"name": "スナックのんき",
+"name:ja-Hira": "すなっくのんき"
+},
+{
+"amenity": "bar",
+"id": "on3180370259",
+"lat": 35.386143,
+"lng": 139.617625,
+"name": "スナック喫茶 美月"
+},
+{
+"addr:city": "田辺市 (Tanabe)",
+"addr:housenumber": "湊999",
+"amenity": "bar",
+"id": "on3184331993",
+"lat": 33.732817,
+"lng": 135.383011,
+"name": "サフィーロ（スナック）"
+},
+{
+"amenity": "pub",
+"id": "on3245942574",
+"lat": 44.303164,
+"lng": 142.637509,
+"name": "スナックFuji"
+},
+{
+"amenity": "bar",
+"id": "on3261147116",
+"lat": 36.380572,
+"lng": 140.457144,
+"name": "スナック88"
+},
+{
+"addr:city": "伊賀市",
+"addr:housenumber": "41",
+"amenity": "nightclub",
+"id": "on3276116203",
+"lat": 34.662692,
+"lng": 136.193787,
+"name": "スナック永遠"
+},
+{
+"addr:city": "伊賀市",
+"addr:housenumber": "97",
+"amenity": "nightclub",
+"id": "on3276139667",
+"lat": 34.662211,
+"lng": 136.195144,
+"name": "スナックホールインワン"
+},
+{
+"amenity": "pub",
+"id": "on3279644678",
+"lat": 34.708437,
+"lng": 137.733964,
+"name": "SNACK パピー"
+},
+{
+"amenity": "pub",
+"id": "on3279819089",
+"lat": 34.710146,
+"lng": 137.732239,
+"name": "スナック馬車道"
+},
+{
+"amenity": "bar",
+"id": "on3279858965",
+"lat": 36.373349,
+"lng": 140.473191,
+"name": "スナックワン"
+},
+{
+"amenity": "bar",
+"id": "on3294126503",
+"lat": 36.371961,
+"lng": 140.477819,
+"name": "葵スナック"
+},
+{
+"amenity": "bar",
+"id": "on3324733332",
+"lat": 35.686078,
+"lng": 139.615657,
+"name": "スナック すずめ",
+"outdoor_seating": "no"
+},
+{
+"amenity": "pub",
+"id": "on3343241693",
+"lat": 41.864247,
+"lng": 140.126458,
+"name": "スナック 知(2F)"
+},
+{
+"amenity": "pub",
+"id": "on3343242793",
+"lat": 41.864268,
+"lng": 140.126367,
+"name": "スナック 順子(2F)"
+},
+{
+"amenity": "pub",
+"id": "on3376000393",
+"lat": 41.804536,
+"lng": 140.122214,
+"name": "スナック バーディー"
+},
+{
+"amenity": "bar",
+"id": "on3377000482",
+"lat": 35.697107,
+"lng": 139.979756,
+"name": "スナック とき",
+"name:ja-Hira": "すなっく とき"
+},
+{
+"amenity": "bar",
+"id": "on3377000483",
+"lat": 35.696883,
+"lng": 139.979633,
+"name": "スナック アウル",
+"name:en": "Owl",
+"name:ja-Hira": "すなっく あうる"
+},
+{
+"amenity": "bar",
+"id": "on3451529555",
+"lat": 35.415407,
+"lng": 139.597792,
+"name": "スナック おあしす"
+},
+{
+"amenity": "bar",
+"id": "on3451529571",
+"lat": 35.424574,
+"lng": 139.597771,
+"name": "SNACK 恵愛"
+},
+{
+"amenity": "bar",
+"id": "on3496490688",
+"lat": 35.663901,
+"lng": 139.66993,
+"name": "スナック れい"
+},
+{
+"amenity": "bar",
+"id": "on3540411635",
+"lat": 35.704819,
+"lng": 139.638276,
+"name": "SNACK くみ"
+},
+{
+"amenity": "bar",
+"id": "on3540411644",
+"lat": 35.70484,
+"lng": 139.637255,
+"name": "スナック こねこ"
+},
+{
+"amenity": "bar",
+"id": "on3540411645",
+"lat": 35.704499,
+"lng": 139.63785,
+"name": "スナック のん"
+},
+{
+"amenity": "bar",
+"id": "on3540411646",
+"lat": 35.704458,
+"lng": 139.638536,
+"name": "スナック ラスベガス"
+},
+{
+"amenity": "bar",
+"id": "on3578252904",
+"lat": 35.434477,
+"lng": 139.420289,
+"name": "スナック恵"
+},
+{
+"amenity": "bar",
+"id": "on3591689608",
+"lat": 35.094223,
+"lng": 139.072891,
+"name": "スナック てるみ"
+},
+{
+"amenity": "bar",
+"id": "on3600042397",
+"lat": 35.095255,
+"level": "0",
+"lng": 139.072447,
+"name": "スナック シーレディ"
+},
+{
+"amenity": "bar",
+"id": "on3648825027",
+"lat": 34.67846,
+"lng": 135.825249,
+"name": "カフェとスナックパレット"
+},
+{
+"amenity": "pub",
+"id": "on3708921204",
+"lat": 34.651486,
+"lng": 135.552117,
+"name": "カラオケスナックちゃちゃ"
+},
+{
+"amenity": "pub",
+"id": "on3708939561",
+"lat": 34.648669,
+"level": "0",
+"lng": 135.55221,
+"name": "カラオケスナックあじさい"
+},
+{
+"addr:city": "津田沼市",
+"addr:floor": "2F",
+"addr:province": "千葉県",
+"amenity": "pub",
+"id": "on3717931168",
+"lat": 35.677788,
+"level": "1",
+"lng": 140.019852,
+"name": "スナック かりん"
+},
+{
+"addr:city": "津田沼市",
+"addr:housenumber": "2F",
+"addr:province": "千葉県",
+"amenity": "pub",
+"id": "on3717952194",
+"lat": 35.677895,
+"level": "1",
+"lng": 140.019952,
+"name": "スナック BiBi"
+},
+{
+"amenity": "restaurant",
+"id": "on3725652513",
+"lat": 37.496783,
+"lng": 139.932127,
+"name": "スナック喫茶山路"
+},
+{
+"amenity": "restaurant",
+"id": "on3725655432",
+"lat": 37.496825,
+"lng": 139.930479,
+"name": "スナックあずさ"
+},
+{
+"amenity": "bar",
+"id": "on3751354249",
+"lat": 34.655075,
+"lng": 135.551939,
+"name": "Snackジュリアン"
+},
+{
+"amenity": "bar",
+"id": "on3764035457",
+"lat": 34.654936,
+"level": "0",
+"lng": 135.55002,
+"name": "スナック ルビー"
+},
+{
+"amenity": "bar",
+"id": "on3790957231",
+"lat": 35.429845,
+"lng": 139.616204,
+"name": "スナック TaMa"
+},
+{
+"amenity": "cafe",
+"id": "on3791120022",
+"lat": 35.435588,
+"lng": 139.618583,
+"name": "スナック＆喫茶　藝花夢"
+},
+{
+"amenity": "bar",
+"id": "on3897703642",
+"lat": 35.600861,
+"lng": 140.119045,
+"name": "スナック うめ"
+},
+{
+"amenity": "pub",
+"id": "on3914786074",
+"lat": 35.722966,
+"lng": 140.0457,
+"name": "スナック和"
+},
+{
+"amenity": "bar",
+"id": "on3944105864",
+"lat": 34.657013,
+"level": "0",
+"lng": 135.555149,
+"name": "スナック洋子"
+},
+{
+"amenity": "bar",
+"id": "on3960819737",
+"lat": 35.435658,
+"lng": 139.619983,
+"name": "カラオケスナック恋子"
+},
+{
+"amenity": "bar",
+"id": "on3995143424",
+"lat": 35.898332,
+"lng": 139.917357,
+"name": "カラオケスナックひまわり"
+},
+{
+"amenity": "bar",
+"id": "on4010776547",
+"lat": 38.245452,
+"lng": 140.858739,
+"name": "スナックMOCCO",
+"opening_hours": "Mo-Sa; PH off"
+},
+{
+"amenity": "restaurant",
+"cuisine": "japanese",
+"id": "on4045321010",
+"lat": 34.798359,
+"lng": 135.246811,
+"name": "スナック いずみ"
+},
+{
+"amenity": "bar",
+"id": "on4099996131",
+"lat": 34.656718,
+"level": "0",
+"lng": 135.552252,
+"name": "カラオケスナック ジュン"
+},
+{
+"amenity": "bar",
+"id": "on4138509091",
+"lat": 45.419928,
+"lng": 141.673802,
+"name": "スナックさが",
+"name:en": "Snack Saga"
+},
+{
+"amenity": "bar",
+"id": "on4138533690",
+"lat": 45.419903,
+"lng": 141.673884,
+"name": "スナックひと枝",
+"name:en": "Snack Hitoe"
+},
+{
+"amenity": "bar",
+"id": "on4158953212",
+"lat": 38.446615,
+"lng": 141.445463,
+"name": "カラオケスナック みちくさ"
+},
+{
+"amenity": "bar",
+"id": "on4160734919",
+"lat": 38.894501,
+"lng": 141.567129,
+"name": "SNACK ゆう"
+},
+{
+"amenity": "bar",
+"id": "on4167711678",
+"lat": 34.638132,
+"level": "0",
+"lng": 135.552539,
+"name": "カラオケスナック夢"
+},
+{
+"addr:city": "大阪市中央区千日前2-6-8-4F",
+"amenity": "bar",
+"id": "on4216594070",
+"lat": 34.666565,
+"lng": 135.504378,
+"name": "スナックわか"
+},
+{
+"amenity": "pub",
+"id": "on4219515106",
+"lat": 34.662292,
+"lng": 135.544271,
+"name": "スナック タバサ"
+},
+{
+"amenity": "bar",
+"id": "on4249582007",
+"lat": 35.520111,
+"lng": 139.437215,
+"name": "pub snack sweet angel"
+},
+{
+"amenity": "bar",
+"id": "on4275789685",
+"lat": 34.662,
+"level": "1",
+"lng": 135.551576,
+"name": "スナック オリバーサイド"
+},
+{
+"amenity": "bar",
+"id": "on4279695274",
+"lat": 35.410513,
+"lng": 139.597059,
+"name": "Family Snack メロディ1"
+},
+{
+"amenity": "bar",
+"id": "on4279695279",
+"lat": 35.416552,
+"lng": 139.601138,
+"name": "Snack 梓"
+},
+{
+"amenity": "bar",
+"id": "on4279695375",
+"lat": 35.410599,
+"lng": 139.597002,
+"name": "パブスナック　遊木里"
+},
+{
+"amenity": "bar",
+"id": "on4280442996",
+"lat": 34.652889,
+"level": "0",
+"lng": 135.542152,
+"name": "スナックF1"
+},
+{
+"amenity": "bar",
+"id": "on4281992492",
+"lat": 34.653783,
+"lng": 135.536544,
+"name": "カラオケスナック ともだち"
+},
+{
+"amenity": "bar",
+"id": "on4285793756",
+"lat": 34.993719,
+"lng": 134.135881,
+"name": "スナック バンビ"
+},
+{
+"amenity": "bar",
+"id": "on4285793757",
+"lat": 34.99373,
+"lng": 134.13595,
+"name": "スナック 純"
+},
+{
+"amenity": "bar",
+"id": "on4285793758",
+"lat": 34.993736,
+"lng": 134.136015,
+"name": "スナック 華々"
+},
+{
+"amenity": "bar",
+"id": "on4305537509",
+"lat": 36.313682,
+"lng": 140.571205,
+"name": "スナック カサブランカ"
+},
+{
+"amenity": "pub",
+"id": "on4306355544",
+"lat": 35.730396,
+"lng": 140.028778,
+"name": "snack Riki"
+},
+{
+"amenity": "pub",
+"id": "on4306355568",
+"lat": 35.730003,
+"lng": 140.029255,
+"name": "スナック 夏子"
+},
+{
+"amenity": "pub",
+"id": "on4306355569",
+"lat": 35.730636,
+"lng": 140.028839,
+"name": "スナック 裕子"
+},
+{
+"amenity": "pub",
+"id": "on4306355570",
+"lat": 35.730117,
+"lng": 140.028789,
+"name": "スナック 遊美"
+},
+{
+"amenity": "pub",
+"id": "on4306355571",
+"lat": 35.729546,
+"lng": 140.029494,
+"name": "スナックまんぼう"
+},
+{
+"amenity": "bar",
+"id": "on4316645988",
+"lat": 37.706176,
+"lng": 140.964934,
+"name": "スナック　エレガンス"
+},
+{
+"amenity": "bar",
+"id": "on4316645990",
+"lat": 37.701942,
+"lng": 140.970162,
+"name": "スナック　車輪梅"
+},
+{
+"amenity": "bar",
+"id": "on4321311934",
+"lat": 34.664449,
+"level": "0",
+"lng": 135.560509,
+"name": "スナック エモーション"
+},
+{
+"amenity": "bar",
+"id": "on4329356740",
+"lat": 34.651494,
+"level": "0",
+"lng": 135.563063,
+"name": "スナック ジュリエール"
+},
+{
+"addr:block_number": "330",
+"addr:city": "下野市",
+"addr:housenumber": "8",
+"addr:neighbourhood": "上大領",
+"addr:province": "栃木県",
+"amenity": "pub",
+"id": "on4329910095",
+"lat": 36.437857,
+"lng": 139.855493,
+"name": "スナック喫茶アザレア"
+},
+{
+"amenity": "bar",
+"id": "on4335214361",
+"lat": 37.801537,
+"lng": 140.921305,
+"name": "スナック　ジュリア"
+},
+{
+"amenity": "bar",
+"id": "on4339401827",
+"lat": 34.668992,
+"level": "0",
+"lng": 135.540096,
+"name": "スナック ラフ"
+},
+{
+"amenity": "bar",
+"id": "on4339784020",
+"lat": 34.654859,
+"level": "0",
+"lng": 135.54138,
+"name": "スナック ソナタ"
+},
+{
+"amenity": "nightclub",
+"id": "on4340618094",
+"lat": 35.537041,
+"lng": 139.632238,
+"name": "スナック リサ",
+"name:en": "Snack Risa",
+"opening_hours": "Mo-Sa 19:00-00:00",
+"smoking": "no"
+},
+{
+"amenity": "bar",
+"id": "on4346644111",
+"karaoke": "yes",
+"lat": 34.062156,
+"lng": 139.548616,
+"name": "スナックリリィー"
+},
+{
+"amenity": "bar",
+"id": "on4347307917",
+"lat": 34.645069,
+"level": "0",
+"lng": 135.537974,
+"name": "スナック 藤"
+},
+{
+"amenity": "bar",
+"id": "on4349861837",
+"lat": 34.664498,
+"lng": 135.561356,
+"name": "和風スナック 宴"
+},
+{
+"amenity": "bar",
+"id": "on4352695066",
+"lat": 34.656095,
+"lng": 135.539207,
+"name": "スナック ラーク"
+},
+{
+"amenity": "pub",
+"id": "on436849519",
+"karaoke": "yes",
+"lat": 34.719267,
+"lng": 135.429863,
+"name": "スナック ぶーけ"
+},
+{
+"amenity": "bar",
+"id": "on4370632205",
+"lat": 34.664395,
+"lng": 135.561599,
+"name": "スナック マドンナ"
+},
+{
+"amenity": "pub",
+"id": "on4379982690",
+"lat": 45.184579,
+"lng": 141.136651,
+"name": "スナックほろ酔"
+},
+{
+"amenity": "bar",
+"id": "on4419104960",
+"lat": 34.663866,
+"lng": 135.561107,
+"name": "スナック 美代"
+},
+{
+"amenity": "pub",
+"id": "on4421623864",
+"lat": 35.69931,
+"lng": 139.984346,
+"name": "スナックK"
+},
+{
+"amenity": "bar",
+"id": "on4437232350",
+"lat": 36.166311,
+"lng": 139.538659,
+"name": "スナック ラブ"
+},
+{
+"amenity": "bar",
+"id": "on4488559775",
+"lat": 34.068534,
+"lng": 139.482036,
+"name": "スナック麻布倶楽部"
+},
+{
+"amenity": "bar",
+"id": "on4488731596",
+"lat": 34.10092,
+"lng": 139.492787,
+"name": "スナック　ソウル"
+},
+{
+"amenity": "pub",
+"id": "on4514755753",
+"lat": 34.699394,
+"lng": 137.358997,
+"name": "スナックNIRE"
+},
+{
+"amenity": "pub",
+"id": "on4514755901",
+"lat": 34.699316,
+"lng": 137.359182,
+"name": "スナック ニューハテナ",
+"name:ja-Hira": "すなっくにゅーはてな",
+"name:ja-Latn": "Sunakku Nyū Hatena"
+},
+{
+"amenity": "pub",
+"id": "on4520148889",
+"lat": 38.244182,
+"lng": 140.921032,
+"name": "スナックその",
+"name:en": "Sono",
+"phone": "+81 22 238 0646"
+},
+{
+"amenity": "pub",
+"id": "on4526157197",
+"lat": 38.110639,
+"lng": 140.865307,
+"name": "スナック ノン",
+"name:en": "Non"
+},
+{
+"amenity": "pub",
+"id": "on4526169601",
+"lat": 38.038408,
+"lng": 140.8584,
+"name": "スナックいこい"
+},
+{
+"amenity": "bar",
+"id": "on4526170990",
+"lat": 38.110594,
+"lng": 140.865287,
+"name": "スナック 志摩",
+"phone": "+81 223 23 5584"
+},
+{
+"amenity": "pub",
+"id": "on4533742495",
+"lat": 38.315109,
+"lng": 140.881199,
+"name": "スナック リバティ"
+},
+{
+"amenity": "pub",
+"id": "on4544637294",
+"lat": 38.540238,
+"lng": 141.060606,
+"name": "パブ&スナック 銀座",
+"name:en": "Ginza"
+},
+{
+"amenity": "cafe",
+"id": "on4544637306",
+"lat": 38.599186,
+"lng": 141.057309,
+"name": "喫茶&スナック ピッコロ"
+},
+{
+"amenity": "pub",
+"id": "on4544639991",
+"lat": 38.540197,
+"lng": 141.06343,
+"name": "スナック キング",
+"name:en": "King"
+},
+{
+"amenity": "pub",
+"id": "on4544755393",
+"lat": 38.539864,
+"lng": 141.060961,
+"name": "スナック ノンノン",
+"name:en": "Snack Nonnon"
+},
+{
+"amenity": "pub",
+"id": "on4547662392",
+"lat": 38.056743,
+"lng": 140.77042,
+"name": "スナックぱるぱろ"
+},
+{
+"amenity": "pub",
+"id": "on4547667392",
+"lat": 38.056741,
+"lng": 140.770329,
+"name": "スナック ボブ"
+},
+{
+"amenity": "bar",
+"id": "on4547727592",
+"lat": 37.8014,
+"lng": 140.923273,
+"name": "スナック 姫"
+},
+{
+"amenity": "bar",
+"id": "on4547727597",
+"lat": 37.801403,
+"lng": 140.923435,
+"name": "スナック ハンター"
+},
+{
+"amenity": "bar",
+"id": "on4547727602",
+"lat": 37.801399,
+"lng": 140.923559,
+"name": "スナック ぴあす"
+},
+{
+"amenity": "bar",
+"id": "on4547727605",
+"lat": 37.801064,
+"lng": 140.925062,
+"name": "スナック かぶと"
+},
+{
+"amenity": "bar",
+"id": "on4547727608",
+"lat": 37.801405,
+"lng": 140.923336,
+"name": "Snack 游"
+},
+{
+"amenity": "pub",
+"id": "on4547752290",
+"lat": 38.055335,
+"lng": 140.768613,
+"name": "スナック 未来"
+},
+{
+"amenity": "pub",
+"id": "on4549001693",
+"lat": 38.078169,
+"lng": 140.811345,
+"name": "スナック みつばち"
+},
+{
+"amenity": "bar",
+"id": "on4550279946",
+"lat": 35.624977,
+"lng": 139.422734,
+"name": "スナックらららん"
+},
+{
+"amenity": "pub",
+"id": "on4550566489",
+"lat": 38.102912,
+"lng": 140.866018,
+"name": "スナック 浮草"
+},
+{
+"amenity": "pub",
+"id": "on4550703798",
+"lat": 38.043705,
+"lng": 140.737715,
+"name": "スナック こずえ"
+},
+{
+"amenity": "pub",
+"id": "on4550706696",
+"lat": 38.042963,
+"lng": 140.738279,
+"name": "スナック 古都",
+"name:en": "Koto"
+},
+{
+"amenity": "pub",
+"id": "on4559967394",
+"lat": 38.687267,
+"lng": 141.185808,
+"name": "スナック みち"
+},
+{
+"amenity": "pub",
+"id": "on4566758498",
+"lat": 38.651319,
+"lng": 141.27717,
+"name": "パブスナック麻美"
+},
+{
+"amenity": "bar",
+"id": "on4568388897",
+"lat": 38.195767,
+"lng": 140.910989,
+"name": "スナック窓"
+},
+{
+"amenity": "bar",
+"id": "on4569908723",
+"lat": 34.654464,
+"lng": 135.531558,
+"name": "スナック胡桃"
+},
+{
+"amenity": "bar",
+"id": "on4575306630",
+"lat": 35.66195,
+"lng": 139.514443,
+"name": "スナックあんず"
+},
+{
+"amenity": "pub",
+"id": "on4594226772",
+"lat": 35.421886,
+"lng": 139.533546,
+"name": "スナック ボン"
+},
+{
+"amenity": "pub",
+"id": "on4595606167",
+"lat": 35.421697,
+"lng": 139.534023,
+"name": "スナック 綾華"
+},
+{
+"amenity": "bar",
+"id": "on4608883519",
+"lat": 35.663055,
+"lng": 139.780128,
+"name": "和風スナック姫"
+},
+{
+"amenity": "pub",
+"id": "on4621881794",
+"lat": 38.449764,
+"lng": 140.882513,
+"name": "スナックジュテーム",
+"phone": "+81 22 345 1851"
+},
+{
+"amenity": "pub",
+"id": "on4621929290",
+"lat": 38.442706,
+"lng": 140.881158,
+"name": "スナックゆき"
+},
+{
+"amenity": "bar",
+"id": "on4642403152",
+"lat": 37.918227,
+"lng": 139.21614,
+"name": "スナック 幸"
+},
+{
+"amenity": "bar",
+"id": "on4642403153",
+"lat": 37.91821,
+"lng": 139.216092,
+"name": "スナック Emie"
+},
+{
+"amenity": "bar",
+"id": "on4642403154",
+"lat": 37.918402,
+"lng": 139.215917,
+"name": "スナック えくぼ"
+},
+{
+"amenity": "bar",
+"id": "on4642403155",
+"lat": 37.918519,
+"lng": 139.215869,
+"name": "スナック やすらぎ"
+},
+{
+"amenity": "bar",
+"id": "on4642403170",
+"lat": 37.917629,
+"lng": 139.215722,
+"name": "スナック らぱん."
+},
+{
+"amenity": "bar",
+"id": "on4642403325",
+"lat": 37.917527,
+"lng": 139.215292,
+"name": "スナック 夢ひとよ"
+},
+{
+"amenity": "bar",
+"id": "on4642403342",
+"lat": 37.918008,
+"lng": 139.214756,
+"name": "スナック ベローサ"
+},
+{
+"amenity": "pub",
+"id": "on4667347705",
+"lat": 38.734825,
+"lng": 141.022552,
+"name": "スナックどんぐり"
+},
+{
+"amenity": "pub",
+"id": "on4667347706",
+"lat": 38.734405,
+"lng": 141.022585,
+"name": "和風スナック比奈"
+},
+{
+"amenity": "pub",
+"id": "on4667723596",
+"lat": 38.73568,
+"lng": 141.019448,
+"name": "スナックSARIE"
+},
+{
+"amenity": "pub",
+"id": "on4667723597",
+"lat": 38.734829,
+"lng": 141.01942,
+"name": "グランドスナック樹林"
+},
+{
+"amenity": "pub",
+"id": "on4670675993",
+"lat": 38.735362,
+"lng": 141.018625,
+"name": "スナック翼"
+},
+{
+"amenity": "pub",
+"id": "on4670687995",
+"lat": 38.732737,
+"lng": 141.018576,
+"name": "スナック萌"
+},
+{
+"amenity": "pub",
+"id": "on4671418999",
+"lat": 38.828894,
+"lng": 140.98603,
+"name": "スナックシルクロード"
+},
+{
+"amenity": "restaurant",
+"id": "on4671427510",
+"lat": 38.829882,
+"lng": 140.988369,
+"name": "スナックカンナ"
+},
+{
+"amenity": "pub",
+"id": "on4671715989",
+"lat": 38.83014,
+"lng": 140.992485,
+"name": "和風スナック歩"
+},
+{
+"amenity": "pub",
+"id": "on4679703696",
+"lat": 38.743163,
+"lng": 140.717997,
+"name": "スナックふじちゃん"
+},
+{
+"addr:block_number": "6",
+"addr:city": "浜松市",
+"addr:housenumber": "19",
+"addr:neighbourhood": "萩丘一丁目",
+"addr:province": "静岡県",
+"amenity": "bar",
+"id": "on4679924970",
+"lat": 34.749645,
+"lng": 137.727038,
+"name": "マンゴ snack",
+"opening_hours": "20:00-05:00"
+},
+{
+"amenity": "bar",
+"id": "on4681241829",
+"lat": 35.840057,
+"lng": 137.958888,
+"name": "スナック小太郎"
+},
+{
+"amenity": "cafe",
+"id": "on4693248098",
+"lat": 37.976422,
+"lng": 140.778419,
+"name": "スナックイーグル"
+},
+{
+"amenity": "pub",
+"id": "on4693248796",
+"lat": 37.977374,
+"lng": 140.778397,
+"name": "スナックAgeha",
+"name:en": "Ageha"
+},
+{
+"amenity": "bar",
+"id": "on4693737989",
+"lat": 34.78187,
+"lng": 134.5905,
+"name": "スナックかよ"
+},
+{
+"amenity": "pub",
+"id": "on4695310494",
+"lat": 38.772211,
+"lng": 141.134496,
+"name": "スナックルバン"
+},
+{
+"amenity": "bar",
+"id": "on4723786689",
+"lat": 35.522428,
+"lng": 139.509507,
+"name": "スナックSisters"
+},
+{
+"amenity": "bar",
+"id": "on4723796590",
+"lat": 35.523588,
+"lng": 139.510309,
+"name": "スナック愛"
+},
+{
+"amenity": "bar",
+"id": "on4723806026",
+"lat": 35.523879,
+"lng": 139.510672,
+"name": "スナック花"
+},
+{
+"amenity": "pub",
+"id": "on4734066926",
+"lat": 38.005991,
+"lng": 140.625612,
+"name": "スナック乃木坂"
+},
+{
+"amenity": "bar",
+"id": "on4736048822",
+"lat": 38.270883,
+"lng": 140.960284,
+"name": "スナックパル"
+},
+{
+"amenity": "bar",
+"id": "on4748806405",
+"lat": 35.409561,
+"lng": 139.592617,
+"name": "パブスナック　エテルナ"
+},
+{
+"amenity": "bar",
+"id": "on4748806416",
+"lat": 35.409218,
+"lng": 139.593535,
+"name": "スナックよし美"
+},
+{
+"amenity": "bar",
+"id": "on4748806753",
+"lat": 35.409462,
+"lng": 139.595057,
+"name": "スナック　華"
+},
+{
+"amenity": "bar",
+"id": "on4748806754",
+"lat": 35.409544,
+"lng": 139.595003,
+"name": "ファミリースナック　寧々"
+},
+{
+"amenity": "bar",
+"id": "on4748806755",
+"lat": 35.409518,
+"lng": 139.595045,
+"name": "スナック　ドリーム"
+},
+{
+"amenity": "bar",
+"id": "on4748932169",
+"lat": 35.405677,
+"lng": 139.595032,
+"name": "Pub Snack mizo"
+},
+{
+"amenity": "pub",
+"id": "on4748932175",
+"lat": 35.405053,
+"lng": 139.594565,
+"name": "居酒屋スナック　花"
+},
+{
+"amenity": "bar",
+"id": "on4748932208",
+"lat": 35.406749,
+"lng": 139.593885,
+"name": "スナックふじ"
+},
+{
+"amenity": "pub",
+"id": "on4752956216",
+"lat": 34.784234,
+"lng": 134.589789,
+"name": "スナック華"
+},
+{
+"amenity": "bar",
+"id": "on4757738632",
+"lat": 35.524173,
+"lng": 139.520895,
+"name": "スナック・ローズ"
+},
+{
+"amenity": "bar",
+"id": "on4759336036",
+"lat": 38.220258,
+"lng": 140.886763,
+"name": "スナック和"
+},
+{
+"amenity": "bar",
+"id": "on4762127429",
+"lat": 35.657571,
+"lng": 139.530233,
+"name": "スナック　ひまつぶし"
+},
+{
+"amenity": "bar",
+"id": "on4762127435",
+"lat": 35.658573,
+"lng": 139.527714,
+"name": "スナック　静香"
+},
+{
+"amenity": "pub",
+"id": "on4788190524",
+"lat": 38.894902,
+"lng": 141.567323,
+"name": "スナック紗紗",
+"name:en": "Snack Sasa",
+"phone": "+81 226 24 3558"
+},
+{
+"amenity": "bar",
+"id": "on4803700552",
+"lat": 35.441199,
+"lng": 139.627128,
+"name": "スナック　天天笑"
+},
+{
+"amenity": "bar",
+"id": "on4803765167",
+"lat": 35.441898,
+"lng": 139.627248,
+"name": "スナック　あかり"
+},
+{
+"amenity": "bar",
+"id": "on4805538740",
+"lat": 35.443509,
+"lng": 139.627772,
+"name": "SNACK やまびこ"
+},
+{
+"amenity": "bar",
+"id": "on4805538745",
+"lat": 35.444434,
+"lng": 139.62799,
+"name": "ゲイ　スナック　CoCo66"
+},
+{
+"amenity": "bar",
+"id": "on4805538752",
+"lat": 35.441778,
+"lng": 139.626767,
+"name": "スナック　圭"
+},
+{
+"amenity": "pub",
+"id": "on4811332424",
+"lat": 38.258054,
+"lng": 140.965414,
+"name": "スナック 馬車",
+"name:en": "Snack Basha"
+},
+{
+"amenity": "pub",
+"id": "on4819501722",
+"lat": 38.246902,
+"lng": 140.929579,
+"name": "スナック カトレア"
+},
+{
+"amenity": "pub",
+"id": "on4820090521",
+"lat": 38.932377,
+"lng": 141.135994,
+"name": "パブスナック Coco",
+"name:en": "Coco",
+"phone": "+81 191 21 8255"
+},
+{
+"addr:block_number": "14",
+"addr:city": "神奈川県横浜市神奈川区",
+"addr:housenumber": "27",
+"addr:neighbourhood": "2丁目",
+"addr:province": "神奈川県",
+"addr:quarter": "六角橋",
+"amenity": "bar",
+"id": "on4828746765",
+"lat": 35.487178,
+"lng": 139.625178,
+"name": "スナックEmi",
+"opening_hours": "We-Su 19:00-01:00",
+"operator": "Snack Emi",
+"outdoor_seating": "no",
+"phone": "+81454916773",
+"smoking": "separated",
+"website": "http://webka.jp/s/a2g1106000004.html"
+},
+{
+"amenity": "pub",
+"id": "on4830484222",
+"lat": 38.990622,
+"lng": 141.114418,
+"name": "スナックあけぼの"
+},
+{
+"amenity": "pub",
+"id": "on4836012428",
+"lat": 34.656496,
+"lng": 135.565325,
+"name": "スナック 和"
+},
+{
+"amenity": "pub",
+"id": "on4841210122",
+"lat": 35.566867,
+"lng": 139.396892,
+"name": "和風スナック茶茶"
+},
+{
+"amenity": "pub",
+"id": "on4841851414",
+"lat": 34.645786,
+"lng": 135.538425,
+"name": "スナック ジュン"
+},
+{
+"amenity": "bar",
+"id": "on4885679529",
+"lat": 35.019622,
+"lng": 135.960688,
+"name": "スナックはな",
+"name:en": "Snack Hana"
+},
+{
+"amenity": "bar",
+"id": "on4920454176",
+"lat": 35.559307,
+"lng": 139.365188,
+"name": "スナック風花"
+},
+{
+"amenity": "restaurant",
+"cuisine": "pizza",
+"id": "on4921052712",
+"lat": 34.665644,
+"lng": 135.431838,
+"name": "ボードウォーク・スナック",
+"name:en": "Boardwalk Snacks"
+},
+{
+"amenity": "bar",
+"id": "on4965762960",
+"karaoke": "yes",
+"lat": 35.7039,
+"level": "-1",
+"lng": 139.769634,
+"name": "カラオケスナック オリーブ",
+"name:en": "Karaoke Snack Olive"
+},
+{
+"amenity": "pub",
+"id": "on4969659492",
+"lat": 35.7012,
+"lng": 139.745785,
+"name": "大衆カラオケスナック シャバダバ"
+},
+{
+"amenity": "bar",
+"id": "on4971985229",
+"lat": 38.214162,
+"lng": 140.929253,
+"name": "スナックあじろ"
+},
+{
+"amenity": "pub",
+"id": "on5001262427",
+"lat": 38.250836,
+"lng": 140.32911,
+"name": "スナックまこと"
+},
+{
+"amenity": "pub",
+"id": "on5001262473",
+"lat": 38.24288,
+"lng": 140.329354,
+"name": "スナックこれから"
+},
+{
+"amenity": "pub",
+"id": "on5004471041",
+"lat": 38.36113,
+"lng": 140.380814,
+"name": "スナックひまわり"
+},
+{
+"amenity": "cafe",
+"id": "on5004508337",
+"lat": 38.36524,
+"lng": 140.38292,
+"name": "コーヒー&スナック Ikeda"
+},
+{
+"amenity": "pub",
+"id": "on5004508357",
+"lat": 38.361234,
+"lng": 140.38067,
+"name": "和風スナックけい"
+},
+{
+"amenity": "bar",
+"id": "on5004772132",
+"lat": 35.704876,
+"lng": 139.638986,
+"name": "スナック ヒロ"
+},
+{
+"amenity": "bar",
+"id": "on5007324453",
+"lat": 35.707613,
+"level": "1",
+"lng": 139.774072,
+"name": "Casual Snack Pepe"
+},
+{
+"amenity": "cafe",
+"id": "on5016188225",
+"lat": 38.761905,
+"lng": 140.304979,
+"name": "喫茶&スナック ビアンカ"
+},
+{
+"amenity": "pub",
+"id": "on5016232324",
+"lat": 38.761977,
+"lng": 140.301976,
+"name": "スナック杏"
+},
+{
+"amenity": "bar",
+"id": "on5018057374",
+"lat": 35.761625,
+"lng": 139.722438,
+"name": "スナックV",
+"name:en": "Snack V"
+},
+{
+"amenity": "bar",
+"id": "on5018057375",
+"lat": 35.761584,
+"lng": 139.722443,
+"name": "スナック天国",
+"name:en": "Snack Tengoku"
+},
+{
+"amenity": "bar",
+"id": "on5026546645",
+"lat": 35.701433,
+"lng": 139.769082,
+"name": "スナック和",
+"wheelchair": "no"
+},
+{
+"amenity": "pub",
+"id": "on5034396446",
+"lat": 34.668225,
+"level": "0",
+"lng": 135.542265,
+"name": "スナック楽"
+},
+{
+"amenity": "pub",
+"id": "on5036098559",
+"lat": 38.684386,
+"lng": 141.195931,
+"name": "和風スナック桂"
+},
+{
+"amenity": "pub",
+"id": "on5036098665",
+"lat": 38.690533,
+"lng": 141.191028,
+"name": "スナック ゆーかり"
+},
+{
+"amenity": "pub",
+"id": "on5036098671",
+"lat": 38.688701,
+"lng": 141.18937,
+"name": "スナックよこはま",
+"name:en": "Snack Yokohama"
+},
+{
+"amenity": "pub",
+"id": "on5036099046",
+"lat": 38.689212,
+"lng": 141.194351,
+"name": "スナック千"
+},
+{
+"amenity": "pub",
+"id": "on5038271331",
+"lat": 38.778877,
+"lng": 139.750535,
+"name": "スナック千両"
+},
+{
+"amenity": "pub",
+"id": "on5042587046",
+"lat": 38.724696,
+"lng": 139.832268,
+"name": "スナックあかね"
+},
+{
+"amenity": "pub",
+"id": "on5042628329",
+"lat": 38.723319,
+"lng": 139.826044,
+"name": "スナックパール"
+},
+{
+"amenity": "pub",
+"id": "on5042628330",
+"lat": 38.72321,
+"lng": 139.826559,
+"name": "スナックマキ"
+},
+{
+"amenity": "pub",
+"id": "on5042628629",
+"lat": 38.723332,
+"lng": 139.827335,
+"name": "スナックグランプリ"
+},
+{
+"amenity": "pub",
+"id": "on5044101427",
+"lat": 38.725713,
+"lng": 139.830967,
+"name": "スナッククオレ"
+},
+{
+"amenity": "pub",
+"id": "on5044101430",
+"lat": 38.725881,
+"lng": 139.832244,
+"name": "コリアスナック"
+},
+{
+"amenity": "pub",
+"id": "on5044101452",
+"lat": 38.726706,
+"lng": 139.832761,
+"name": "スナック香港"
+},
+{
+"amenity": "pub",
+"id": "on5044103625",
+"lat": 38.725683,
+"lng": 139.830646,
+"name": "スナックリオ2"
+},
+{
+"amenity": "pub",
+"id": "on5044103633",
+"lat": 38.724965,
+"lng": 139.832103,
+"name": "スナック香"
+},
+{
+"amenity": "pub",
+"id": "on5044103650",
+"lat": 38.727369,
+"lng": 139.832695,
+"name": "スナック侑"
+},
+{
+"amenity": "pub",
+"id": "on5044120828",
+"lat": 38.726609,
+"lng": 139.833023,
+"name": "スナックピアス"
+},
+{
+"amenity": "pub",
+"id": "on5044120837",
+"lat": 38.726891,
+"lng": 139.831699,
+"name": "スナック魔女"
+},
+{
+"amenity": "pub",
+"id": "on5044123421",
+"lat": 38.726868,
+"lng": 139.833133,
+"name": "スナックスィート"
+},
+{
+"amenity": "pub",
+"id": "on5044224730",
+"lat": 38.247597,
+"lng": 140.916145,
+"name": "スナック淳"
+},
+{
+"amenity": "pub",
+"id": "on5045656223",
+"lat": 38.280025,
+"lng": 140.976719,
+"name": "スナックACB",
+"name:en": "Snack ACB"
+},
+{
+"amenity": "pub",
+"id": "on5045767124",
+"lat": 38.27815,
+"lng": 140.977673,
+"name": "スナック蘭",
+"name:en": "Snack Ran"
+},
+{
+"amenity": "pub",
+"id": "on5045777623",
+"lat": 38.279904,
+"lng": 140.977652,
+"name": "スナックどうする",
+"name:en": "Snack Dosuru"
+},
+{
+"amenity": "pub",
+"id": "on5047694822",
+"lat": 38.700247,
+"lng": 141.219497,
+"name": "スナック ひまわり"
+},
+{
+"amenity": "pub",
+"id": "on5049977127",
+"lat": 38.249343,
+"lng": 140.923816,
+"name": "スナックえみ",
+"name:en": "Snack Emi"
+},
+{
+"amenity": "pub",
+"id": "on5050104632",
+"lat": 38.606181,
+"lng": 140.403675,
+"name": "スナック Kura"
+},
+{
+"amenity": "restaurant",
+"id": "on5050434343",
+"lat": 38.600989,
+"lng": 140.407549,
+"name": "スナック寿し 尾花沢店"
+},
+{
+"amenity": "pub",
+"id": "on5050438731",
+"lat": 38.602464,
+"lng": 140.40622,
+"name": "スナックルピナス"
+},
+{
+"amenity": "pub",
+"id": "on5055647829",
+"lat": 38.478013,
+"lng": 140.388305,
+"name": "スナックゆき"
+},
+{
+"amenity": "pub",
+"id": "on5055667947",
+"lat": 38.481317,
+"lng": 140.388917,
+"name": "スナック オウル",
+"name:en": "Snack Owl"
+},
+{
+"amenity": "pub",
+"id": "on5055668728",
+"lat": 38.477112,
+"lng": 140.38879,
+"name": "スナックラベンダー"
+},
+{
+"amenity": "pub",
+"id": "on5055668929",
+"lat": 38.479276,
+"lng": 140.388823,
+"name": "スナック マドンナ"
+},
+{
+"amenity": "pub",
+"id": "on5055679322",
+"lat": 38.48251,
+"lng": 140.387191,
+"name": "スナックすみれ"
+},
+{
+"amenity": "pub",
+"id": "on5057859642",
+"lat": 38.482275,
+"lng": 140.343602,
+"name": "パブスナックプリンセス"
+},
+{
+"amenity": "restaurant",
+"id": "on5061219222",
+"lat": 38.194306,
+"lng": 140.868245,
+"name": "スナック シンフォニー",
+"name:en": "Snack Symphony",
+"phone": "+81 22 241 9496"
+},
+{
+"amenity": "pub",
+"id": "on5061520124",
+"lat": 38.5745,
+"lng": 140.96304,
+"name": "スナック・マーキュリー"
+},
+{
+"amenity": "pub",
+"id": "on5061591329",
+"lat": 38.576122,
+"lng": 140.962977,
+"name": "愛スナック"
+},
+{
+"amenity": "pub",
+"id": "on5061591332",
+"lat": 38.576754,
+"lng": 140.962922,
+"name": "スナックブーケ"
+},
+{
+"amenity": "pub",
+"id": "on5061605922",
+"lat": 38.576733,
+"lng": 140.963385,
+"name": "スナック姫"
+},
+{
+"amenity": "pub",
+"id": "on5063645741",
+"lat": 38.222128,
+"lng": 140.810605,
+"name": "スナックさぶ"
+},
+{
+"amenity": "pub",
+"id": "on5063658123",
+"lat": 38.578025,
+"lng": 140.959524,
+"name": "和風スナックあず"
+},
+{
+"amenity": "pub",
+"id": "on5063658237",
+"lat": 38.223006,
+"lng": 140.812782,
+"name": "スナック竹とんぼ"
+},
+{
+"amenity": "restaurant",
+"id": "on5065821230",
+"lat": 38.431128,
+"lng": 140.383192,
+"name": "スナック紫"
+},
+{
+"amenity": "restaurant",
+"id": "on5065890031",
+"lat": 38.431057,
+"lng": 140.394183,
+"name": "スナックピアレス"
+},
+{
+"amenity": "pub",
+"id": "on5068206042",
+"lat": 38.404219,
+"lng": 140.380261,
+"name": "スナックアリス"
+},
+{
+"amenity": "pub",
+"id": "on5068210042",
+"lat": 38.40351,
+"lng": 140.380019,
+"name": "スナック パロパロ"
+},
+{
+"amenity": "pub",
+"id": "on5068286244",
+"lat": 38.402995,
+"lng": 140.380679,
+"name": "スナックほたる"
+},
+{
+"amenity": "pub",
+"id": "on5068288334",
+"lat": 38.403273,
+"lng": 140.38093,
+"name": "スナック夢"
+},
+{
+"amenity": "pub",
+"id": "on5068567344",
+"lat": 38.402636,
+"lng": 140.379556,
+"name": "スナックルナ"
+},
+{
+"amenity": "pub",
+"id": "on5068567538",
+"lat": 38.402352,
+"lng": 140.380264,
+"name": "スナックパラダイス"
+},
+{
+"amenity": "pub",
+"id": "on5068568036",
+"lat": 38.402713,
+"lng": 140.379637,
+"name": "パブスナックシャッフル"
+},
+{
+"amenity": "pub",
+"id": "on5068570126",
+"lat": 38.402788,
+"lng": 140.380117,
+"name": "スナック二番街"
+},
+{
+"amenity": "pub",
+"id": "on5071051624",
+"lat": 38.42303,
+"lng": 140.314743,
+"name": "スナック谷"
+},
+{
+"amenity": "pub",
+"id": "on5071066353",
+"lat": 38.42531,
+"lng": 140.312546,
+"name": "スナックメルシー"
+},
+{
+"amenity": "pub",
+"id": "on5074684321",
+"lat": 38.24728,
+"lng": 140.889864,
+"name": "スナック三日月"
+},
+{
+"amenity": "pub",
+"id": "on5074942423",
+"lat": 38.328753,
+"lng": 140.281934,
+"name": "スナック道草"
+},
+{
+"amenity": "bar",
+"id": "on5091592408",
+"lat": 35.707603,
+"level": "1",
+"lng": 139.772082,
+"name": "すなっくSmile",
+"name:en": "Snack Smile"
+},
+{
+"amenity": "bar",
+"id": "on5095107253",
+"lat": 34.785104,
+"lng": 134.587345,
+"name": "スナック Miki"
+},
+{
+"amenity": "bar",
+"id": "on5095107254",
+"lat": 34.785081,
+"lng": 134.587355,
+"name": "Snack とみ子"
+},
+{
+"amenity": "bar",
+"id": "on5095107278",
+"lat": 34.783587,
+"lng": 134.589343,
+"name": "SNACKピュア"
+},
+{
+"amenity": "bar",
+"id": "on5095107296",
+"lat": 34.7838,
+"lng": 134.590063,
+"name": "スナック夕子"
+},
+{
+"amenity": "pub",
+"id": "on5097250027",
+"lat": 38.373907,
+"lng": 140.274949,
+"name": "スナック白ばら"
+},
+{
+"amenity": "pub",
+"id": "on5097280824",
+"lat": 38.374308,
+"lng": 140.274744,
+"name": "スナック二輪草"
+},
+{
+"amenity": "pub",
+"id": "on5097334025",
+"lat": 38.374026,
+"lng": 140.274572,
+"name": "あかりスナック"
+},
+{
+"amenity": "pub",
+"id": "on5106801350",
+"lat": 38.379711,
+"lng": 140.207056,
+"name": "スナック葵"
+},
+{
+"amenity": "pub",
+"id": "on5106801355",
+"lat": 38.379685,
+"lng": 140.207519,
+"name": "スナック浪漫"
+},
+{
+"amenity": "pub",
+"id": "on5106801356",
+"lat": 38.37949,
+"lng": 140.207486,
+"name": "スナック蔵"
+},
+{
+"amenity": "pub",
+"id": "on5106806864",
+"lat": 38.380096,
+"lng": 140.207529,
+"name": "スナックイツキ"
+},
+{
+"amenity": "pub",
+"id": "on5108865639",
+"lat": 38.301057,
+"lng": 140.146105,
+"name": "スナックちゅうたろう"
+},
+{
+"amenity": "pub",
+"id": "on5110339825",
+"lat": 38.256103,
+"lng": 140.913496,
+"name": "カラオケスナック太陽"
+},
+{
+"amenity": "pub",
+"id": "on5110344225",
+"lat": 38.256187,
+"lng": 140.913503,
+"name": "スナックすずらん"
+},
+{
+"amenity": "restaurant",
+"id": "on5110401322",
+"lat": 38.164341,
+"lng": 140.052836,
+"name": "スナックカトレア"
+},
+{
+"amenity": "pub",
+"id": "on5110630765",
+"lat": 38.106298,
+"lng": 140.036229,
+"name": "スナックカポネ"
+},
+{
+"amenity": "pub",
+"id": "on5110637350",
+"lat": 38.108277,
+"lng": 140.033991,
+"name": "スナック慶"
+},
+{
+"amenity": "bar",
+"id": "on5110637354",
+"lat": 38.108835,
+"lng": 140.033722,
+"name": "スナックあやめ"
+},
+{
+"amenity": "pub",
+"id": "on5110688722",
+"lat": 38.103394,
+"lng": 140.037685,
+"name": "スナックえみ"
+},
+{
+"amenity": "pub",
+"id": "on5110768626",
+"lat": 35.693733,
+"lng": 139.418094,
+"name": "スナックC子"
+},
+{
+"amenity": "pub",
+"id": "on5112324052",
+"lat": 38.099007,
+"lng": 140.034715,
+"name": "スナックつれづれ"
+},
+{
+"amenity": "pub",
+"id": "on5112741027",
+"lat": 37.973363,
+"lng": 140.872893,
+"name": "スナック謡・うた"
+},
+{
+"amenity": "pub",
+"id": "on5114987240",
+"lat": 37.999589,
+"lng": 140.623264,
+"name": "スナックビップ"
+},
+{
+"amenity": "pub",
+"id": "on5114990024",
+"lat": 38.002086,
+"lng": 140.625511,
+"name": "スナックシャム猫"
+},
+{
+"amenity": "pub",
+"id": "on5114994833",
+"lat": 37.999744,
+"lng": 140.623296,
+"name": "スナックなな"
+},
+{
+"amenity": "restaurant",
+"id": "on5114996427",
+"lat": 37.997919,
+"lng": 140.613786,
+"name": "スナックゆみ",
+"name:en": "Snack Yumi"
+},
+{
+"amenity": "pub",
+"id": "on5114996433",
+"lat": 37.995105,
+"lng": 140.620992,
+"name": "スナックライム"
+},
+{
+"amenity": "pub",
+"id": "on5116257067",
+"lat": 35.705102,
+"lng": 139.635135,
+"name": "スナック糸音"
+},
+{
+"amenity": "pub",
+"id": "on5116773338",
+"lat": 38.00223,
+"lng": 140.628001,
+"name": "スナックローザ"
+},
+{
+"amenity": "pub",
+"id": "on5116773339",
+"lat": 37.999982,
+"lng": 140.62672,
+"name": "和風スナック 和"
+},
+{
+"amenity": "pub",
+"id": "on5116776623",
+"lat": 38.006042,
+"lng": 140.62561,
+"name": "スナックきみもと"
+},
+{
+"amenity": "pub",
+"id": "on5121394524",
+"lat": 38.010326,
+"lng": 140.048917,
+"name": "スナックすずらん"
+},
+{
+"amenity": "pub",
+"id": "on5121437834",
+"lat": 38.003368,
+"lng": 140.040108,
+"name": "和風スナック 雲母"
+},
+{
+"amenity": "pub",
+"id": "on5121439147",
+"lat": 38.010461,
+"lng": 140.048543,
+"name": "スナックきまぐれ"
+},
+{
+"amenity": "bar",
+"contact:phone": "+81 3 3871 2908",
+"id": "on5123592230",
+"lat": 35.720827,
+"lng": 139.779599,
+"name": "和風スナックおきよ"
+},
+{
+"amenity": "pub",
+"id": "on5123900411",
+"lat": 38.848949,
+"lng": 139.906432,
+"name": "スナック スワン"
+},
+{
+"amenity": "pub",
+"id": "on5123945576",
+"lat": 38.846242,
+"lng": 139.905933,
+"name": "スナックLien"
+},
+{
+"amenity": "pub",
+"id": "on5124353749",
+"lat": 35.697799,
+"lng": 139.979995,
+"name": "SNACK新"
+},
+{
+"amenity": "pub",
+"id": "on5125524338",
+"lat": 35.709705,
+"lng": 139.957665,
+"name": "SNACK四季"
+},
+{
+"amenity": "pub",
+"id": "on5125567625",
+"lat": 35.715731,
+"lng": 139.945152,
+"name": "スナックあゆみ"
+},
+{
+"amenity": "bar",
+"id": "on5125962354",
+"lat": 38.049152,
+"lng": 140.163804,
+"name": "スナック山水"
+},
+{
+"amenity": "bar",
+"id": "on5125962355",
+"lat": 38.04956,
+"lng": 140.163797,
+"name": "スナック飛鳥"
+},
+{
+"amenity": "bar",
+"id": "on5125962370",
+"lat": 38.050133,
+"lng": 140.166769,
+"name": "スナックモレナ"
+},
+{
+"amenity": "pub",
+"id": "on5125968937",
+"lat": 38.049806,
+"lng": 140.167685,
+"name": "スナックアップル"
+},
+{
+"amenity": "bar",
+"id": "on5125987227",
+"lat": 38.050185,
+"lng": 140.169026,
+"name": "スナック螢"
+},
+{
+"amenity": "pub",
+"id": "on5125987236",
+"lat": 38.048973,
+"lng": 140.170197,
+"name": "スナックひとみ"
+},
+{
+"amenity": "pub",
+"id": "on5125987263",
+"lat": 38.048623,
+"lng": 140.167719,
+"name": "スナックたちばな"
+},
+{
+"amenity": "pub",
+"id": "on5125987264",
+"lat": 38.048345,
+"lng": 140.167767,
+"name": "スナックCozy"
+},
+{
+"amenity": "bar",
+"id": "on5125987625",
+"lat": 38.050055,
+"lng": 140.169194,
+"name": "スナックいわて"
+},
+{
+"amenity": "pub",
+"id": "on5125987642",
+"lat": 38.048612,
+"lng": 140.167994,
+"name": "スナックみき"
+},
+{
+"amenity": "pub",
+"id": "on5126103925",
+"lat": 38.048538,
+"lng": 140.167114,
+"name": "スナックさくら"
+},
+{
+"amenity": "pub",
+"id": "on5126103934",
+"lat": 38.048108,
+"lng": 140.165999,
+"name": "スナック美花"
+},
+{
+"amenity": "pub",
+"id": "on5126103935",
+"lat": 38.04809,
+"lng": 140.166458,
+"name": "スナックマリア"
+},
+{
+"amenity": "pub",
+"id": "on5126104322",
+"lat": 38.048562,
+"lng": 140.166948,
+"name": "Snack Boomer"
+},
+{
+"amenity": "pub",
+"id": "on5126105221",
+"lat": 38.048708,
+"lng": 140.167572,
+"name": "スナック美穂"
+},
+{
+"amenity": "pub",
+"id": "on5126105322",
+"lat": 38.04889,
+"lng": 140.162937,
+"name": "スナック葵"
+},
+{
+"amenity": "pub",
+"id": "on5126105621",
+"lat": 38.04829,
+"lng": 140.166438,
+"name": "スナックナポリ"
+},
+{
+"amenity": "pub",
+"id": "on5126106321",
+"lat": 38.048775,
+"lng": 140.164204,
+"name": "スナックエルべ"
+},
+{
+"amenity": "pub",
+"id": "on5130413745",
+"lat": 38.154765,
+"lng": 140.277332,
+"name": "スナックグランデ"
+},
+{
+"amenity": "pub",
+"id": "on5132577926",
+"lat": 38.155118,
+"lng": 140.275308,
+"name": "スナック チャングム"
+},
+{
+"amenity": "pub",
+"id": "on5132578125",
+"lat": 38.155674,
+"lng": 140.275934,
+"name": "ニュースナックコスモス"
+},
+{
+"amenity": "pub",
+"id": "on5132588622",
+"lat": 38.155629,
+"lng": 140.275343,
+"name": "スナック釜山"
+},
+{
+"amenity": "pub",
+"id": "on5132589521",
+"lat": 38.155332,
+"lng": 140.276101,
+"name": "韓国スナック マンナム"
+},
+{
+"amenity": "pub",
+"id": "on5132736021",
+"lat": 38.32047,
+"lng": 140.889468,
+"name": "スナック泊"
+},
+{
+"amenity": "pub",
+"id": "on5134459032",
+"lat": 37.990741,
+"lng": 140.14749,
+"name": "スナック夢"
+},
+{
+"amenity": "pub",
+"id": "on5134459044",
+"lat": 38.003979,
+"lng": 140.197832,
+"name": "スナックかくれん坊"
+},
+{
+"amenity": "pub",
+"id": "on5134665822",
+"lat": 38.002612,
+"lng": 140.195583,
+"name": "スナックラピス"
+},
+{
+"amenity": "pub",
+"id": "on5138815013",
+"lat": 36.700062,
+"lng": 137.211838,
+"name": "駅前スナック かがやき"
+},
+{
+"amenity": "restaurant",
+"id": "on5140642924",
+"lat": 38.250582,
+"lng": 140.88421,
+"name": "コーヒー・スナック たんぽぽ"
+},
+{
+"amenity": "pub",
+"id": "on5144570949",
+"lat": 37.905945,
+"lng": 140.115791,
+"name": "スナックデュエット"
+},
+{
+"amenity": "pub",
+"id": "on5146880522",
+"lat": 37.91022,
+"lng": 140.113798,
+"name": "スナック隣輪"
+},
+{
+"amenity": "pub",
+"id": "on5146999023",
+"lat": 37.91006,
+"lng": 140.113148,
+"name": "スナックあじさい"
+},
+{
+"amenity": "pub",
+"id": "on5146999039",
+"lat": 37.912825,
+"lng": 140.111892,
+"name": "スナック優"
+},
+{
+"amenity": "pub",
+"id": "on5147005825",
+"lat": 37.91188,
+"lng": 140.111914,
+"name": "スナックZoo"
+},
+{
+"amenity": "pub",
+"id": "on5149248523",
+"lat": 37.914055,
+"lng": 140.110806,
+"name": "スナック ライナー"
+},
+{
+"amenity": "pub",
+"id": "on5149248527",
+"lat": 37.914002,
+"lng": 140.109847,
+"name": "スナック錦"
+},
+{
+"amenity": "pub",
+"id": "on5149249033",
+"lat": 37.911499,
+"lng": 140.101675,
+"name": "スナックもも"
+},
+{
+"amenity": "restaurant",
+"id": "on5149249035",
+"lat": 38.299913,
+"lng": 140.876663,
+"name": "スナック丘"
+},
+{
+"amenity": "pub",
+"id": "on5149253421",
+"lat": 37.910695,
+"lng": 140.107353,
+"name": "スナックJ"
+},
+{
+"amenity": "bar",
+"id": "on5156499925",
+"lat": 35.345563,
+"lng": 139.616062,
+"name": "スナック花"
+},
+{
+"amenity": "restaurant",
+"id": "on5158436324",
+"lat": 38.916076,
+"lng": 141.148812,
+"name": "スナック和"
+},
+{
+"amenity": "pub",
+"id": "on5158472229",
+"lat": 38.925407,
+"lng": 141.135272,
+"name": "スナックフォーユー"
+},
+{
+"amenity": "bar",
+"id": "on5160310222",
+"lat": 38.926968,
+"lng": 141.13604,
+"name": "和風スナックおいかわ"
+},
+{
+"amenity": "bar",
+"id": "on5162319345",
+"lat": 33.940964,
+"lng": 135.766559,
+"name": "カラオケ・スナック茜"
+},
+{
+"amenity": "bar",
+"id": "on5164127319",
+"lat": 34.799204,
+"level": "0",
+"lng": 135.24563,
+"name": "スナックスリーセブン"
+},
+{
+"amenity": "pub",
+"id": "on5164583231",
+"lat": 38.906953,
+"lng": 141.568266,
+"name": "スナックキュート",
+"name:en": "Snack Cute",
+"phone": "+81 226 22 4811"
+},
+{
+"amenity": "restaurant",
+"id": "on5164585524",
+"lat": 38.906027,
+"lng": 141.57147,
+"name": "スナックカメリア",
+"phone": "+81 226 23 5358"
+},
+{
+"amenity": "pub",
+"id": "on5166937627",
+"lat": 39.204972,
+"lng": 139.900435,
+"name": "スナック のり香"
+},
+{
+"amenity": "pub",
+"id": "on5166966565",
+"lat": 39.200627,
+"lng": 139.904272,
+"name": "スナックサラン"
+},
+{
+"amenity": "pub",
+"id": "on5166967423",
+"lat": 39.200657,
+"lng": 139.903896,
+"name": "スナック燦"
+},
+{
+"amenity": "pub",
+"id": "on5167017131",
+"lat": 39.223239,
+"lng": 139.903289,
+"name": "Snack Nemu"
+},
+{
+"amenity": "pub",
+"id": "on5172521134",
+"lat": 39.389143,
+"lng": 140.053734,
+"name": "スナック洋"
+},
+{
+"amenity": "pub",
+"id": "on5172521155",
+"lat": 39.388141,
+"lng": 140.052176,
+"name": "スナック Paro Paro"
+},
+{
+"amenity": "pub",
+"id": "on5172543642",
+"lat": 39.388256,
+"lng": 140.052223,
+"name": "スナック Taro Taro"
+},
+{
+"amenity": "pub",
+"id": "on5174239230",
+"lat": 39.388356,
+"lng": 140.038462,
+"name": "スナック『Re :』"
+},
+{
+"amenity": "pub",
+"id": "on5174255725",
+"lat": 39.388991,
+"lng": 140.05131,
+"name": "カラオケスナック千"
+},
+{
+"amenity": "pub",
+"id": "on5175859053",
+"lat": 39.38821,
+"lng": 140.046375,
+"name": "スナックキュート"
+},
+{
+"amenity": "cafe",
+"id": "on5175875722",
+"lat": 39.386208,
+"lng": 140.055114,
+"name": "スナック喫茶イフ"
+},
+{
+"amenity": "pub",
+"id": "on5177533126",
+"lat": 38.243607,
+"lng": 140.921294,
+"name": "スナックCoCo"
+},
+{
+"amenity": "pub",
+"id": "on5177542022",
+"lat": 38.243002,
+"lng": 140.912304,
+"name": "スナックひとみ",
+"name:en": "Snack Hitomi"
+},
+{
+"amenity": "pub",
+"id": "on5179188522",
+"lat": 39.229455,
+"lng": 140.140176,
+"name": "スナックよしまる"
+},
+{
+"amenity": "restaurant",
+"id": "on5179535283",
+"lat": 35.424932,
+"lng": 139.596816,
+"name": "スナック カミュ"
+},
+{
+"amenity": "pub",
+"id": "on5181215929",
+"lat": 34.702548,
+"lng": 135.629611,
+"name": "スナックサモア"
+},
+{
+"amenity": "pub",
+"id": "on5181282669",
+"lat": 34.670553,
+"lng": 135.608574,
+"name": "スナック愛"
+},
+{
+"amenity": "pub",
+"id": "on5182886425",
+"lat": 38.262994,
+"lng": 140.903355,
+"name": "スナック カルム"
+},
+{
+"amenity": "pub",
+"id": "on5182890621",
+"lat": 38.262978,
+"lng": 140.90331,
+"name": "スナック優",
+"name:en": "Snack Yu"
+},
+{
+"amenity": "bar",
+"id": "on5185983837",
+"lat": 34.732304,
+"lng": 135.352655,
+"name": "スナック Milky"
+},
+{
+"amenity": "bar",
+"id": "on5193745050",
+"lat": 37.918634,
+"lng": 139.217524,
+"name": "和風スナック おふく"
+},
+{
+"amenity": "bar",
+"id": "on5193745051",
+"lat": 37.918619,
+"lng": 139.217487,
+"name": "スナック あかり"
+},
+{
+"amenity": "pub",
+"id": "on5197615431",
+"lat": 38.262278,
+"lng": 140.961124,
+"name": "スナック鶴粋",
+"phone": "+81 22 258 1019"
+},
+{
+"amenity": "restaurant",
+"id": "on5199473229",
+"lat": 39.167645,
+"lng": 140.478495,
+"name": "スナック和幸"
+},
+{
+"amenity": "pub",
+"id": "on5199885621",
+"lat": 39.163317,
+"lng": 140.488174,
+"name": "スナック ウイング"
+},
+{
+"amenity": "pub",
+"id": "on5199887725",
+"lat": 39.16326,
+"lng": 140.489143,
+"name": "スナック ユー・モア"
+},
+{
+"amenity": "pub",
+"id": "on5201457122",
+"lat": 39.167628,
+"lng": 140.489216,
+"name": "スナック由美"
+},
+{
+"amenity": "pub",
+"id": "on5205931222",
+"lat": 38.221635,
+"lng": 140.870994,
+"name": "カラオケスナック蘭"
+},
+{
+"amenity": "bar",
+"id": "on5206617310",
+"lat": 35.707535,
+"level": "-1",
+"lng": 139.770842,
+"name": "すなっく姫",
+"name:en": "Snack Hime"
+},
+{
+"amenity": "bar",
+"id": "on5206617317",
+"lat": 35.707634,
+"level": "1",
+"lng": 139.770963,
+"name": "スナックほおずき"
+},
+{
+"amenity": "bar",
+"id": "on5206617320",
+"lat": 35.707649,
+"lng": 139.771076,
+"name": "スナック 光",
+"name:en": "Snack Koh"
+},
+{
+"amenity": "bar",
+"id": "on5206617824",
+"lat": 35.707626,
+"level": "1",
+"lng": 139.77096,
+"name": "スナック ハンター"
+},
+{
+"amenity": "bar",
+"id": "on5209692190",
+"lat": 35.747762,
+"lng": 139.80392,
+"name": "スナック蛍",
+"name:en": "Snack Hotaru"
+},
+{
+"amenity": "pub",
+"id": "on5209768322",
+"lat": 38.41006,
+"lng": 140.889742,
+"name": "スナックひろこ"
+},
+{
+"amenity": "pub",
+"id": "on5211759455",
+"lat": 38.298006,
+"lng": 140.897613,
+"name": "スナックもんぶらん"
+},
+{
+"amenity": "pub",
+"id": "on5211780037",
+"lat": 38.296654,
+"lng": 140.892537,
+"name": "カラオケスナックなか"
+},
+{
+"amenity": "pub",
+"id": "on5211780039",
+"lat": 38.296662,
+"lng": 140.892337,
+"name": "スナックかもん"
+},
+{
+"amenity": "pub",
+"id": "on5211780053",
+"lat": 38.296424,
+"lng": 140.906929,
+"name": "スナックひまわり"
+},
+{
+"amenity": "pub",
+"id": "on5211780328",
+"lat": 38.294018,
+"lng": 140.891403,
+"name": "スナックすずよ"
+},
+{
+"amenity": "pub",
+"id": "on5211945224",
+"lat": 38.29663,
+"lng": 140.902458,
+"name": "スナックむーらん"
+},
+{
+"amenity": "pub",
+"id": "on5213720525",
+"lat": 38.170913,
+"lng": 140.880284,
+"name": "スナック咲紀"
+},
+{
+"amenity": "bar",
+"id": "on5213720527",
+"lat": 38.170062,
+"lng": 140.878731,
+"name": "スナックエンドレス"
+},
+{
+"amenity": "pub",
+"id": "on5213918126",
+"lat": 38.170015,
+"lng": 140.877061,
+"name": "スナックパラダイス"
+},
+{
+"amenity": "bar",
+"id": "on5214051621",
+"lat": 38.200431,
+"lng": 140.896231,
+"name": "スナックエム"
+},
+{
+"amenity": "bar",
+"id": "on5215111723",
+"lat": 36.698675,
+"lng": 137.317999,
+"name": "カラオケスナック 歌姫"
+},
+{
+"amenity": "pub",
+"id": "on5219336560",
+"lat": 38.338566,
+"lng": 140.895196,
+"name": "スナック華"
+},
+{
+"amenity": "pub",
+"id": "on5219435922",
+"lat": 38.339371,
+"lng": 140.901716,
+"name": "スナック愛"
+},
+{
+"amenity": "pub",
+"id": "on5222708122",
+"lat": 34.709052,
+"lng": 135.617673,
+"name": "スナック&バー あゆ美"
+},
+{
+"amenity": "bar",
+"id": "on5222708126",
+"lat": 34.710068,
+"lng": 135.618392,
+"name": "居酒屋 スナック喜界島ののんべぇ～"
+},
+{
+"amenity": "restaurant",
+"id": "on5222709621",
+"lat": 34.709049,
+"lng": 135.617902,
+"name": "スナック門司"
+},
+{
+"amenity": "pub",
+"id": "on5225850322",
+"lat": 38.255496,
+"lng": 140.914725,
+"name": "スナック カントリー"
+},
+{
+"amenity": "pub",
+"id": "on5226228143",
+"lat": 38.324005,
+"lng": 140.890721,
+"name": "スナック村"
+},
+{
+"amenity": "pub",
+"id": "on5226484589",
+"lat": 34.636833,
+"level": "0",
+"lng": 135.55311,
+"name": "スナック 香奈"
+},
+{
+"amenity": "bar",
+"id": "on5227351151",
+"lat": 34.774261,
+"lng": 137.713835,
+"name": "喫茶&スナック わ子"
+},
+{
+"amenity": "bar",
+"id": "on5229334908",
+"lat": 35.7075,
+"lng": 139.769801,
+"name": "Snack もしも…"
+},
+{
+"amenity": "pub",
+"id": "on5229688421",
+"lat": 34.664462,
+"lng": 135.587193,
+"name": "スナック キュート"
+},
+{
+"amenity": "bar",
+"id": "on5230244919",
+"lat": 35.707543,
+"level": "2",
+"lng": 139.770815,
+"name": "SNACKウェルス"
+},
+{
+"amenity": "restaurant",
+"id": "on5232229525",
+"lat": 34.661813,
+"lng": 135.605342,
+"name": "スナック太田"
+},
+{
+"amenity": "bar",
+"id": "on5235896227",
+"lat": 35.709021,
+"level": "1",
+"lng": 139.770238,
+"name": "スナック真樹"
+},
+{
+"amenity": "pub",
+"id": "on5250159123",
+"lat": 38.252772,
+"lng": 140.912728,
+"name": "スナック 多恋人"
+},
+{
+"amenity": "pub",
+"id": "on5251626833",
+"lat": 38.269425,
+"lng": 140.960183,
+"name": "和風スナック くら"
+},
+{
+"amenity": "pub",
+"id": "on5255553931",
+"lat": 38.292209,
+"lng": 141.032008,
+"name": "スナックさち"
+},
+{
+"amenity": "pub",
+"id": "on5265346825",
+"lat": 38.223032,
+"lng": 140.858061,
+"name": "スナックひまわり"
+},
+{
+"amenity": "pub",
+"id": "on5265346826",
+"lat": 38.223032,
+"lng": 140.858134,
+"name": "スナック花留斗"
+},
+{
+"amenity": "pub",
+"id": "on5265346848",
+"lat": 38.243484,
+"lng": 140.937585,
+"name": "スナック真琴"
+},
+{
+"amenity": "pub",
+"id": "on5265361723",
+"lat": 38.222768,
+"lng": 140.852733,
+"name": "スナックかすみ"
+},
+{
+"amenity": "pub",
+"id": "on5267545839",
+"lat": 38.290083,
+"lng": 140.845415,
+"name": "スナック オレンジ"
+},
+{
+"amenity": "pub",
+"id": "on5269167925",
+"lat": 38.249897,
+"lng": 140.935207,
+"name": "スナック優希"
+},
+{
+"amenity": "pub",
+"id": "on5269546732",
+"lat": 34.850171,
+"lng": 135.609959,
+"name": "スナック レミー"
+},
+{
+"amenity": "bar",
+"id": "on5276641238",
+"lat": 35.701509,
+"lng": 139.768855,
+"name": "スナックサーティ・スリー"
+},
+{
+"amenity": "pub",
+"id": "on5277408325",
+"lat": 39.723581,
+"lng": 140.138148,
+"name": "スナック明香"
+},
+{
+"amenity": "pub",
+"id": "on5279265346",
+"lat": 34.847692,
+"lng": 135.618003,
+"name": "スナック 一粋"
+},
+{
+"amenity": "pub",
+"id": "on5283572641",
+"lat": 34.848593,
+"lng": 135.622382,
+"name": "スナック さくらん"
+},
+{
+"amenity": "pub",
+"id": "on5283586624",
+"lat": 34.848667,
+"lng": 135.622393,
+"name": "スナック 由佳"
+},
+{
+"amenity": "pub",
+"id": "on5283586626",
+"lat": 34.848634,
+"lng": 135.622934,
+"name": "高槻スナック・アモーレ"
+},
+{
+"amenity": "pub",
+"id": "on5287843128",
+"lat": 35.515082,
+"lng": 139.335585,
+"name": "カラオケスナック舞"
+},
+{
+"amenity": "pub",
+"id": "on5289232222",
+"lat": 39.751282,
+"lng": 140.069586,
+"name": "スナックピットイン"
+},
+{
+"amenity": "pub",
+"id": "on5289254933",
+"lat": 39.753067,
+"lng": 140.069678,
+"name": "スナック琴子"
+},
+{
+"amenity": "pub",
+"id": "on5289408035",
+"lat": 39.750041,
+"lng": 140.081687,
+"name": "スナック Sugi"
+},
+{
+"amenity": "bar",
+"id": "on5290307003",
+"lat": 34.856972,
+"lng": 134.696365,
+"name": "スナック八代"
+},
+{
+"amenity": "bar",
+"id": "on5291090526",
+"lat": 39.757801,
+"lng": 140.081362,
+"name": "和風スナックん"
+},
+{
+"amenity": "pub",
+"id": "on5291090834",
+"lat": 39.767767,
+"lng": 140.07011,
+"name": "スナックシンプル"
+},
+{
+"amenity": "cafe",
+"id": "on5291119324",
+"lat": 39.781384,
+"lng": 140.066804,
+"name": "スナック喫茶飯島"
+},
+{
+"amenity": "pub",
+"id": "on5291119325",
+"lat": 39.781253,
+"lng": 140.066198,
+"name": "スナック松園"
+},
+{
+"amenity": "bar",
+"id": "on5291119326",
+"lat": 39.781336,
+"lng": 140.066544,
+"name": "和風スナック 北海屋"
+},
+{
+"amenity": "pub",
+"id": "on5293336665",
+"lat": 34.813098,
+"lng": 135.576702,
+"name": "スナック ドン"
+},
+{
+"amenity": "cafe",
+"id": "on5293336855",
+"lat": 34.816503,
+"lng": 135.57985,
+"name": "喫茶スナック スワロー"
+},
+{
+"amenity": "bar",
+"id": "on5295054005",
+"lat": 34.76699,
+"lng": 137.720466,
+"name": "スナック リール"
+},
+{
+"amenity": "pub",
+"id": "on5295268748",
+"lat": 34.358014,
+"lng": 135.236161,
+"name": "ふれんずスナック"
+},
+{
+"amenity": "pub",
+"id": "on5295270541",
+"lat": 34.360285,
+"lng": 135.238761,
+"name": "スナックさりぃ"
+},
+{
+"amenity": "pub",
+"id": "on5295270544",
+"lat": 34.359462,
+"lng": 135.238009,
+"name": "スナックのんこ"
+},
+{
+"amenity": "pub",
+"id": "on5295275627",
+"lat": 34.359265,
+"lng": 135.237842,
+"name": "カラオケスナック8"
+},
+{
+"amenity": "pub",
+"id": "on5295437628",
+"lat": 34.359966,
+"lng": 135.244562,
+"name": "カラオケスナック24"
+},
+{
+"amenity": "pub",
+"id": "on5295437632",
+"lat": 34.360126,
+"lng": 135.244085,
+"name": "スナック ビィズ"
+},
+{
+"amenity": "pub",
+"id": "on5297006532",
+"lat": 34.373489,
+"lng": 135.261945,
+"name": "カラオケスナック ひだまり"
+},
+{
+"amenity": "pub",
+"id": "on5297194127",
+"lat": 34.372975,
+"lng": 135.259739,
+"name": "スナックタッチ"
+},
+{
+"amenity": "pub",
+"id": "on5299021045",
+"lat": 34.397888,
+"lng": 135.300823,
+"name": "スナック ミキ"
+},
+{
+"amenity": "pub",
+"id": "on5299021048",
+"lat": 34.396934,
+"lng": 135.302742,
+"name": "スナック恵美"
+},
+{
+"amenity": "pub",
+"id": "on5299021080",
+"lat": 34.3492,
+"lng": 135.258803,
+"name": "スナック Chao"
+},
+{
+"amenity": "pub",
+"id": "on5299030933",
+"lat": 34.400198,
+"lng": 135.298547,
+"name": "スナックローカス"
+},
+{
+"amenity": "pub",
+"id": "on5299046527",
+"lat": 34.347857,
+"lng": 135.247716,
+"name": "スナック ジョイ"
+},
+{
+"amenity": "pub",
+"id": "on5300418734",
+"lat": 34.410762,
+"lng": 135.310973,
+"name": "スナック ロング"
+},
+{
+"amenity": "pub",
+"id": "on5302934927",
+"lat": 34.397131,
+"lng": 135.321417,
+"name": "スナック吉四六"
+},
+{
+"amenity": "pub",
+"id": "on5303084824",
+"lat": 38.443675,
+"lng": 140.882952,
+"name": "スナック琴"
+},
+{
+"amenity": "pub",
+"id": "on5303085233",
+"lat": 38.448138,
+"lng": 140.886597,
+"name": "スナック友遊"
+},
+{
+"amenity": "pub",
+"id": "on5303085241",
+"lat": 38.44312,
+"lng": 140.883615,
+"name": "スナックチェリー"
+},
+{
+"amenity": "pub",
+"id": "on5304482424",
+"lat": 34.413622,
+"lng": 135.34645,
+"name": "スナック理斗"
+},
+{
+"amenity": "pub",
+"id": "on5304633658",
+"lat": 38.550752,
+"lng": 140.847451,
+"name": "スナックフレンド"
+},
+{
+"amenity": "pub",
+"id": "on5305987425",
+"lat": 34.446108,
+"lng": 135.356249,
+"name": "スナック 絵夢"
+},
+{
+"amenity": "pub",
+"id": "on5307975321",
+"lat": 34.445367,
+"lng": 135.360526,
+"name": "カラオケスナック あい"
+},
+{
+"amenity": "pub",
+"id": "on5309912941",
+"lat": 34.817094,
+"lng": 135.563345,
+"name": "スナックのり子"
+},
+{
+"amenity": "pub",
+"id": "on5311706052",
+"lat": 34.82638,
+"lng": 135.585439,
+"name": "スナック すみ"
+},
+{
+"amenity": "pub",
+"id": "on5312787835",
+"lat": 39.722644,
+"lng": 140.104429,
+"name": "カラオケスナック 銀座"
+},
+{
+"amenity": "pub",
+"id": "on5313467639",
+"lat": 34.857742,
+"lng": 135.606113,
+"name": "スナック吟"
+},
+{
+"amenity": "pub",
+"id": "on5316321141",
+"lat": 38.298336,
+"lng": 140.833894,
+"name": "スナックゆきだるま"
+},
+{
+"amenity": "bar",
+"id": "on5317950621",
+"lat": 38.25791,
+"lng": 140.886916,
+"name": "スナックめぐみ"
+},
+{
+"amenity": "pub",
+"id": "on5319914825",
+"lat": 38.276908,
+"lng": 140.915112,
+"name": "スナックあとむ"
+},
+{
+"amenity": "cafe",
+"id": "on5323155224",
+"lat": 38.265045,
+"lng": 140.891171,
+"name": "スナックのんのん"
+},
+{
+"amenity": "nightclub",
+"id": "on5329123726",
+"lat": 35.515718,
+"lng": 139.339752,
+"name": "スナック しずく"
+},
+{
+"amenity": "pub",
+"id": "on5338584043",
+"lat": 34.479826,
+"lng": 135.4305,
+"name": "カラオケスナック佳澄"
+},
+{
+"amenity": "pub",
+"id": "on5340537727",
+"lat": 34.509579,
+"lng": 135.414917,
+"name": "スナック",
+"name:en": "Luv Plant"
+},
+{
+"amenity": "pub",
+"id": "on5342502023",
+"lat": 34.490524,
+"lng": 135.423309,
+"name": "スナック麦"
+},
+{
+"amenity": "pub",
+"id": "on5344501933",
+"lat": 34.452121,
+"lng": 135.456901,
+"name": "スナックココ"
+},
+{
+"amenity": "pub",
+"id": "on5350719342",
+"lat": 34.462847,
+"lng": 135.406175,
+"name": "スナック華"
+},
+{
+"amenity": "pub",
+"id": "on5350733327",
+"lat": 34.473293,
+"lng": 135.416311,
+"name": "スナックりぼん"
+},
+{
+"amenity": "pub",
+"id": "on5350734167",
+"lat": 34.464095,
+"lng": 135.399598,
+"name": "スナック 月のひかり"
+},
+{
+"amenity": "pub",
+"id": "on5352184224",
+"lat": 34.467581,
+"lng": 135.385661,
+"name": "スナック みのり"
+},
+{
+"amenity": "pub",
+"id": "on5352184234",
+"lat": 34.467746,
+"lng": 135.382126,
+"name": "スナック リン"
+},
+{
+"amenity": "pub",
+"id": "on5352237522",
+"lat": 34.467851,
+"lng": 135.3857,
+"name": "スナック 愛に恋"
+},
+{
+"amenity": "bar",
+"id": "on5352238332",
+"lat": 34.467606,
+"lng": 135.382031,
+"name": "スナック レニー"
+},
+{
+"amenity": "pub",
+"id": "on5352278421",
+"lat": 34.467685,
+"lng": 135.385724,
+"name": "スナック 玉季"
+},
+{
+"amenity": "pub",
+"id": "on5356234923",
+"lat": 37.998031,
+"lng": 140.866444,
+"name": "スナックあや",
+"name:en": "Snack Aya",
+"phone": "+81 223 37 0258"
+},
+{
+"amenity": "pub",
+"id": "on5356337541",
+"lat": 37.980075,
+"lng": 140.784503,
+"name": "スナック未来"
+},
+{
+"amenity": "pub",
+"id": "on5358506953",
+"lat": 38.075615,
+"lng": 140.810228,
+"name": "スナック花梨"
+},
+{
+"amenity": "pub",
+"id": "on5358515026",
+"lat": 38.078579,
+"lng": 140.81398,
+"name": "和風スナックみわ"
+},
+{
+"amenity": "pub",
+"id": "on5358526921",
+"lat": 38.078734,
+"lng": 140.813891,
+"name": "和風スナック ホープ"
+},
+{
+"amenity": "bar",
+"id": "on5360193078",
+"lat": 35.708665,
+"lng": 139.771638,
+"name": "スナック洋"
+},
+{
+"amenity": "bar",
+"id": "on5360193079",
+"lat": 35.708683,
+"level": "3",
+"lng": 139.771593,
+"name": "パブスナックLaLa麻里子",
+"name:en": "Pub Snack LaLa Mariko"
+},
+{
+"amenity": "pub",
+"id": "on5362921628",
+"lat": 34.467507,
+"lng": 135.565634,
+"name": "スナック ルテシイア"
+},
+{
+"amenity": "pub",
+"id": "on5363040527",
+"lat": 34.460323,
+"lng": 135.566955,
+"name": "スナックゆめ"
+},
+{
+"amenity": "pub",
+"id": "on5365450924",
+"lat": 34.498278,
+"lng": 135.545461,
+"name": "スナック モグラ"
+},
+{
+"amenity": "bar",
+"id": "on5371521834",
+"lat": 35.708703,
+"level": "1",
+"lng": 139.771874,
+"name": "スナック那々"
+},
+{
+"amenity": "cafe",
+"id": "on5372413727",
+"lat": 34.518689,
+"lng": 135.424071,
+"name": "カラオケ喫茶 スナックゼロ"
+},
+{
+"amenity": "restaurant",
+"id": "on5374375425",
+"lat": 34.685027,
+"lng": 135.457745,
+"name": "スナックとんちゃん"
+},
+{
+"amenity": "bar",
+"id": "on5375493465",
+"lat": 35.70856,
+"lng": 139.771155,
+"name": "スナックデュエット"
+},
+{
+"amenity": "bar",
+"id": "on5375493470",
+"lat": 35.708663,
+"level": "1",
+"lng": 139.770404,
+"name": "スナックのん"
+},
+{
+"amenity": "cafe",
+"check_date": "2026-10-17",
+"id": "on5377529243",
+"lat": 34.682092,
+"level": "0",
+"lng": 135.467808,
+"name": "スナックニューマコ"
+},
+{
+"amenity": "pub",
+"id": "on5380035336",
+"lat": 34.703903,
+"lng": 135.455714,
+"name": "スナック メグ"
+},
+{
+"amenity": "bar",
+"id": "on5382325822",
+"lat": 38.221447,
+"lng": 140.837077,
+"name": "スナック 志麻",
+"name:en": "Snack Shima"
+},
+{
+"amenity": "pub",
+"id": "on5384682623",
+"lat": 34.723204,
+"lng": 135.527919,
+"name": "スナック しげ"
+},
+{
+"amenity": "pub",
+"id": "on5385197039",
+"lat": 34.713028,
+"lng": 135.46757,
+"name": "スナック Betty"
+},
+{
+"amenity": "restaurant",
+"id": "on5388918225",
+"lat": 35.300793,
+"lng": 135.251175,
+"name": "スナック Luna"
+},
+{
+"amenity": "pub",
+"id": "on5388918227",
+"lat": 35.300055,
+"lng": 135.251854,
+"name": "スナック花みち"
+},
+{
+"amenity": "pub",
+"id": "on5389005530",
+"lat": 35.299793,
+"lng": 135.252078,
+"name": "スナック三城"
+},
+{
+"amenity": "pub",
+"id": "on5389351733",
+"lat": 35.29705,
+"lng": 135.255809,
+"name": "スナック吉津"
+},
+{
+"amenity": "pub",
+"id": "on5389372125",
+"lat": 35.298164,
+"lng": 135.256001,
+"name": "スナックみよか"
+},
+{
+"amenity": "pub",
+"id": "on5389372726",
+"lat": 35.300877,
+"lng": 135.254626,
+"name": "スナック恵"
+},
+{
+"amenity": "pub",
+"id": "on5389481430",
+"lat": 34.729371,
+"lng": 135.460977,
+"name": "スナック 飛恵路"
+},
+{
+"amenity": "nightclub",
+"id": "on5389551722",
+"lat": 35.500752,
+"lng": 139.359223,
+"name": "スナックひとみ"
+},
+{
+"amenity": "pub",
+"id": "on5392206829",
+"lat": 34.784542,
+"lng": 134.588062,
+"name": "スナックこのみ"
+},
+{
+"amenity": "bar",
+"id": "on5392214624",
+"lat": 34.7841,
+"lng": 134.588888,
+"name": "スナックTiara"
+},
+{
+"amenity": "pub",
+"id": "on5394595350",
+"lat": 34.719289,
+"lng": 135.531037,
+"name": "スナック茜"
+},
+{
+"amenity": "pub",
+"id": "on5397904936",
+"lat": 34.735963,
+"lng": 134.851051,
+"name": "スナックかん"
+},
+{
+"amenity": "pub",
+"id": "on5397922442",
+"lat": 34.730934,
+"lng": 134.850027,
+"name": "スナック れいこの部屋"
+},
+{
+"amenity": "pub",
+"id": "on5400741642",
+"lat": 34.742886,
+"lng": 134.870942,
+"name": "スナック ぷらちな"
+},
+{
+"amenity": "pub",
+"id": "on5403082730",
+"lat": 34.76136,
+"lng": 134.842512,
+"name": "スナック 異人館"
+},
+{
+"amenity": "pub",
+"id": "on5404707722",
+"lat": 38.276118,
+"lng": 140.886861,
+"name": "スナック フォルテシモ"
+},
+{
+"amenity": "pub",
+"id": "on5404940233",
+"lat": 34.738847,
+"lng": 134.823407,
+"name": "スナックニューアラビアン"
+},
+{
+"amenity": "restaurant",
+"id": "on5406680637",
+"lat": 34.73931,
+"lng": 134.831673,
+"name": "スナックはまゆう"
+},
+{
+"amenity": "pub",
+"id": "on5406792337",
+"lat": 40.50175,
+"lng": 141.482323,
+"name": "スナックゆり"
+},
+{
+"amenity": "bar",
+"id": "on5411694427",
+"lat": 34.727214,
+"lng": 135.534012,
+"name": "スナックピンク"
+},
+{
+"amenity": "pub",
+"id": "on5411825228",
+"lat": 40.508611,
+"lng": 141.490567,
+"name": "カラーズスナック"
+},
+{
+"amenity": "bar",
+"id": "on5421748093",
+"lat": 34.47211,
+"lng": 131.775077,
+"name": "スナック FLOX"
+},
+{
+"amenity": "pub",
+"id": "on5421931429",
+"lat": 40.506158,
+"lng": 141.494878,
+"name": "スナック マリス"
+},
+{
+"amenity": "pub",
+"id": "on5425751734",
+"lat": 34.749253,
+"lng": 135.530155,
+"name": "スナック ノアール"
+},
+{
+"amenity": "pub",
+"id": "on5426422052",
+"lat": 40.522015,
+"lng": 141.517533,
+"name": "スナックあかね"
+},
+{
+"amenity": "pub",
+"id": "on5428527534",
+"lat": 40.559457,
+"lng": 141.450262,
+"name": "パブスナック カリーナ"
+},
+{
+"amenity": "pub",
+"id": "on5428527540",
+"lat": 40.558744,
+"lng": 141.452023,
+"name": "和風スナック 広戸"
+},
+{
+"amenity": "pub",
+"id": "on5428536531",
+"lat": 40.558493,
+"lng": 141.452005,
+"name": "スナックシンボル"
+},
+{
+"amenity": "pub",
+"id": "on5428538825",
+"lat": 40.55838,
+"lng": 141.451367,
+"name": "スナックカーディナル"
+},
+{
+"amenity": "pub",
+"id": "on5432838535",
+"lat": 41.528143,
+"lng": 140.904882,
+"name": "スナック・ルビー"
+},
+{
+"amenity": "pub",
+"id": "on5432838548",
+"lat": 41.431645,
+"lng": 140.861357,
+"name": "スナックエンゼル"
+},
+{
+"amenity": "bar",
+"id": "on5432864736",
+"lat": 41.527651,
+"lng": 140.905583,
+"name": "スナック静"
+},
+{
+"amenity": "pub",
+"id": "on5439783059",
+"lat": 39.285429,
+"lng": 141.117449,
+"name": "スナック麒麟"
+},
+{
+"amenity": "pub",
+"id": "on5439783080",
+"lat": 39.286028,
+"lng": 141.114719,
+"name": "スナックどんぐり"
+},
+{
+"amenity": "restaurant",
+"id": "on5442159175",
+"lat": 39.284189,
+"lng": 141.117779,
+"name": "スナック函館"
+},
+{
+"amenity": "bar",
+"id": "on5443134200",
+"lat": 35.713883,
+"lng": 139.778263,
+"name": "スナックひげ"
+},
+{
+"amenity": "bar",
+"id": "on5443134201",
+"lat": 35.713875,
+"lng": 139.778285,
+"name": "スナックけんちゃん"
+},
+{
+"amenity": "bar",
+"id": "on5443170940",
+"lat": 35.713394,
+"lng": 139.780484,
+"name": "スナックDo up"
+},
+{
+"amenity": "bar",
+"id": "on5443170961",
+"lat": 35.71336,
+"lng": 139.779878,
+"name": "スナック慶"
+},
+{
+"amenity": "bar",
+"id": "on5443351775",
+"lat": 35.401659,
+"lng": 139.366581,
+"name": "スナックうそつき"
+},
+{
+"amenity": "bar",
+"id": "on5444813470",
+"lat": 35.711612,
+"level": "2",
+"lng": 139.778439,
+"name": "スナック ニュー兜"
+},
+{
+"amenity": "bar",
+"id": "on5444813472",
+"lat": 35.711622,
+"lng": 139.778451,
+"name": "スナック皐月"
+},
+{
+"amenity": "pub",
+"id": "on5446833332",
+"lat": 39.941764,
+"lng": 140.073545,
+"name": "スナック壺"
+},
+{
+"amenity": "bar",
+"id": "on5446994923",
+"lat": 34.970487,
+"lng": 135.694867,
+"name": "スナック ダック"
+},
+{
+"amenity": "pub",
+"id": "on5448521886",
+"lat": 34.740613,
+"lng": 135.432549,
+"name": "スナック　チョロ"
+},
+{
+"amenity": "pub",
+"id": "on5453408024",
+"lat": 39.61122,
+"lng": 141.156173,
+"name": "スナックSK"
+},
+{
+"amenity": "pub",
+"id": "on5453478621",
+"lat": 34.740623,
+"lng": 135.594655,
+"name": "スナック寛"
+},
+{
+"amenity": "pub",
+"id": "on5458654942",
+"lat": 39.492842,
+"lng": 141.150467,
+"name": "和風スナック 幸"
+},
+{
+"amenity": "pub",
+"id": "on5458655129",
+"lat": 39.491286,
+"lng": 141.151283,
+"name": "スナック シーク"
+},
+{
+"amenity": "bar",
+"id": "on5458662930",
+"lat": 39.495784,
+"lng": 141.153105,
+"name": "スナックドリーム"
+},
+{
+"amenity": "pub",
+"id": "on5463885977",
+"lat": 35.797515,
+"lng": 139.788763,
+"name": "スナック　秀"
+},
+{
+"amenity": "pub",
+"id": "on5463931122",
+"lat": 34.929898,
+"lng": 134.831425,
+"name": "スナック ひろこちゃん"
+},
+{
+"amenity": "pub",
+"id": "on5463931242",
+"lat": 34.62099,
+"lng": 135.515779,
+"name": "スナック 月下美人"
+},
+{
+"amenity": "pub",
+"id": "on5466261937",
+"lat": 34.850226,
+"lng": 134.932904,
+"name": "スナック歩"
+},
+{
+"amenity": "pub",
+"id": "on5466282936",
+"lat": 34.850116,
+"lng": 134.932579,
+"name": "スナック サンゴ"
+},
+{
+"amenity": "pub",
+"id": "on5470145747",
+"lat": 40.268072,
+"lng": 140.558063,
+"name": "スナック 女女"
+},
+{
+"amenity": "bar",
+"id": "on5471952194",
+"lat": 35.619664,
+"lng": 139.742566,
+"name": "スナックマリモ"
+},
+{
+"amenity": "pub",
+"id": "on5472423958",
+"lat": 40.269817,
+"lng": 140.560029,
+"name": "スナックロウ"
+},
+{
+"amenity": "pub",
+"id": "on5472435625",
+"lat": 40.266906,
+"lng": 140.558615,
+"name": "スナック波"
+},
+{
+"amenity": "bar",
+"id": "on5472435922",
+"lat": 40.266786,
+"lng": 140.558639,
+"name": "スナック寿美花"
+},
+{
+"amenity": "pub",
+"id": "on5472436526",
+"lat": 40.272258,
+"lng": 140.55776,
+"name": "スナック ゼロ"
+},
+{
+"amenity": "pub",
+"id": "on5477075524",
+"lat": 35.684739,
+"lng": 135.029913,
+"name": "スナック愛"
+},
+{
+"amenity": "pub",
+"id": "on5477075627",
+"lat": 35.683984,
+"lng": 135.029626,
+"name": "スナック花水木"
+},
+{
+"amenity": "pub",
+"id": "on5477075844",
+"lat": 35.684543,
+"lng": 135.030006,
+"name": "スナックかな"
+},
+{
+"amenity": "pub",
+"id": "on5477075848",
+"lat": 35.686402,
+"lng": 135.031967,
+"name": "スナックしん和"
+},
+{
+"amenity": "cafe",
+"id": "on5477085721",
+"lat": 35.684712,
+"lng": 135.030669,
+"name": "喫茶＆スナック 華"
+},
+{
+"amenity": "pub",
+"id": "on5479578133",
+"lat": 40.228725,
+"lng": 140.367094,
+"name": "スナック 京"
+},
+{
+"amenity": "bar",
+"id": "on5479677634",
+"lat": 40.229647,
+"lng": 140.368917,
+"name": "スナック ぷりん"
+},
+{
+"amenity": "pub",
+"id": "on5479678022",
+"lat": 40.229584,
+"lng": 140.368943,
+"name": "スナック キャッツ"
+},
+{
+"amenity": "pub",
+"id": "on5485941622",
+"lat": 35.546418,
+"lng": 134.818901,
+"name": "スナック 銀馬"
+},
+{
+"amenity": "pub",
+"id": "on5487441926",
+"lat": 35.471393,
+"lng": 139.430263,
+"name": "スナック歓"
+},
+{
+"amenity": "pub",
+"id": "on5488491223",
+"lat": 35.374192,
+"lng": 139.365057,
+"name": "スナックこまち"
+},
+{
+"amenity": "pub",
+"id": "on5490340025",
+"lat": 35.547469,
+"lng": 134.822673,
+"name": "スナック みさ"
+},
+{
+"amenity": "pub",
+"id": "on5490340026",
+"lat": 35.547609,
+"lng": 134.822673,
+"name": "スナック 青柳"
+},
+{
+"amenity": "pub",
+"id": "on5490340029",
+"lat": 35.545729,
+"lng": 134.821763,
+"name": "スナック め組"
+},
+{
+"amenity": "pub",
+"id": "on5490340142",
+"lat": 35.545483,
+"lng": 134.823426,
+"name": "スナック キリン"
+},
+{
+"amenity": "pub",
+"id": "on5490341426",
+"lat": 40.228007,
+"lng": 140.362287,
+"name": "スナック Non"
+},
+{
+"amenity": "pub",
+"id": "on5493083829",
+"lat": 39.886575,
+"lng": 139.844299,
+"name": "スナック礼"
+},
+{
+"amenity": "pub",
+"id": "on5493083830",
+"lat": 39.886269,
+"lng": 139.844533,
+"name": "スナック モモコ"
+},
+{
+"amenity": "pub",
+"id": "on5493085622",
+"lat": 39.88691,
+"lng": 139.844146,
+"name": "スナック より道"
+},
+{
+"amenity": "pub",
+"id": "on5495722727",
+"lat": 39.871216,
+"lng": 140.065686,
+"name": "スナック久美"
+},
+{
+"amenity": "bar",
+"id": "on5495722728",
+"lat": 39.871133,
+"lng": 140.065401,
+"name": "スナック水"
+},
+{
+"amenity": "pub",
+"id": "on5495728021",
+"lat": 39.871513,
+"lng": 140.065164,
+"name": "スナック樹里"
+},
+{
+"amenity": "pub",
+"id": "on5495728022",
+"lat": 39.871314,
+"lng": 140.065555,
+"name": "スナック ひな"
+},
+{
+"amenity": "pub",
+"id": "on5498108537",
+"lat": 35.54293,
+"lng": 134.821075,
+"name": "スナック おもいで"
+},
+{
+"amenity": "pub",
+"id": "on5498126559",
+"lat": 35.542562,
+"lng": 134.819981,
+"name": "スナック 小町"
+},
+{
+"amenity": "pub",
+"id": "on5498342135",
+"lat": 35.53704,
+"lng": 134.82414,
+"name": "スナック マイルド"
+},
+{
+"addr:city": "石川県輪島市河井町",
+"amenity": "bar",
+"id": "on5500232498",
+"lat": 37.393911,
+"lng": 136.905247,
+"name": "スナックトシ",
+"outdoor_seating": "no",
+"smoking": "yes"
+},
+{
+"amenity": "cafe",
+"id": "on5502987826",
+"lat": 35.384719,
+"lng": 136.269799,
+"name": "喫茶スナック ペーター"
+},
+{
+"amenity": "pub",
+"id": "on5502988828",
+"lat": 35.378172,
+"lng": 136.266274,
+"name": "スナック メイ"
+},
+{
+"amenity": "pub",
+"id": "on5504784353",
+"lat": 35.379451,
+"lng": 136.269882,
+"name": "スナック 恵"
+},
+{
+"amenity": "pub",
+"id": "on5504784354",
+"lat": 35.379433,
+"lng": 136.269661,
+"name": "スナック奈々"
+},
+{
+"amenity": "pub",
+"id": "on5504784539",
+"lat": 39.809208,
+"lng": 140.056122,
+"name": "スナック ランカ"
+},
+{
+"amenity": "pub",
+"id": "on5504784563",
+"lat": 39.821834,
+"lng": 140.041449,
+"name": "スナック オリーブ"
+},
+{
+"amenity": "pub",
+"id": "on5504784823",
+"lat": 35.379348,
+"lng": 136.270539,
+"name": "スナック サンライズ"
+},
+{
+"amenity": "pub",
+"id": "on5504784824",
+"lat": 39.810004,
+"lng": 140.057129,
+"name": "スナック椿"
+},
+{
+"amenity": "pub",
+"id": "on5504785027",
+"lat": 35.379385,
+"lng": 136.270657,
+"name": "スナック べティ"
+},
+{
+"amenity": "pub",
+"id": "on5504956527",
+"lat": 40.904745,
+"lng": 140.448853,
+"name": "スナック城"
+},
+{
+"amenity": "pub",
+"id": "on5504956529",
+"lat": 40.905481,
+"lng": 140.449643,
+"name": "スナック すみ"
+},
+{
+"amenity": "pub",
+"id": "on5504956530",
+"lat": 40.905244,
+"lng": 140.449298,
+"name": "スナック ボンソワール"
+},
+{
+"amenity": "pub",
+"id": "on5504959928",
+"lat": 40.902803,
+"lng": 140.44925,
+"name": "スナック パールムーン"
+},
+{
+"amenity": "bar",
+"id": "on5507524622",
+"lat": 35.378182,
+"lng": 136.270491,
+"name": "和風スナック 藤十三"
+},
+{
+"amenity": "pub",
+"id": "on5507565921",
+"lat": 35.32974,
+"lng": 136.019313,
+"name": "スナック まいむ"
+},
+{
+"amenity": "pub",
+"id": "on5508079427",
+"lat": 35.327873,
+"lng": 136.023265,
+"name": "スナック らーる"
+},
+{
+"amenity": "pub",
+"id": "on5508116521",
+"lat": 35.330683,
+"lng": 136.021873,
+"name": "スナック 志摩"
+},
+{
+"amenity": "pub",
+"id": "on5508117323",
+"lat": 35.327475,
+"lng": 136.020254,
+"name": "スナックJ"
+},
+{
+"amenity": "pub",
+"id": "on5508593524",
+"lat": 34.990544,
+"lng": 135.698034,
+"name": "カラオケスナック たんぼぽ"
+},
+{
+"amenity": "bar",
+"id": "on5510563726",
+"lat": 34.358994,
+"lng": 135.710708,
+"name": "スナック あい"
+},
+{
+"amenity": "pub",
+"id": "on5510608732",
+"lat": 34.38655,
+"lng": 135.715854,
+"name": "スナック グレース"
+},
+{
+"amenity": "pub",
+"id": "on5527216225",
+"lat": 34.666523,
+"lng": 135.479822,
+"name": "スナック 青山",
+"name:en": "Snack Aoyama"
+},
+{
+"amenity": "pub",
+"id": "on5541792339",
+"lat": 40.867202,
+"lng": 141.130861,
+"name": "スナック かのこ"
+},
+{
+"amenity": "pub",
+"id": "on5541792346",
+"lat": 40.864889,
+"lng": 141.12993,
+"name": "スナック ノンベヂ"
+},
+{
+"amenity": "pub",
+"id": "on5541792424",
+"lat": 40.865191,
+"lng": 141.130482,
+"name": "カラオケスナック 集"
+},
+{
+"amenity": "pub",
+"id": "on5541792531",
+"lat": 40.866671,
+"lng": 141.128685,
+"name": "スナック メール"
+},
+{
+"amenity": "pub",
+"id": "on5541792535",
+"lat": 40.865611,
+"lng": 141.128822,
+"name": "スナック富士"
+},
+{
+"amenity": "pub",
+"id": "on5551876234",
+"lat": 34.619741,
+"lng": 135.778712,
+"name": "スナック 花炎"
+},
+{
+"amenity": "pub",
+"id": "on556165359",
+"lat": 35.717517,
+"lng": 139.813774,
+"name": "スナック亜紀"
+},
+{
+"amenity": "pub",
+"id": "on5563503545",
+"lat": 34.534335,
+"lng": 135.454993,
+"name": "スナック カオル"
+},
+{
+"amenity": "pub",
+"id": "on5565822722",
+"lat": 39.698092,
+"lng": 140.119011,
+"name": "カラオケスナック アイビー"
+},
+{
+"amenity": "bar",
+"id": "on5584018822",
+"lat": 34.756023,
+"lng": 137.709474,
+"name": "スナックいちりん"
+},
+{
+"amenity": "pub",
+"id": "on5584078323",
+"lat": 34.55896,
+"lng": 135.451989,
+"name": "スナック 薩摩"
+},
+{
+"amenity": "pub",
+"id": "on5584373696",
+"lat": 35.734984,
+"lng": 139.654747,
+"name": "スナック かず"
+},
+{
+"amenity": "bar",
+"id": "on5588612574",
+"lat": 34.905914,
+"lng": 136.99422,
+"name": "スナックMJ"
+},
+{
+"amenity": "pub",
+"id": "on5603028224",
+"lat": 35.246793,
+"lng": 138.919734,
+"name": "ｽﾅｯｸ栄"
+},
+{
+"amenity": "bar",
+"id": "on5606872725",
+"lat": 36.937684,
+"lng": 137.500689,
+"name": "スナックともこ"
+},
+{
+"amenity": "bar",
+"id": "on5619810098",
+"lat": 35.698291,
+"lng": 139.814383,
+"name": "SNACK 海の音"
+},
+{
+"amenity": "bar",
+"id": "on5619810114",
+"lat": 35.69831,
+"lng": 139.814605,
+"name": "スナックみき"
+},
+{
+"amenity": "pub",
+"id": "on5625081425",
+"lat": 39.313371,
+"lng": 140.560969,
+"name": "スナックのぶ子"
+},
+{
+"amenity": "bar",
+"id": "on5657045870",
+"lat": 36.10147,
+"lng": 133.079508,
+"name": "スナック四季"
+},
+{
+"amenity": "bar",
+"id": "on5658976252",
+"lat": 36.097029,
+"lng": 133.096829,
+"name": "スナック春美"
+},
+{
+"amenity": "pub",
+"id": "on5676834663",
+"lat": 36.14255,
+"lng": 139.459079,
+"name": "スナックtomo"
+},
+{
+"amenity": "pub",
+"id": "on5733814630",
+"lat": 39.343655,
+"lng": 140.772364,
+"name": "スナック純"
+},
+{
+"amenity": "pub",
+"id": "on5733814733",
+"lat": 39.344845,
+"lng": 140.77287,
+"name": "スナックあすか"
+},
+{
+"amenity": "pub",
+"id": "on5738547041",
+"lat": 39.139421,
+"lng": 141.144873,
+"name": "スナックラージ"
+},
+{
+"amenity": "pub",
+"id": "on5738547047",
+"lat": 39.137295,
+"lng": 141.144945,
+"name": "スナック 元"
+},
+{
+"amenity": "pub",
+"id": "on5743464825",
+"lat": 35.020976,
+"lng": 135.958806,
+"name": "スナック フレンド"
+},
+{
+"amenity": "pub",
+"id": "on5744972232",
+"lat": 39.140686,
+"lng": 141.144295,
+"name": "スナックらぶ"
+},
+{
+"amenity": "pub",
+"id": "on5744972342",
+"lat": 39.141303,
+"lng": 141.142547,
+"name": "スナック Clover"
+},
+{
+"amenity": "pub",
+"id": "on5744973622",
+"lat": 39.140607,
+"lng": 141.143408,
+"name": "スナック チャイニーズ"
+},
+{
+"amenity": "pub",
+"id": "on5744973648",
+"lat": 39.135549,
+"lng": 141.143588,
+"name": "スナック小枝"
+},
+{
+"amenity": "pub",
+"id": "on5745022621",
+"lat": 39.137484,
+"lng": 141.140464,
+"name": "スナック蘭"
+},
+{
+"amenity": "bar",
+"id": "on5762794409",
+"lat": 35.098013,
+"lng": 138.857901,
+"name": "Snack B"
+},
+{
+"amenity": "pub",
+"id": "on5764895080",
+"lat": 34.54655,
+"lng": 135.485103,
+"name": "スナック キャット"
+},
+{
+"amenity": "pub",
+"id": "on5764907860",
+"lat": 34.54412,
+"lng": 135.491509,
+"name": "スナック なごみ"
+},
+{
+"amenity": "bar",
+"id": "on5766008311",
+"lat": 35.703632,
+"lng": 139.780682,
+"name": "SNACKしゅせん"
+},
+{
+"amenity": "pub",
+"id": "on5767830060",
+"lat": 34.53921,
+"lng": 135.524202,
+"name": "スナック マリン"
+},
+{
+"amenity": "pub",
+"check_date": "2026-11-14",
+"id": "on5769848759",
+"lat": 34.549167,
+"lng": 135.520178,
+"name": "スナック 淳"
+},
+{
+"amenity": "pub",
+"id": "on5785961154",
+"lat": 34.783391,
+"lng": 135.009861,
+"name": "スナック バニラ"
+},
+{
+"amenity": "pub",
+"id": "on5788857058",
+"lat": 34.984652,
+"lng": 134.968683,
+"name": "スナック群青"
+},
+{
+"amenity": "pub",
+"id": "on5789347154",
+"lat": 34.982217,
+"lng": 134.977651,
+"name": "スナックAsian"
+},
+{
+"amenity": "pub",
+"id": "on5789350153",
+"lat": 34.983376,
+"lng": 134.975625,
+"name": "スナック ハッピー"
+},
+{
+"amenity": "pub",
+"id": "on5791306753",
+"lat": 34.99126,
+"lng": 134.96242,
+"name": "スナック ローゼ"
+},
+{
+"amenity": "bar",
+"id": "on5793469597",
+"lat": 35.787609,
+"level": "0",
+"lng": 139.897302,
+"name": "スナック 花のれん"
+},
+{
+"amenity": "bar",
+"id": "on5794945560",
+"lat": 35.788953,
+"level": "0",
+"lng": 139.930576,
+"name": "スナック ゆうこ"
+},
+{
+"amenity": "pub",
+"id": "on5802895561",
+"lat": 34.646789,
+"lng": 135.797644,
+"name": "カラオケスナック みき"
+},
+{
+"amenity": "bar",
+"id": "on5848120631",
+"lat": 35.691047,
+"lng": 139.667764,
+"name": "スナックOB"
+},
+{
+"amenity": "pub",
+"id": "on5850849585",
+"lat": 35.053961,
+"lng": 135.994271,
+"name": "スナック Rico"
+},
+{
+"amenity": "pub",
+"id": "on5850858990",
+"lat": 35.054686,
+"lng": 135.991075,
+"name": "スナック 夜光星"
+},
+{
+"amenity": "pub",
+"id": "on5850859016",
+"lat": 35.062683,
+"lng": 135.994686,
+"name": "スナック パラダイス"
+},
+{
+"amenity": "pub",
+"id": "on5850860886",
+"lat": 35.06309,
+"lng": 135.994069,
+"name": "スナック ジョジョ"
+},
+{
+"amenity": "bar",
+"id": "on5860449832",
+"lat": 35.753251,
+"level": "1",
+"lng": 139.736934,
+"name": "スナックわがママ"
+},
+{
+"amenity": "pub",
+"id": "on5862946995",
+"lat": 34.984587,
+"lng": 135.923899,
+"name": "スナック 杏"
+},
+{
+"addr:city": "天童市鎌田本町",
+"addr:housenumber": "1-6-18 2F",
+"addr:province": "山形県",
+"amenity": "nightclub",
+"id": "on5864659488",
+"lat": 38.361276,
+"lng": 140.381415,
+"name": "スナック唯"
+},
+{
+"amenity": "pub",
+"id": "on5872949693",
+"lat": 35.272946,
+"lng": 136.262534,
+"name": "スナック しゃん"
+},
+{
+"amenity": "pub",
+"id": "on5887260023",
+"lat": 35.264163,
+"lng": 136.255513,
+"name": "スナック マリア"
+},
+{
+"amenity": "pub",
+"id": "on5887260024",
+"lat": 35.26408,
+"lng": 136.255338,
+"name": "スナック 江里"
+},
+{
+"amenity": "pub",
+"id": "on5887262691",
+"lat": 35.265012,
+"lng": 136.255146,
+"name": "スナックゼロ"
+},
+{
+"amenity": "pub",
+"id": "on5887262889",
+"lat": 35.264819,
+"lng": 136.255396,
+"name": "スナック玄"
+},
+{
+"amenity": "cafe",
+"id": "on5888256707",
+"lat": 35.705601,
+"lng": 139.902269,
+"name": "スナック＆喫茶 アルボ"
+},
+{
+"amenity": "pub",
+"id": "on5890346888",
+"lat": 35.264108,
+"lng": 136.255015,
+"name": "スナック ニューマニラ"
+},
+{
+"amenity": "pub",
+"id": "on5892324386",
+"lat": 35.173385,
+"lng": 136.206825,
+"name": "スナック 煖"
+},
+{
+"amenity": "pub",
+"id": "on5894188126",
+"lat": 35.106395,
+"lng": 136.208162,
+"name": "スナック アッシュ"
+},
+{
+"amenity": "pub",
+"id": "on5911260328",
+"lat": 35.10456,
+"lng": 136.212586,
+"name": "スナック 美玲"
+},
+{
+"amenity": "pub",
+"id": "on5911260329",
+"lat": 35.10406,
+"lng": 136.212705,
+"name": "スナック an"
+},
+{
+"amenity": "pub",
+"id": "on5911263910",
+"lat": 35.104452,
+"lng": 136.212123,
+"name": "スナック 新樹"
+},
+{
+"amenity": "pub",
+"id": "on5911273187",
+"lat": 35.104332,
+"lng": 136.212432,
+"name": "スナック じゅえもん"
+},
+{
+"amenity": "pub",
+"id": "on5915717800",
+"lat": 35.100617,
+"lng": 136.210518,
+"name": "スナック 恩"
+},
+{
+"amenity": "bar",
+"id": "on5915735687",
+"lat": 35.016192,
+"lng": 136.245174,
+"name": "スナック Rin"
+},
+{
+"amenity": "pub",
+"id": "on5923650489",
+"lat": 34.728636,
+"lng": 135.617514,
+"name": "スナック 美麗"
+},
+{
+"amenity": "pub",
+"id": "on5928190885",
+"lat": 34.698963,
+"lng": 135.599,
+"name": "カジュアルスナック 菜の華"
+},
+{
+"amenity": "cafe",
+"id": "on5928300505",
+"lat": 34.716886,
+"lng": 135.614232,
+"name": "喫茶スナック夕子"
+},
+{
+"amenity": "pub",
+"id": "on5928304385",
+"lat": 34.71617,
+"lng": 135.612269,
+"name": "スナックそよかぜ"
+},
+{
+"amenity": "bar",
+"id": "on5930924442",
+"lat": 34.748249,
+"lng": 135.616672,
+"name": "スナック コスモス"
+},
+{
+"amenity": "pub",
+"id": "on5948020887",
+"lat": 34.741689,
+"lng": 135.613214,
+"name": "スナック リオン"
+},
+{
+"amenity": "pub",
+"id": "on5948069386",
+"lat": 34.747635,
+"lng": 135.590814,
+"name": "スナックゆき"
+},
+{
+"amenity": "pub",
+"id": "on5948085488",
+"lat": 38.320279,
+"lng": 141.023138,
+"name": "スナック しおみ",
+"name:en": "Snack Shiomi"
+},
+{
+"amenity": "pub",
+"id": "on5963496621",
+"lat": 38.300547,
+"lng": 141.50994,
+"name": "スナック牡鹿",
+"name:en": "Snack Oshika",
+"phone": "+81 225 45 2345"
+},
+{
+"amenity": "pub",
+"id": "on5963501115",
+"lat": 34.784022,
+"lng": 135.628516,
+"name": "スナックアモーレ"
+},
+{
+"amenity": "pub",
+"id": "on5965694449",
+"lat": 34.750099,
+"lng": 135.624509,
+"name": "スナックDon"
+},
+{
+"amenity": "pub",
+"id": "on5965694517",
+"lat": 34.757867,
+"lng": 135.629083,
+"name": "スナック 隼人"
+},
+{
+"amenity": "pub",
+"id": "on5965707398",
+"lat": 34.759377,
+"lng": 135.630727,
+"name": "スナックさぼうる"
+},
+{
+"amenity": "bar",
+"id": "on5985266820",
+"lat": 35.257256,
+"lng": 139.662891,
+"name": "カラオケ喫茶＆スナック　サチコ"
+},
+{
+"amenity": "pub",
+"id": "on6004710689",
+"lat": 34.82939,
+"lng": 135.655056,
+"name": "スナック ふじ"
+},
+{
+"amenity": "pub",
+"id": "on6004711185",
+"lat": 34.828369,
+"lng": 135.654877,
+"name": "カラオケスナック パール"
+},
+{
+"amenity": "pub",
+"id": "on6006701445",
+"lat": 34.806486,
+"lng": 135.660807,
+"name": "カラオケ&スナック とまり木"
+},
+{
+"amenity": "pub",
+"id": "on6016890088",
+"lat": 43.19358,
+"lng": 141.000294,
+"name": "スナックおたる運河"
+},
+{
+"amenity": "bar",
+"id": "on6017054385",
+"lat": 43.19171,
+"lng": 140.998309,
+"name": "居酒屋スナック なおみ"
+},
+{
+"amenity": "bar",
+"id": "on6017078605",
+"lat": 43.192738,
+"lng": 140.999109,
+"name": "スナック純"
+},
+{
+"amenity": "bar",
+"id": "on6017090188",
+"lat": 43.192475,
+"lng": 140.999275,
+"name": "スナック グランドハワイ"
+},
+{
+"amenity": "pub",
+"id": "on6017090787",
+"lat": 43.19189,
+"lng": 140.998821,
+"name": "スナック NEO"
+},
+{
+"amenity": "bar",
+"id": "on6017114486",
+"lat": 43.19268,
+"lng": 140.998456,
+"name": "スナックヴェナ"
+},
+{
+"amenity": "bar",
+"id": "on6017118285",
+"lat": 43.193038,
+"lng": 140.998428,
+"name": "スナック 杉"
+},
+{
+"amenity": "pub",
+"id": "on6017124589",
+"lat": 43.192512,
+"lng": 140.999685,
+"name": "スナック GOLD"
+},
+{
+"amenity": "pub",
+"id": "on6017124597",
+"lat": 43.192552,
+"lng": 140.99909,
+"name": "スナック クレージュ"
+},
+{
+"amenity": "pub",
+"id": "on6017124598",
+"lat": 43.19235,
+"lng": 140.99905,
+"name": "スナック 霧子"
+},
+{
+"amenity": "bar",
+"id": "on6017137985",
+"lat": 43.192512,
+"lng": 140.999148,
+"name": "スナック 雅夢"
+},
+{
+"amenity": "cafe",
+"id": "on6018836488",
+"lat": 34.80254,
+"lng": 135.697452,
+"name": "喫茶・スナック エデン"
+},
+{
+"amenity": "pub",
+"id": "on6021351886",
+"lat": 34.803581,
+"lng": 135.698095,
+"name": "スナック 恋するお店"
+},
+{
+"amenity": "pub",
+"id": "on6026785797",
+"lat": 34.823302,
+"lng": 135.670399,
+"name": "スナックあや"
+},
+{
+"amenity": "pub",
+"id": "on6026816593",
+"lat": 34.819357,
+"lng": 135.658912,
+"name": "スナック Joker"
+},
+{
+"amenity": "pub",
+"id": "on6026816594",
+"lat": 34.819273,
+"lng": 135.658735,
+"name": "スナック 好美"
+},
+{
+"amenity": "bar",
+"id": "on6026817493",
+"lat": 34.819205,
+"lng": 135.65886,
+"name": "スナック Berries"
+},
+{
+"amenity": "pub",
+"id": "on6029012093",
+"lat": 34.794631,
+"lng": 135.679268,
+"name": "カラオケスナックL"
+},
+{
+"amenity": "pub",
+"id": "on6029019897",
+"lat": 34.839388,
+"lng": 135.707382,
+"name": "スナック ユウ",
+"name:en": "YOU"
+},
+{
+"amenity": "pub",
+"id": "on6029056499",
+"lat": 34.765393,
+"lng": 135.618892,
+"name": "スナック愛染"
+},
+{
+"addr:city": "北区",
+"amenity": "restaurant",
+"id": "on6038417183",
+"lat": 35.749736,
+"lng": 139.74768,
+"name": "スナックニューナカザト"
+},
+{
+"amenity": "pub",
+"id": "on6043754487",
+"lat": 34.754014,
+"lng": 135.588407,
+"name": "スナック園"
+},
+{
+"amenity": "pub",
+"id": "on6052269087",
+"lat": 34.408426,
+"lng": 135.378416,
+"name": "スナック藤"
+},
+{
+"amenity": "pub",
+"id": "on6063311085",
+"lat": 34.620247,
+"lng": 135.630572,
+"name": "スナックあぶと"
+},
+{
+"amenity": "bar",
+"id": "on6066191298",
+"lat": 35.486916,
+"lng": 139.56561,
+"name": "パブスナック　ベル",
+"name:en": "PUB SNACK Bell"
+},
+{
+"amenity": "pub",
+"id": "on6070457922",
+"lat": 34.646685,
+"lng": 135.615866,
+"name": "スナック桃"
+},
+{
+"amenity": "pub",
+"id": "on6073255943",
+"lat": 36.347552,
+"lng": 136.362539,
+"name": "スナック＆バーCHARM"
+},
+{
+"amenity": "pub",
+"id": "on6086899585",
+"lat": 35.107793,
+"lng": 136.204714,
+"name": "スナック マブハイ"
+},
+{
+"amenity": "pub",
+"id": "on6095267099",
+"lat": 34.60287,
+"lng": 135.583112,
+"name": "スナック真澄"
+},
+{
+"amenity": "pub",
+"id": "on6095285197",
+"lat": 34.616298,
+"lng": 135.597781,
+"name": "スナック 樹里"
+},
+{
+"amenity": "pub",
+"id": "on6101465413",
+"lat": 34.620173,
+"lng": 135.598311,
+"name": "スナック鈴鈴"
+},
+{
+"amenity": "pub",
+"id": "on6101478614",
+"lat": 34.601408,
+"lng": 135.567757,
+"name": "スナック ぺったんこ 川辺店"
+},
+{
+"amenity": "bar",
+"id": "on6106155246",
+"lat": 35.761596,
+"lng": 139.617915,
+"name": "パブスナック みやび"
+},
+{
+"amenity": "pub",
+"id": "on6114352907",
+"lat": 34.636225,
+"lng": 135.580308,
+"name": "スナック鈴"
+},
+{
+"amenity": "pub",
+"id": "on6114352913",
+"lat": 34.63433,
+"lng": 135.580842,
+"name": "スナックアーク"
+},
+{
+"amenity": "cafe",
+"id": "on6115495290",
+"lat": 34.607065,
+"lng": 135.61342,
+"name": "喫茶・スナック 白い扉"
+},
+{
+"amenity": "bar",
+"id": "on6132422143",
+"lat": 35.625349,
+"lng": 134.806661,
+"name": "スナック御所"
+},
+{
+"amenity": "bar",
+"id": "on6150922410",
+"lat": 36.400777,
+"lng": 136.500118,
+"name": "スナックせいしゅん"
+},
+{
+"amenity": "bar",
+"id": "on6187448085",
+"lat": 36.373236,
+"lng": 139.000559,
+"name": "スナックＨＡＮＡ"
+},
+{
+"amenity": "pub",
+"id": "on6239135081",
+"lat": 35.109201,
+"lng": 138.142428,
+"name": "スナック縁"
+},
+{
+"addr:city": "小山市城東6丁目4-28",
+"addr:province": "栃木県",
+"amenity": "bar",
+"id": "on6240936664",
+"lat": 36.309659,
+"lng": 139.8194,
+"name": "スナック ラ・コール",
+"outdoor_seating": "no",
+"smoking": "yes"
+},
+{
+"amenity": "pub",
+"id": "on6255582956",
+"lat": 34.973372,
+"lng": 138.380202,
+"name": "カラオケスナックQueen's",
+"opening_hours": "19:00-24:00"
+},
+{
+"amenity": "pub",
+"id": "on6257315098",
+"lat": 34.867428,
+"lng": 134.350547,
+"name": "スナックまいせん"
+},
+{
+"amenity": "pub",
+"id": "on6288538691",
+"lat": 35.939813,
+"lng": 139.60931,
+"name": "スナック心心"
+},
+{
+"amenity": "pub",
+"id": "on6322074186",
+"lat": 34.77324,
+"lng": 135.385044,
+"name": "スナックらん"
+},
+{
+"amenity": "bar",
+"id": "on6328449795",
+"lat": 38.172798,
+"lng": 140.893391,
+"name": "スナックブーケ",
+"name:en": "Snack Bouquet",
+"phone": "+81 22 382 5215"
+},
+{
+"amenity": "cafe",
+"id": "on6337084410",
+"lat": 33.730867,
+"lng": 135.384785,
+"name": "スナック喫茶 イレブン"
+},
+{
+"amenity": "pub",
+"id": "on6337103104",
+"lat": 33.731947,
+"lng": 135.384284,
+"name": "スナック加代"
+},
+{
+"amenity": "pub",
+"id": "on6341173887",
+"lat": 34.574841,
+"lng": 135.574257,
+"name": "スナック&バー クローバー"
+},
+{
+"amenity": "pub",
+"id": "on6342819490",
+"lat": 34.876111,
+"lng": 136.051439,
+"name": "スナックM&M"
+},
+{
+"amenity": "bar",
+"id": "on6347517106",
+"lat": 40.191473,
+"lng": 141.767372,
+"name": "スナック遊"
+},
+{
+"amenity": "bar",
+"id": "on6347551446",
+"lat": 40.191345,
+"lng": 141.767928,
+"name": "スナック憩"
+},
+{
+"amenity": "pub",
+"id": "on6351338792",
+"lat": 35.71633,
+"lng": 139.736762,
+"name": "Yumi pub and snack",
+"wheelchair": "no"
+},
+{
+"amenity": "pub",
+"id": "on6353398295",
+"lat": 34.569579,
+"lng": 135.595868,
+"name": "スナック ブルーローズ"
+},
+{
+"amenity": "bar",
+"id": "on6355859449",
+"lat": 38.279331,
+"lng": 140.919793,
+"name": "スナックルビー",
+"name:en": "Snack Ruby",
+"phone": "+81 22 252 6250"
+},
+{
+"amenity": "pub",
+"id": "on6355859701",
+"lat": 38.314776,
+"lng": 141.025255,
+"name": "スナックJewel"
+},
+{
+"amenity": "bar",
+"id": "on6355864889",
+"lat": 38.314271,
+"lng": 141.024125,
+"name": "スナック竹"
+},
+{
+"amenity": "pub",
+"id": "on6355864922",
+"lat": 38.315982,
+"lng": 141.023873,
+"name": "スナック梓"
+},
+{
+"amenity": "pub",
+"id": "on6355867887",
+"lat": 38.315209,
+"lng": 141.025496,
+"name": "スナック琥珀"
+},
+{
+"amenity": "bar",
+"id": "on6361882550",
+"lat": 37.171536,
+"lng": 138.238479,
+"name": "スナックｍａｍａ"
+},
+{
+"amenity": "pub",
+"id": "on6364184206",
+"lat": 34.585451,
+"lng": 135.538012,
+"name": "スナックゆみ"
+},
+{
+"amenity": "pub",
+"id": "on6364184500",
+"lat": 34.586697,
+"lng": 135.539398,
+"name": "スナック情熱"
+},
+{
+"amenity": "restaurant",
+"id": "on6364231087",
+"lat": 34.575111,
+"lng": 135.546959,
+"name": "スナックもも"
+},
+{
+"amenity": "bar",
+"id": "on6370088268",
+"lat": 39.358985,
+"lng": 141.904736,
+"name": "スナック　ラリー"
+},
+{
+"amenity": "bar",
+"id": "on6373232279",
+"lat": 34.701612,
+"lng": 137.666408,
+"name": "SNACK Y's"
+},
+{
+"amenity": "pub",
+"id": "on6373491490",
+"lat": 34.607678,
+"lng": 135.571713,
+"name": "スナック 1Love"
+},
+{
+"amenity": "bar",
+"id": "on6433467397",
+"lat": 37.878234,
+"lng": 140.925223,
+"name": "中国スナック 星縁"
+},
+{
+"amenity": "bar",
+"id": "on6463733709",
+"lat": 38.652341,
+"lng": 140.865872,
+"name": "スナックさくら"
+},
+{
+"amenity": "pub",
+"id": "on6463734405",
+"lat": 38.772512,
+"lng": 141.135011,
+"name": "スナック桜",
+"name:en": "Snack Sakura"
+},
+{
+"amenity": "bar",
+"id": "on6477264145",
+"lat": 35.734854,
+"lng": 139.435026,
+"name": "スナック椛"
+},
+{
+"amenity": "bar",
+"id": "on6513113326",
+"lat": 35.47263,
+"lng": 139.429035,
+"name": "snack 博多"
+},
+{
+"amenity": "bar",
+"check_date": "2026-05-06",
+"id": "on6552412702",
+"lat": 35.41207,
+"lng": 139.509665,
+"name": "スナックルナ"
+},
+{
+"amenity": "bar",
+"id": "on656357581",
+"lat": 39.193678,
+"lng": 140.19127,
+"name": "スナックロータス",
+"name:en": "Snack Lotus"
+},
+{
+"amenity": "pub",
+"id": "on6594248913",
+"lat": 36.228501,
+"lng": 136.193577,
+"name": "カラオケスナック 茜"
+},
+{
+"amenity": "pub",
+"id": "on6598118895",
+"lat": 38.311127,
+"lng": 140.831516,
+"name": "スナック和"
+},
+{
+"amenity": "bar",
+"id": "on6609249301",
+"lat": 35.1001,
+"lng": 136.223111,
+"name": "スナックキアヌ"
+},
+{
+"amenity": "bar",
+"id": "on6665187674",
+"lat": 34.201729,
+"lng": 139.135482,
+"name": "パブスナック　YuKo"
+},
+{
+"amenity": "bar",
+"id": "on6707483029",
+"lat": 34.778609,
+"lng": 135.386916,
+"name": "スナックさかなし"
+},
+{
+"amenity": "pub",
+"id": "on6715106395",
+"lat": 38.279525,
+"lng": 140.888264,
+"name": "スナックくろ",
+"name:en": "Snack Kuro",
+"phone": "+81 22 274 5150"
+},
+{
+"amenity": "bar",
+"id": "on6725768297",
+"lat": 35.671387,
+"lng": 139.795574,
+"name": "スナックYuki"
+},
+{
+"amenity": "bar",
+"id": "on6743887971",
+"lat": 35.438742,
+"lng": 139.363933,
+"name": "snack deja-Vu"
+},
+{
+"amenity": "bar",
+"id": "on6743887972",
+"lat": 35.43873,
+"lng": 139.363944,
+"name": "カジュアルスナック LUXOR"
+},
+{
+"amenity": "bar",
+"id": "on6757074972",
+"karaoke": "yes",
+"lat": 34.700219,
+"lng": 137.6948,
+"name": "スナック いろは"
+},
+{
+"amenity": "bar",
+"id": "on6760935189",
+"lat": 34.696219,
+"lng": 137.726302,
+"name": "スナック まるめろ"
+},
+{
+"amenity": "karaoke_box",
+"id": "on6768797701",
+"lat": 34.621026,
+"lng": 136.094451,
+"name": "カラオケスナックモンプチ"
+},
+{
+"amenity": "pub",
+"id": "on6778622488",
+"lat": 38.225516,
+"lng": 140.91831,
+"name": "スナック より道",
+"name:en": "Snack Yorimichi"
+},
+{
+"amenity": "pub",
+"id": "on6804593504",
+"lat": 38.284388,
+"lng": 140.978013,
+"name": "パブスナック こま",
+"name:en": "Koma",
+"phone": "+81 22 368 6101"
+},
+{
+"amenity": "bar",
+"id": "on6805710582",
+"lat": 34.701487,
+"level": "0",
+"lng": 137.672712,
+"name": "スナック アンビション"
+},
+{
+"amenity": "pub",
+"id": "on6815140718",
+"lat": 34.713438,
+"lng": 135.239487,
+"name": "スナックポケット"
+},
+{
+"amenity": "pub",
+"id": "on6815141046",
+"lat": 34.713357,
+"lng": 135.221365,
+"name": "スナックでんえん"
+},
+{
+"amenity": "pub",
+"id": "on6815156897",
+"lat": 34.708713,
+"lng": 135.232227,
+"name": "スナック美歌"
+},
+{
+"amenity": "bar",
+"id": "on6816337590",
+"lat": 38.195504,
+"lng": 140.912753,
+"name": "スナック鳳梨",
+"phone": "+81 22-241 1329"
+},
+{
+"amenity": "bar",
+"id": "on6816337600",
+"lat": 38.199907,
+"lng": 140.913853,
+"name": "スナックひまわり",
+"name:en": "Snack Himawari",
+"phone": "+81 22 393 8656"
+},
+{
+"amenity": "bar",
+"id": "on6816341685",
+"lat": 38.196435,
+"lng": 140.911437,
+"name": "スナックかずえ",
+"name:en": "Snack Kazue",
+"phone": "+81 22 242 5590"
+},
+{
+"amenity": "pub",
+"id": "on6816341686",
+"lat": 38.196957,
+"lng": 140.91087,
+"name": "スナック卯月",
+"name:en": "Snack Uzuki",
+"phone": "+81 22 741 0313"
+},
+{
+"amenity": "cafe",
+"id": "on6816805614",
+"lat": 34.038158,
+"lng": 135.17832,
+"name": "喫茶スナック シェーン"
+},
+{
+"amenity": "pub",
+"id": "on6822316493",
+"lat": 34.077624,
+"lng": 135.114069,
+"name": "スナック祐子"
+},
+{
+"amenity": "bar",
+"id": "on6824733988",
+"lat": 38.203261,
+"lng": 140.884724,
+"name": "スナック貴花",
+"phone": "+81 22 242-0855"
+},
+{
+"amenity": "cafe",
+"id": "on6829628987",
+"lat": 34.643501,
+"lng": 135.116927,
+"name": "カラオケ喫茶 & スナック ほたる"
+},
+{
+"amenity": "pub",
+"id": "on6833586185",
+"lat": 38.278315,
+"lng": 140.864577,
+"name": "スナック 花村",
+"name:en": "Snack Hanamura",
+"phone": "+81 22 274 3386"
+},
+{
+"amenity": "pub",
+"id": "on6840096504",
+"lat": 33.734862,
+"lng": 135.381821,
+"name": "スナック グレード"
+},
+{
+"amenity": "pub",
+"id": "on6840120599",
+"lat": 33.733351,
+"lng": 135.382214,
+"name": "スナック 逢坂"
+},
+{
+"amenity": "pub",
+"id": "on6840120605",
+"lat": 33.73255,
+"lng": 135.382924,
+"name": "スナック21"
+},
+{
+"amenity": "pub",
+"id": "on6840120697",
+"lat": 33.733201,
+"lng": 135.382196,
+"name": "スナック美月"
+},
+{
+"amenity": "bar",
+"id": "on6840120698",
+"lat": 33.732543,
+"lng": 135.382833,
+"name": "スナックUnknown"
+},
+{
+"amenity": "pub",
+"id": "on6840124401",
+"lat": 33.733732,
+"lng": 135.381883,
+"name": "スナック 夢街道"
+},
+{
+"amenity": "pub",
+"id": "on6840124408",
+"lat": 33.732796,
+"lng": 135.382072,
+"name": "スナック周"
+},
+{
+"amenity": "pub",
+"id": "on6840124411",
+"lat": 33.732595,
+"lng": 135.382777,
+"name": "スナック美栄"
+},
+{
+"amenity": "pub",
+"id": "on6840124412",
+"lat": 33.732545,
+"lng": 135.38275,
+"name": "スナックゆみ"
+},
+{
+"amenity": "pub",
+"id": "on6842760697",
+"lat": 33.46898,
+"lng": 135.781671,
+"name": "スナック Blue"
+},
+{
+"amenity": "pub",
+"id": "on6843761005",
+"lat": 33.630629,
+"lng": 135.94306,
+"name": "スナック響"
+},
+{
+"amenity": "pub",
+"id": "on6843817589",
+"lat": 33.629026,
+"lng": 135.943233,
+"name": "スナックヒマワリ"
+},
+{
+"amenity": "pub",
+"id": "on6849410543",
+"lat": 33.72922,
+"lng": 135.985813,
+"name": "スナック シャトル"
+},
+{
+"amenity": "pub",
+"id": "on6849412297",
+"lat": 33.714934,
+"lng": 135.991994,
+"name": "スナックgold"
+},
+{
+"amenity": "pub",
+"id": "on6849412400",
+"lat": 33.717405,
+"lng": 135.987971,
+"name": "つどいスナック"
+},
+{
+"amenity": "pub",
+"id": "on6849419509",
+"lat": 33.728602,
+"lng": 135.98564,
+"name": "スナックスマイル"
+},
+{
+"amenity": "pub",
+"id": "on6849419517",
+"lat": 33.729709,
+"lng": 135.98566,
+"name": "スナックなち"
+},
+{
+"amenity": "pub",
+"id": "on6849428088",
+"lat": 33.717352,
+"lng": 135.98744,
+"name": "スナック マックス"
+},
+{
+"amenity": "pub",
+"id": "on6849428105",
+"lat": 33.728425,
+"lng": 135.985528,
+"name": "スナックRunna"
+},
+{
+"amenity": "pub",
+"id": "on6849451316",
+"lat": 33.728651,
+"lng": 135.989011,
+"name": "スナックはまぼう"
+},
+{
+"amenity": "pub",
+"id": "on6849451357",
+"lat": 33.728437,
+"lng": 135.987832,
+"name": "スナック ともか"
+},
+{
+"amenity": "pub",
+"id": "on6849451523",
+"lat": 33.727885,
+"lng": 135.987216,
+"name": "スナック ジュエリー"
+},
+{
+"amenity": "pub",
+"id": "on6849451525",
+"lat": 33.727621,
+"lng": 135.987645,
+"name": "スナック Heart"
+},
+{
+"amenity": "pub",
+"id": "on6849451530",
+"lat": 33.728092,
+"lng": 135.988682,
+"name": "スナック アン"
+},
+{
+"amenity": "pub",
+"id": "on6849452285",
+"lat": 33.729273,
+"lng": 135.986832,
+"name": "スナック ルージュ"
+},
+{
+"amenity": "pub",
+"id": "on6849452311",
+"lat": 33.728031,
+"lng": 135.988432,
+"name": "スナック ドリー夢"
+},
+{
+"amenity": "pub",
+"id": "on6853147605",
+"lat": 33.724903,
+"lng": 135.997614,
+"name": "スナックゆき"
+},
+{
+"amenity": "pub",
+"id": "on6853147890",
+"lat": 33.719173,
+"lng": 136.002492,
+"name": "スナック ようこ"
+},
+{
+"amenity": "pub",
+"id": "on6853147988",
+"lat": 33.72477,
+"lng": 135.997408,
+"name": "ドレミスナック"
+},
+{
+"amenity": "pub",
+"id": "on6854692786",
+"lat": 33.888259,
+"lng": 136.099339,
+"name": "スナック 小夜"
+},
+{
+"amenity": "pub",
+"id": "on6854692791",
+"lat": 33.888856,
+"lng": 136.099776,
+"name": "スナック柚"
+},
+{
+"amenity": "pub",
+"id": "on6854817208",
+"lat": 34.074253,
+"lng": 136.191267,
+"name": "スナック ガーランド"
+},
+{
+"amenity": "pub",
+"id": "on6855040386",
+"lat": 38.264822,
+"lng": 140.804746,
+"name": "スナック美和",
+"name:en": "Snack Miwa",
+"phone": "+81 22 226 0391"
+},
+{
+"amenity": "pub",
+"id": "on6856764092",
+"lat": 34.075197,
+"lng": 136.196255,
+"name": "スナック ニュードル"
+},
+{
+"amenity": "pub",
+"id": "on6856824408",
+"lat": 34.075399,
+"lng": 136.196157,
+"name": "スナック ギャルバ"
+},
+{
+"amenity": "pub",
+"id": "on6856839488",
+"lat": 34.074669,
+"lng": 136.192292,
+"name": "スナック恵利子"
+},
+{
+"amenity": "pub",
+"id": "on6859759093",
+"lat": 34.10753,
+"lng": 136.230123,
+"name": "スナック ピナス"
+},
+{
+"amenity": "pub",
+"id": "on6862852487",
+"lat": 34.667829,
+"lng": 134.958363,
+"name": "スナック 大道"
+},
+{
+"amenity": "cafe",
+"id": "on6862852524",
+"lat": 34.672867,
+"lng": 134.979154,
+"name": "喫茶スナック オレンヂペコ"
+},
+{
+"amenity": "bar",
+"id": "on6865340862",
+"lat": 33.838954,
+"lng": 132.769114,
+"name": "スナック蟋蟀"
+},
+{
+"amenity": "pub",
+"id": "on6866179393",
+"lat": 34.646741,
+"lng": 134.99701,
+"name": "スナック T&S"
+},
+{
+"amenity": "pub",
+"id": "on6868993089",
+"lat": 34.646179,
+"lng": 134.995048,
+"name": "細川スナック"
+},
+{
+"amenity": "pub",
+"id": "on6869244395",
+"lat": 34.645683,
+"lng": 134.994429,
+"name": "スナック麦"
+},
+{
+"amenity": "pub",
+"id": "on6881110190",
+"lat": 34.726368,
+"lng": 135.151886,
+"name": "スナックふじ子"
+},
+{
+"amenity": "pub",
+"id": "on6899764342",
+"lat": 33.900202,
+"lng": 135.150938,
+"name": "スナック林檎"
+},
+{
+"amenity": "bar",
+"id": "on6899779423",
+"lat": 33.900034,
+"lng": 135.150746,
+"name": "居酒屋スナック クリスタル"
+},
+{
+"amenity": "pub",
+"id": "on6899779895",
+"lat": 33.901821,
+"lng": 135.147046,
+"name": "スナック蝶"
+},
+{
+"amenity": "pub",
+"id": "on6907946292",
+"lat": 34.672737,
+"lng": 133.742633,
+"name": "スナック良"
+},
+{
+"amenity": "pub",
+"id": "on6908388493",
+"lat": 34.672273,
+"lng": 133.750836,
+"name": "スナック ムーン"
+},
+{
+"amenity": "pub",
+"id": "on6911382089",
+"lat": 34.67009,
+"lng": 133.748735,
+"name": "スナック ブレーン"
+},
+{
+"amenity": "bar",
+"id": "on6918618825",
+"lat": 37.977786,
+"lng": 140.778405,
+"name": "スナック まめの木"
+},
+{
+"id": "on6923890142",
+"lat": 38.778933,
+"lng": 139.751068,
+"name": "スナックより木"
+},
+{
+"amenity": "bar",
+"id": "on6944412296",
+"lat": 34.611527,
+"lng": 133.93957,
+"name": "スナック リトルダーリン"
+},
+{
+"amenity": "pub",
+"id": "on6944413287",
+"lat": 34.608344,
+"lng": 133.94395,
+"name": "スナック薗"
+},
+{
+"amenity": "pub",
+"id": "on6944413300",
+"lat": 34.60992,
+"lng": 133.95355,
+"name": "スナック みき"
+},
+{
+"amenity": "pub",
+"id": "on6953334714",
+"lat": 38.425255,
+"lng": 141.291049,
+"name": "スナックいて座",
+"name:en": "Snack Iteza",
+"opening_hours": "Mo-Su 20:00-00:00",
+"phone": "+81 225 96 8006"
+},
+{
+"amenity": "pub",
+"id": "on6953334813",
+"lat": 38.428434,
+"lng": 141.289785,
+"name": "スナック ぶーけ",
+"name:en": "Snack Bouquet",
+"phone": "+81 225 93 3912"
+},
+{
+"amenity": "pub",
+"id": "on6953440517",
+"lat": 34.470196,
+"lng": 133.80312,
+"name": "スナックこすもす"
+},
+{
+"amenity": "pub",
+"id": "on6953440706",
+"lat": 34.469532,
+"lng": 133.803757,
+"name": "スナック ももこ"
+},
+{
+"amenity": "pub",
+"id": "on6953463797",
+"lat": 34.473444,
+"lng": 133.827793,
+"name": "カラオケスナック 泉寿"
+},
+{
+"amenity": "pub",
+"id": "on6953467290",
+"lat": 34.4728,
+"lng": 133.826634,
+"name": "スナックひめ、"
+},
+{
+"amenity": "pub",
+"id": "on6953467293",
+"lat": 34.476751,
+"lng": 133.829132,
+"name": "スナック茶々"
+},
+{
+"amenity": "pub",
+"id": "on6953495390",
+"lat": 34.506069,
+"lng": 133.505589,
+"name": "スナック春"
+},
+{
+"amenity": "bar",
+"id": "on6956616114",
+"lat": 35.756799,
+"lng": 139.741837,
+"name": "スナック富士子"
+},
+{
+"amenity": "bar",
+"id": "on6956616115",
+"lat": 35.756833,
+"lng": 139.741873,
+"name": "スナック花"
+},
+{
+"amenity": "cafe",
+"id": "on6956616116",
+"lat": 35.756949,
+"lng": 139.741804,
+"name": "コーヒースナックマイン"
+},
+{
+"amenity": "pub",
+"id": "on6961347165",
+"lat": 34.507021,
+"lng": 133.504136,
+"name": "スナック慶"
+},
+{
+"amenity": "bar",
+"id": "on6961347392",
+"lat": 34.507236,
+"lng": 133.503169,
+"name": "スナック 佳豊"
+},
+{
+"amenity": "pub",
+"id": "on6961372186",
+"lat": 34.593799,
+"lng": 133.468777,
+"name": "スナック ドリーム"
+},
+{
+"amenity": "pub",
+"id": "on6961379785",
+"lat": 34.596468,
+"lng": 133.467119,
+"name": "スナック & パブ ABC"
+},
+{
+"amenity": "pub",
+"id": "on6968291192",
+"lat": 34.602187,
+"lng": 133.465794,
+"name": "スナック マリエール"
+},
+{
+"amenity": "pub",
+"id": "on6968291487",
+"lat": 34.597911,
+"lng": 133.470806,
+"name": "スナック琴"
+},
+{
+"amenity": "pub",
+"id": "on6968291790",
+"lat": 34.497591,
+"lng": 133.516402,
+"name": "スナック ティー"
+},
+{
+"amenity": "pub",
+"id": "on6982072738",
+"lat": 38.056784,
+"lng": 140.770932,
+"name": "スナック歌夢飲（かむいん）"
+},
+{
+"amenity": "pub",
+"id": "on6982142191",
+"lat": 34.458011,
+"lng": 133.805164,
+"name": "スナックシャイレディ"
+},
+{
+"amenity": "bar",
+"id": "on6984189480",
+"lat": 40.681792,
+"lng": 141.365102,
+"name": "スナック美咲"
+},
+{
+"amenity": "pub",
+"id": "on6984200557",
+"lat": 35.300558,
+"lng": 135.121536,
+"name": "スナック千秋"
+},
+{
+"amenity": "pub",
+"id": "on6984202217",
+"lat": 40.681667,
+"lng": 141.361346,
+"name": "カラオケスナック 街はずれ"
+},
+{
+"amenity": "pub",
+"id": "on6984204195",
+"lat": 40.68272,
+"lng": 141.365739,
+"name": "スナック博多"
+},
+{
+"amenity": "pub",
+"id": "on6984207346",
+"lat": 40.682219,
+"lng": 141.365504,
+"name": "スナックみき"
+},
+{
+"amenity": "pub",
+"id": "on6984207349",
+"lat": 40.681897,
+"lng": 141.365284,
+"name": "スナック幸泉"
+},
+{
+"amenity": "pub",
+"id": "on6984207364",
+"lat": 40.683018,
+"lng": 141.365193,
+"name": "花道スナック"
+},
+{
+"amenity": "pub",
+"id": "on6984207377",
+"lat": 40.682545,
+"lng": 141.365187,
+"name": "スナックAnn"
+},
+{
+"amenity": "pub",
+"id": "on6984208385",
+"lat": 40.679697,
+"lng": 141.364026,
+"name": "パブ スナックタイム"
+},
+{
+"amenity": "pub",
+"id": "on6984208390",
+"lat": 40.682779,
+"lng": 141.365307,
+"name": "スナック蘭"
+},
+{
+"amenity": "pub",
+"id": "on6984212385",
+"lat": 40.683262,
+"lng": 141.365657,
+"name": "スナック演歌"
+},
+{
+"amenity": "pub",
+"id": "on6984336691",
+"lat": 38.316302,
+"lng": 141.026861,
+"name": "スナックきまま",
+"name:en": "Snack Kimama"
+},
+{
+"amenity": "pub",
+"id": "on6984336693",
+"lat": 38.315861,
+"lng": 141.026797,
+"name": "スナック モナ",
+"name:en": "Snack Mona",
+"phone": "+81 22 367 3662"
+},
+{
+"amenity": "pub",
+"id": "on6984336793",
+"lat": 38.316077,
+"lng": 141.026896,
+"name": "スナック順子",
+"phone": "+81 22 365 7667"
+},
+{
+"amenity": "pub",
+"id": "on6984336794",
+"lat": 38.315703,
+"lng": 141.026534,
+"name": "スナックテンテン",
+"name:en": "Snack Tenten",
+"phone": "+81 22 366 3010"
+},
+{
+"amenity": "pub",
+"id": "on6984337785",
+"lat": 38.31597,
+"lng": 141.026792,
+"name": "スナックマリモ",
+"name:en": "Snack Marimo",
+"phone": "+81 22 365 9095"
+},
+{
+"amenity": "pub",
+"id": "on6986465905",
+"lat": 35.3005,
+"lng": 135.119118,
+"name": "スナック シンデレラ"
+},
+{
+"amenity": "pub",
+"id": "on6986471593",
+"lat": 35.299587,
+"lng": 135.116311,
+"name": "スナックJunko"
+},
+{
+"amenity": "pub",
+"check_date": "2023-05-05",
+"id": "on6986471986",
+"lat": 35.300589,
+"lng": 135.124179,
+"name": "スナック ごめん"
+},
+{
+"amenity": "bar",
+"id": "on6989037321",
+"lat": 38.055224,
+"lng": 140.769224,
+"name": "snack Yuu"
+},
+{
+"amenity": "bar",
+"id": "on6989745936",
+"lat": 40.47707,
+"lng": 141.575365,
+"name": "カラオケスナック幸"
+},
+{
+"amenity": "pub",
+"id": "on6991678489",
+"lat": 34.78357,
+"lng": 134.775329,
+"name": "スナック一休"
+},
+{
+"amenity": "pub",
+"id": "on7003742656",
+"lat": 34.763537,
+"lng": 134.79736,
+"name": "スナック慕情"
+},
+{
+"amenity": "pub",
+"id": "on7003742814",
+"lat": 34.773099,
+"lng": 134.803367,
+"name": "スナック レジェンド"
+},
+{
+"amenity": "pub",
+"id": "on7010618587",
+"lat": 34.780882,
+"lng": 134.808927,
+"name": "スナックまどか"
+},
+{
+"amenity": "pub",
+"id": "on7010619088",
+"lat": 34.779753,
+"lng": 134.8079,
+"name": "スナックオリビン"
+},
+{
+"amenity": "pub",
+"id": "on7010679986",
+"lat": 34.78818,
+"lng": 134.813562,
+"name": "スナックレリーフ"
+},
+{
+"amenity": "pub",
+"id": "on7010716989",
+"lat": 34.784173,
+"lng": 134.817711,
+"name": "スナックAki"
+},
+{
+"amenity": "pub",
+"id": "on7021217387",
+"lat": 38.234972,
+"lng": 140.880559,
+"name": "スナック よしなが",
+"name:en": "Snack Yoshinaga",
+"phone": "+81 22 249 3886"
+},
+{
+"amenity": "restaurant",
+"id": "on7026369547",
+"lat": 40.210013,
+"lng": 140.025851,
+"name": "スナックティファニー"
+},
+{
+"amenity": "pub",
+"id": "on7039037110",
+"lat": 35.730569,
+"lng": 139.728367,
+"name": "すなっく白樺",
+"name:en": "Snack Shirakaba"
+},
+{
+"amenity": "pub",
+"id": "on7050779885",
+"lat": 34.972123,
+"lng": 139.09319,
+"name": "スナック　まどか"
+},
+{
+"amenity": "pub",
+"id": "on7053793024",
+"lat": 34.743319,
+"lng": 135.33794,
+"name": "スナックラウンジ COCO"
+},
+{
+"amenity": "pub",
+"id": "on7059401986",
+"lat": 34.735348,
+"lng": 135.341143,
+"name": "スナック マリリン"
+},
+{
+"amenity": "bar",
+"id": "on7077656265",
+"lat": 34.697207,
+"level": "0",
+"lng": 137.699645,
+"name": "Snack arc"
+},
+{
+"amenity": "pub",
+"id": "on7083552897",
+"lat": 34.729989,
+"lng": 135.351372,
+"name": "スナック こころ"
+},
+{
+"amenity": "pub",
+"id": "on7085731040",
+"lat": 35.705532,
+"lng": 139.509064,
+"name": "スナックめぐ"
+},
+{
+"amenity": "pub",
+"id": "on7087671088",
+"lat": 34.727688,
+"lng": 135.356862,
+"name": "スナック 加賀"
+},
+{
+"amenity": "pub",
+"id": "on7097678091",
+"lat": 34.714406,
+"lng": 135.37491,
+"name": "カラオケ スナック 夢"
+},
+{
+"amenity": "pub",
+"id": "on7111486004",
+"lat": 34.728987,
+"lng": 135.305845,
+"name": "スナック りーざ"
+},
+{
+"amenity": "cafe",
+"id": "on7118822305",
+"lat": 38.907935,
+"lng": 141.548717,
+"name": "アイリス・スナック喫茶"
+},
+{
+"amenity": "bar",
+"id": "on7132663685",
+"lat": 34.718531,
+"lng": 135.406832,
+"name": "スナック ココ"
+},
+{
+"amenity": "pub",
+"id": "on7140685846",
+"lat": 34.721798,
+"lng": 135.293067,
+"name": "スナックたかちゃん"
+},
+{
+"amenity": "pub",
+"id": "on7140692305",
+"lat": 40.616301,
+"lng": 141.20701,
+"name": "スナック椿"
+},
+{
+"amenity": "pub",
+"id": "on7148544822",
+"lat": 40.616347,
+"lng": 141.21542,
+"name": "スナック ニューポート"
+},
+{
+"amenity": "pub",
+"id": "on7148544823",
+"lat": 40.616232,
+"lng": 141.215514,
+"name": "スナックWAKUWAKU"
+},
+{
+"amenity": "pub",
+"id": "on7148549603",
+"lat": 40.615654,
+"lng": 141.217651,
+"name": "スナックKEIKO"
+},
+{
+"amenity": "pub",
+"id": "on7148549613",
+"lat": 40.614869,
+"lng": 141.216692,
+"name": "スナックのりこ"
+},
+{
+"amenity": "pub",
+"id": "on7148557887",
+"lat": 40.623907,
+"lng": 141.225336,
+"name": "スナック宙"
+},
+{
+"amenity": "pub",
+"id": "on7148557888",
+"lat": 40.615377,
+"lng": 141.215419,
+"name": "スナックLaLa"
+},
+{
+"amenity": "bar",
+"id": "on7148560385",
+"lat": 40.616175,
+"lng": 141.215412,
+"name": "スナックみれん"
+},
+{
+"amenity": "pub",
+"id": "on7168765210",
+"lat": 40.728982,
+"lng": 141.266325,
+"name": "スナックきんぎょ"
+},
+{
+"amenity": "pub",
+"id": "on7168765211",
+"lat": 40.729303,
+"lng": 141.267131,
+"name": "スナック美咲"
+},
+{
+"amenity": "pub",
+"id": "on7168766515",
+"lat": 40.890132,
+"lng": 140.86292,
+"name": "スナック エンジェル"
+},
+{
+"amenity": "pub",
+"id": "on7168774900",
+"lat": 40.730177,
+"lng": 141.267541,
+"name": "スナック ティアラ"
+},
+{
+"amenity": "pub",
+"id": "on7168774902",
+"lat": 40.72811,
+"lng": 141.266631,
+"name": "スナック白馬"
+},
+{
+"amenity": "pub",
+"id": "on7168774903",
+"lat": 40.728264,
+"lng": 141.269308,
+"name": "スナックCoCo"
+},
+{
+"amenity": "pub",
+"id": "on7168775288",
+"lat": 40.730331,
+"lng": 141.267163,
+"name": "スナック麗美"
+},
+{
+"amenity": "pub",
+"id": "on7168779393",
+"lat": 40.73023,
+"lng": 141.267176,
+"name": "スナックみきの"
+},
+{
+"amenity": "bar",
+"id": "on7176780262",
+"lat": 34.692854,
+"lng": 137.700566,
+"name": "スナック鴨江"
+},
+{
+"amenity": "bar",
+"id": "on7181858928",
+"lat": 38.896122,
+"lng": 141.56793,
+"name": "スナック絆"
+},
+{
+"amenity": "bar",
+"id": "on7181858929",
+"lat": 38.895997,
+"lng": 141.567678,
+"name": "スナック・エンジェル"
+},
+{
+"amenity": "bar",
+"id": "on7181858965",
+"lat": 38.892644,
+"lng": 141.567308,
+"name": "スナックアカシヤ"
+},
+{
+"amenity": "bar",
+"id": "on7181858966",
+"lat": 38.89279,
+"lng": 141.567179,
+"name": "スナックリン"
+},
+{
+"amenity": "bar",
+"id": "on7181868006",
+"lat": 38.892598,
+"lng": 141.565497,
+"name": "スナック港"
+},
+{
+"amenity": "pub",
+"id": "on7185125609",
+"lat": 35.496119,
+"lng": 134.230511,
+"name": "スナック綾"
+},
+{
+"amenity": "bar",
+"id": "on7186193968",
+"lat": 39.221612,
+"lng": 140.52448,
+"name": "スナックチャオ"
+},
+{
+"amenity": "bar",
+"id": "on720441682",
+"lat": 37.349021,
+"lng": 139.320457,
+"name": "スナックAZ(snuck AZ)"
+},
+{
+"amenity": "pub",
+"id": "on7226622326",
+"lat": 40.825342,
+"lng": 140.760537,
+"name": "Snack 愛"
+},
+{
+"amenity": "pub",
+"id": "on7226638827",
+"lat": 40.825877,
+"lng": 140.75016,
+"name": "スナック しおん"
+},
+{
+"amenity": "pub",
+"id": "on7226638829",
+"lat": 40.825943,
+"lng": 140.749179,
+"name": "スナック プレシャス"
+},
+{
+"amenity": "pub",
+"id": "on7226642720",
+"lat": 40.825868,
+"lng": 140.751869,
+"name": "スナック ピアス"
+},
+{
+"amenity": "pub",
+"id": "on7226647785",
+"lat": 40.825507,
+"lng": 140.75358,
+"name": "スナック タイガー"
+},
+{
+"amenity": "pub",
+"id": "on7226649701",
+"lat": 40.826818,
+"lng": 140.750231,
+"name": "Dining Snack 駿"
+},
+{
+"amenity": "pub",
+"id": "on7226651496",
+"lat": 40.826928,
+"lng": 140.750239,
+"name": "スナック さくらんぼ"
+},
+{
+"amenity": "pub",
+"id": "on7226659691",
+"lat": 40.825912,
+"lng": 140.748587,
+"name": "Snack ボギー"
+},
+{
+"amenity": "pub",
+"id": "on7226681103",
+"lat": 40.826469,
+"lng": 140.734191,
+"name": "スナック ロッヂ"
+},
+{
+"amenity": "bar",
+"id": "on7234695604",
+"lat": 34.687686,
+"level": "0",
+"lng": 137.672562,
+"name": "SNACK 和"
+},
+{
+"amenity": "bar",
+"id": "on7235259299",
+"lat": 39.427367,
+"lng": 140.54816,
+"name": "スナックジョイ",
+"name:en": "JOY"
+},
+{
+"amenity": "pub",
+"id": "on7238277628",
+"lat": 34.994838,
+"lng": 139.859643,
+"name": "スナックアマン"
+},
+{
+"amenity": "pub",
+"id": "on7241643146",
+"lat": 40.809618,
+"lng": 140.712381,
+"name": "スナックNANA"
+},
+{
+"amenity": "pub",
+"id": "on7273447299",
+"lat": 40.823668,
+"lng": 140.734654,
+"name": "スナックゆり"
+},
+{
+"amenity": "pub",
+"id": "on7273447596",
+"lat": 40.822282,
+"lng": 140.738114,
+"name": "和風スナック ますみ"
+},
+{
+"amenity": "pub",
+"id": "on7273447599",
+"lat": 40.822411,
+"lng": 140.736816,
+"name": "スナック新宿"
+},
+{
+"amenity": "pub",
+"id": "on7273450586",
+"lat": 40.82046,
+"lng": 140.738343,
+"name": "スナック・サガン"
+},
+{
+"amenity": "bar",
+"id": "on7311153833",
+"lat": 34.994424,
+"lng": 139.860343,
+"name": "スナック真実"
+},
+{
+"amenity": "bar",
+"id": "on7311153835",
+"lat": 34.994302,
+"lng": 139.860266,
+"name": "スナック有美"
+},
+{
+"amenity": "bar",
+"id": "on7311153836",
+"lat": 34.994272,
+"lng": 139.860257,
+"name": "スナックZEN"
+},
+{
+"amenity": "bar",
+"id": "on7311153838",
+"lat": 34.994147,
+"lng": 139.860195,
+"name": "SnackKazumi"
+},
+{
+"amenity": "bar",
+"id": "on7311153863",
+"lat": 34.994969,
+"lng": 139.859633,
+"name": "スナック希実"
+},
+{
+"amenity": "bar",
+"id": "on7311190909",
+"lat": 38.234786,
+"lng": 140.887341,
+"name": "和風スナック むらさき",
+"name:en": "Murasaki"
+},
+{
+"amenity": "bar",
+"id": "on7311191099",
+"lat": 38.235304,
+"lng": 140.886877,
+"name": "スナック よしなが",
+"name:en": "Snack Yoshinaga",
+"phone": "+81 22 249 3886"
+},
+{
+"amenity": "pub",
+"id": "on7374185999",
+"lat": 34.56736,
+"lng": 135.614529,
+"name": "スナックみち"
+},
+{
+"amenity": "pub",
+"id": "on7391485489",
+"lat": 34.30224,
+"lng": 135.55654,
+"name": "スナック ダーリン"
+},
+{
+"amenity": "pub",
+"id": "on7404605657",
+"lat": 35.87165,
+"level": "1",
+"lng": 139.64369,
+"name": "カラオケスナック友"
+},
+{
+"amenity": "bar",
+"id": "on7412815076",
+"lat": 39.943723,
+"lng": 140.119246,
+"name": "スナック街角"
+},
+{
+"amenity": "bar",
+"id": "on7416375954",
+"lat": 40.061385,
+"lng": 140.416623,
+"name": "フィリピンスナックとんぼ"
+},
+{
+"amenity": "bar",
+"id": "on7416375965",
+"lat": 40.060174,
+"lng": 140.416859,
+"name": "スナック 優花"
+},
+{
+"amenity": "bar",
+"id": "on7428200579",
+"lat": 35.66993,
+"lng": 139.515229,
+"name": "スナック ペスタロッチ"
+},
+{
+"addr:block_number": "1634番",
+"addr:city": "伊奈町",
+"addr:housenumber": "4号",
+"addr:province": "埼玉県",
+"addr:quarter": "大針",
+"amenity": "bar",
+"id": "on7440098943",
+"lat": 36.006568,
+"lng": 139.623715,
+"name": "スナックラベンダー"
+},
+{
+"addr:block_number": "9414番",
+"addr:city": "伊奈町",
+"addr:housenumber": "6号",
+"addr:province": "埼玉県",
+"addr:quarter": "小室",
+"amenity": "bar",
+"id": "on7441571254",
+"lat": 36.000088,
+"lng": 139.625782,
+"name": "スナック蘭"
+},
+{
+"amenity": "cafe",
+"id": "on7444062091",
+"lat": 34.586446,
+"lng": 135.623935,
+"name": "スナック喫茶雲母"
+},
+{
+"amenity": "bar",
+"id": "on7447624612",
+"lat": 35.881617,
+"lng": 139.621254,
+"name": "スナック　フォーシーズン"
+},
+{
+"amenity": "bar",
+"id": "on7448102323",
+"lat": 38.90883,
+"lng": 141.559516,
+"name": "スナック 一力"
+},
+{
+"amenity": "bar",
+"id": "on7448102324",
+"lat": 38.90889,
+"lng": 141.559405,
+"name": "スナック 友禅"
+},
+{
+"amenity": "cafe",
+"id": "on7451188084",
+"lat": 39.595573,
+"lng": 140.562923,
+"name": "喫茶＆スナックさくら"
+},
+{
+"amenity": "bar",
+"check_date": "2023-08-19",
+"id": "on7452849269",
+"lat": 34.720511,
+"lng": 135.481797,
+"name": "スナック島"
+},
+{
+"amenity": "bar",
+"id": "on7514148817",
+"lat": 34.566937,
+"lng": 135.560889,
+"name": "スナックあずさ"
+},
+{
+"amenity": "pub",
+"id": "on7514210899",
+"lat": 34.308305,
+"lng": 135.555116,
+"name": "カラオケスナック おしどり"
+},
+{
+"amenity": "pub",
+"id": "on7514210904",
+"lat": 34.306766,
+"lng": 135.566241,
+"name": "スナック花"
+},
+{
+"amenity": "pub",
+"id": "on7521954494",
+"lat": 38.298649,
+"lng": 140.910075,
+"name": "スナック 宵待草",
+"name:en": "Snack Yoimachigusa",
+"phone": "+81 22 251 4563"
+},
+{
+"amenity": "bar",
+"id": "on7553461090",
+"lat": 33.277076,
+"lng": 132.540825,
+"name": "Snack おしゃべりひろば"
+},
+{
+"amenity": "pub",
+"id": "on7562224023",
+"lat": 34.556483,
+"lng": 135.54191,
+"name": "スナック みこ"
+},
+{
+"amenity": "pub",
+"id": "on7602274987",
+"lat": 40.819673,
+"lng": 140.704949,
+"name": "カラオケスナック 愛"
+},
+{
+"amenity": "bar",
+"id": "on7640096509",
+"lat": 39.712637,
+"lng": 140.115948,
+"name": "スナック・アロマ"
+},
+{
+"amenity": "bar",
+"id": "on7640096521",
+"lat": 39.712986,
+"lng": 140.115708,
+"name": "フィリピンスナック J&P"
+},
+{
+"amenity": "bar",
+"id": "on7640096525",
+"lat": 39.712639,
+"lng": 140.115542,
+"name": "スナック志乃"
+},
+{
+"amenity": "bar",
+"id": "on7640096532",
+"lat": 39.71304,
+"lng": 140.115395,
+"name": "フィリピン♡スナック"
+},
+{
+"amenity": "bar",
+"id": "on7640108617",
+"lat": 39.713966,
+"lng": 140.115888,
+"name": "スナック こかげ"
+},
+{
+"amenity": "bar",
+"id": "on7640108620",
+"lat": 39.713996,
+"lng": 140.115911,
+"name": "スナック オリーブ"
+},
+{
+"amenity": "bar",
+"id": "on7640162975",
+"lat": 39.713549,
+"lng": 140.114749,
+"name": "スナックさくら"
+},
+{
+"amenity": "bar",
+"id": "on7640162977",
+"lat": 39.713579,
+"lng": 140.11463,
+"name": "スナック ケント"
+},
+{
+"amenity": "bar",
+"id": "on7640162979",
+"lat": 39.713603,
+"lng": 140.114522,
+"name": "スナック チャミィ"
+},
+{
+"amenity": "restaurant",
+"id": "on7655602475",
+"lat": 35.512729,
+"lng": 139.474525,
+"name": "スナック だるま"
+},
+{
+"amenity": "cafe",
+"id": "on7655609485",
+"lat": 38.2822,
+"lng": 140.980681,
+"name": "喫茶&スナック 廉",
+"name:en": "Ren",
+"phone": "+81 22 254 7316"
+},
+{
+"amenity": "bar",
+"id": "on7684805851",
+"lat": 38.111531,
+"lng": 140.868883,
+"name": "スナック M"
+},
+{
+"amenity": "pub",
+"id": "on7698936787",
+"lat": 38.541417,
+"lng": 141.130255,
+"name": "スナック ONE PIECE",
+"name:en": "Snack ONE PIECE",
+"phone": "+81 229 43 2779"
+},
+{
+"amenity": "pub",
+"id": "on7698942085",
+"lat": 38.541465,
+"lng": 141.130435,
+"name": "スナック 夢",
+"name:en": "Snack Yume",
+"phone": "+81 229 43 4385"
+},
+{
+"amenity": "bar",
+"id": "on7702902222",
+"lat": 35.901069,
+"lng": 139.621719,
+"name": "スナック花"
+},
+{
+"amenity": "bar",
+"id": "on7704987685",
+"lat": 34.69797,
+"lng": 137.731461,
+"name": "SNACKジュン"
+},
+{
+"amenity": "bar",
+"id": "on7720526127",
+"lat": 37.801495,
+"lng": 140.920206,
+"name": "スナック　ぼんた"
+},
+{
+"amenity": "bar",
+"id": "on7720526134",
+"lat": 37.801751,
+"lng": 140.919296,
+"name": "スナック　レゴリス"
+},
+{
+"amenity": "bar",
+"id": "on7720526135",
+"lat": 37.801313,
+"lng": 140.920925,
+"name": "スナック　かぼちゃ"
+},
+{
+"amenity": "bar",
+"id": "on7720526145",
+"lat": 37.801746,
+"lng": 140.919227,
+"name": "スナック　とんぼ"
+},
+{
+"amenity": "bar",
+"id": "on7720526146",
+"lat": 37.801382,
+"lng": 140.920932,
+"name": "スナック　恋心"
+},
+{
+"amenity": "bar",
+"id": "on7726584876",
+"lat": 38.105985,
+"lng": 140.865342,
+"name": "スナック 佳満"
+},
+{
+"amenity": "bar",
+"id": "on7726584877",
+"lat": 38.105995,
+"lng": 140.865303,
+"name": "スナック らん"
+},
+{
+"amenity": "bar",
+"id": "on7726584878",
+"lat": 38.105919,
+"lng": 140.865403,
+"name": "スナック ジュジュ"
+},
+{
+"amenity": "bar",
+"id": "on7726584882",
+"lat": 38.105897,
+"lng": 140.864871,
+"name": "スナック おやゆび姫"
+},
+{
+"amenity": "bar",
+"id": "on7726584894",
+"lat": 38.104737,
+"lng": 140.864977,
+"name": "スナック くうる"
+},
+{
+"amenity": "bar",
+"id": "on7726585021",
+"lat": 38.105569,
+"lng": 140.867069,
+"name": "スナック タビーキャット"
+},
+{
+"amenity": "bar",
+"id": "on7726585022",
+"lat": 38.105529,
+"lng": 140.867254,
+"name": "スナック トロピカナ"
+},
+{
+"amenity": "bar",
+"id": "on7726585026",
+"lat": 38.105509,
+"lng": 140.867353,
+"name": "スナック you"
+},
+{
+"amenity": "bar",
+"id": "on7727999552",
+"lat": 35.624421,
+"lng": 135.059188,
+"name": "Snack Angel"
+},
+{
+"amenity": "bar",
+"id": "on7746699989",
+"lat": 38.106263,
+"lng": 140.863989,
+"name": "スナック 涼華"
+},
+{
+"amenity": "bar",
+"id": "on7746699990",
+"lat": 38.106236,
+"lng": 140.863979,
+"name": "スナック Eru"
+},
+{
+"amenity": "bar",
+"id": "on7746699991",
+"lat": 38.106125,
+"lng": 140.863934,
+"name": "スナック REMY"
+},
+{
+"amenity": "bar",
+"id": "on7746699992",
+"lat": 38.106336,
+"lng": 140.864017,
+"name": "スナック ケイ"
+},
+{
+"amenity": "bar",
+"id": "on7746699994",
+"lat": 38.106463,
+"lng": 140.864541,
+"name": "韓国スナック Asian"
+},
+{
+"amenity": "bar",
+"id": "on7746699996",
+"lat": 38.106506,
+"lng": 140.864501,
+"name": "スナック SMILE"
+},
+{
+"amenity": "bar",
+"id": "on7760764406",
+"lat": 34.705433,
+"lng": 137.742355,
+"name": "スナックあみ"
+},
+{
+"amenity": "bar",
+"id": "on7775068893",
+"lat": 35.715868,
+"lng": 139.782421,
+"name": "スナック琴音"
+},
+{
+"amenity": "bar",
+"id": "on7776607280",
+"lat": 35.621997,
+"lng": 135.059133,
+"name": "スナック颯紀"
+},
+{
+"amenity": "cafe",
+"id": "on7777114976",
+"lat": 34.69856,
+"lng": 137.742336,
+"name": "サロン あづみ野（喫茶・スナック）"
+},
+{
+"amenity": "bar",
+"id": "on7796231614",
+"lat": 34.696938,
+"lng": 137.737869,
+"name": "スナック マローラ"
+},
+{
+"amenity": "pub",
+"id": "on7802569889",
+"lat": 35.942188,
+"lng": 139.3253,
+"name": "パブスナック停車場"
+},
+{
+"amenity": "restaurant",
+"id": "on7802620487",
+"lat": 35.990063,
+"lng": 139.093288,
+"name": "カラオケ&スナック SAKURA"
+},
+{
+"amenity": "pub",
+"id": "on7809088097",
+"lat": 35.567595,
+"lng": 139.425793,
+"name": "スナックオレンジ"
+},
+{
+"amenity": "bar",
+"id": "on7810247473",
+"lat": 35.669489,
+"lng": 139.497509,
+"name": "スナック　レモン"
+},
+{
+"amenity": "bar",
+"id": "on7817689125",
+"lat": 35.370944,
+"lng": 136.529845,
+"name": "スナックS・S"
+},
+{
+"amenity": "pub",
+"id": "on7834120485",
+"lat": 38.234527,
+"lng": 140.927757,
+"name": "スナック 出逢い",
+"name:en": "Snack Deai",
+"phone": "+81 22 286 9791"
+},
+{
+"amenity": "pub",
+"id": "on7859850590",
+"lat": 38.222844,
+"lng": 140.812485,
+"name": "スナック たかちゃん",
+"name:en": "Snack Takachan"
+},
+{
+"amenity": "bar",
+"id": "on7868477005",
+"lat": 35.487095,
+"lng": 136.575018,
+"name": "スナック和"
+},
+{
+"amenity": "bar",
+"id": "on7877007959",
+"lat": 35.487121,
+"lng": 136.577552,
+"name": "スナック加賀"
+},
+{
+"amenity": "bar",
+"id": "on7908034099",
+"lat": 35.658202,
+"lng": 139.530478,
+"name": "スナック　美ゆき"
+},
+{
+"amenity": "bar",
+"id": "on7908034103",
+"lat": 35.6577,
+"lng": 139.530264,
+"name": "スナック　あつこ"
+},
+{
+"amenity": "bar",
+"id": "on7944196115",
+"lat": 35.660608,
+"lng": 134.965284,
+"name": "スナック歓"
+},
+{
+"amenity": "bar",
+"id": "on7944196116",
+"lat": 35.661246,
+"lng": 134.965617,
+"name": "スナック庵"
+},
+{
+"amenity": "bar",
+"id": "on7999328185",
+"lat": 38.300527,
+"lng": 140.885488,
+"name": "和風スナック ゆき",
+"name:en": "Yuki"
+},
+{
+"amenity": "pub",
+"id": "on7999417685",
+"lat": 38.297189,
+"lng": 140.888199,
+"name": "スナック 美翔"
+},
+{
+"amenity": "pub",
+"id": "on8017661806",
+"lat": 36.741633,
+"lng": 137.188129,
+"name": "スナック かれん"
+},
+{
+"amenity": "bar",
+"id": "on8071072386",
+"lat": 39.71613,
+"lng": 140.116984,
+"name": "スナック 柳月"
+},
+{
+"amenity": "bar",
+"id": "on8077661951",
+"lat": 39.715626,
+"lng": 140.128235,
+"name": "スナック GIN"
+},
+{
+"amenity": "bar",
+"id": "on8077661964",
+"lat": 39.715072,
+"lng": 140.128103,
+"name": "スナック VIP スペシャル"
+},
+{
+"amenity": "pub",
+"id": "on8123709917",
+"lat": 38.22288,
+"lng": 140.916157,
+"name": "スナック マーブル",
+"name:en": "Snack Marble"
+},
+{
+"amenity": "pub",
+"id": "on8133486618",
+"lat": 38.040121,
+"lng": 140.858802,
+"name": "スナック あひるの館"
+},
+{
+"amenity": "bar",
+"id": "on8145057917",
+"lat": 38.167426,
+"lng": 140.880764,
+"name": "スナック バリー"
+},
+{
+"amenity": "bar",
+"id": "on8152721017",
+"lat": 38.179942,
+"lng": 140.88637,
+"name": "スナックやまびこ",
+"name:en": "Snack Yamabiko"
+},
+{
+"amenity": "bar",
+"id": "on8164780971",
+"lat": 35.504703,
+"lng": 138.759044,
+"name": "スナック　オリビア"
+},
+{
+"amenity": "pub",
+"id": "on8169256119",
+"lat": 38.320012,
+"lng": 140.888036,
+"name": "スナック 田舎クラブ 一夜",
+"phone": "081 22 776 1808"
+},
+{
+"amenity": "pub",
+"id": "on8175784817",
+"lat": 38.361654,
+"lng": 140.866727,
+"name": "スナックレオポルド"
+},
+{
+"amenity": "pub",
+"id": "on8175910419",
+"lat": 38.366759,
+"lng": 140.870275,
+"name": "スナック ハイハート"
+},
+{
+"amenity": "pub",
+"id": "on8186227925",
+"lat": 38.043984,
+"lng": 140.736928,
+"name": "スナック 宝夢蘭"
+},
+{
+"amenity": "pub",
+"id": "on8186228817",
+"lat": 38.046577,
+"lng": 140.739287,
+"name": "スナックてる",
+"name:en": "Snack Teru",
+"phone": "+81 224 52 2798"
+},
+{
+"amenity": "pub",
+"id": "on8186647017",
+"lat": 38.049484,
+"lng": 140.74013,
+"name": "スナックあしべ"
+},
+{
+"amenity": "pub",
+"id": "on8195836119",
+"lat": 38.044556,
+"lng": 140.743171,
+"name": "スナック百合"
+},
+{
+"amenity": "pub",
+"id": "on8195979017",
+"lat": 38.053997,
+"lng": 140.769819,
+"name": "スナックヒロ",
+"name:en": "Snack Hiro"
+},
+{
+"amenity": "pub",
+"id": "on8195979018",
+"lat": 38.053925,
+"lng": 140.769818,
+"name": "スナック銀",
+"name:en": "Snack Gin"
+},
+{
+"amenity": "pub",
+"id": "on8200410019",
+"lat": 38.058625,
+"lng": 140.746497,
+"name": "スナック カトレア"
+},
+{
+"amenity": "pub",
+"id": "on8218937617",
+"lat": 38.000001,
+"lng": 140.623001,
+"name": "スナック スマイル",
+"name:en": "Snack Smile"
+},
+{
+"amenity": "bar",
+"id": "on8220040545",
+"lat": 35.656384,
+"lng": 139.652539,
+"name": "カラオケスナック ろん"
+},
+{
+"amenity": "pub",
+"id": "on8221459518",
+"lat": 37.974583,
+"lng": 140.780065,
+"name": "スナックレモン",
+"name:en": "Snack Lemon"
+},
+{
+"amenity": "pub",
+"id": "on8223643617",
+"lat": 37.974463,
+"lng": 140.787668,
+"name": "スナック幸"
+},
+{
+"amenity": "pub",
+"id": "on8236644823",
+"lat": 38.055217,
+"lng": 140.768523,
+"name": "スナック樹々"
+},
+{
+"amenity": "pub",
+"id": "on8239788018",
+"lat": 38.113308,
+"lng": 140.724778,
+"name": "カラオケスナック すずらん"
+},
+{
+"amenity": "bar",
+"id": "on8253736420",
+"lat": 38.102785,
+"lng": 140.868939,
+"name": "スナック 夜来香"
+},
+{
+"amenity": "pub",
+"id": "on8263080419",
+"lat": 38.107553,
+"lng": 140.865946,
+"name": "ケイ・カフェ・スナック"
+},
+{
+"amenity": "pub",
+"id": "on8273938218",
+"lat": 38.383941,
+"lng": 141.069562,
+"name": "スナック サライ"
+},
+{
+"amenity": "bar",
+"id": "on8282276320",
+"lat": 38.328346,
+"lng": 140.980724,
+"name": "スナック きんこん館"
+},
+{
+"amenity": "nightclub",
+"id": "on8283835017",
+"lat": 35.536809,
+"lng": 139.631611,
+"name": "スナック9393"
+},
+{
+"amenity": "bar",
+"id": "on8285389622",
+"lat": 38.341634,
+"lng": 140.971039,
+"name": "スナック 菜野花"
+},
+{
+"amenity": "bar",
+"id": "on8304841117",
+"lat": 38.36723,
+"lng": 140.870449,
+"name": "スナック美々"
+},
+{
+"amenity": "bar",
+"id": "on8320107651",
+"lat": 38.078918,
+"lng": 140.813852,
+"name": "スナックあづま"
+},
+{
+"amenity": "pub",
+"id": "on8323436229",
+"lat": 38.572155,
+"lng": 140.854532,
+"name": "スナック恋人"
+},
+{
+"amenity": "pub",
+"id": "on8340480917",
+"lat": 38.831267,
+"lng": 140.988048,
+"name": "スナック アカシヤ"
+},
+{
+"amenity": "pub",
+"id": "on8340920231",
+"lat": 38.830141,
+"lng": 140.991104,
+"name": "スナック さくらんぼ"
+},
+{
+"amenity": "pub",
+"id": "on8340920235",
+"lat": 38.829099,
+"lng": 140.986222,
+"name": "スナック カサブランカ",
+"name:en": "Snack Casa Blanca"
+},
+{
+"amenity": "bar",
+"id": "on8354198522",
+"lat": 38.773349,
+"lng": 141.137692,
+"name": "和風スナック ひろ"
+},
+{
+"amenity": "bar",
+"id": "on8364130519",
+"lat": 38.732971,
+"lng": 141.014286,
+"name": "和風スナック 珍豚美人"
+},
+{
+"amenity": "pub",
+"id": "on8374294621",
+"lat": 38.655318,
+"lng": 141.073449,
+"name": "カラオケスナック彩"
+},
+{
+"amenity": "pub",
+"id": "on8382494119",
+"lat": 38.690436,
+"lng": 141.201541,
+"name": "スナック サファイア"
+},
+{
+"amenity": "pub",
+"id": "on8389483023",
+"lat": 38.686989,
+"lng": 141.185985,
+"name": "スナック紳士"
+},
+{
+"amenity": "bar",
+"id": "on8393162134",
+"lat": 38.919083,
+"lng": 141.336263,
+"name": "スナック恋夜"
+},
+{
+"amenity": "pub",
+"id": "on8393676525",
+"lat": 38.687792,
+"lng": 141.193566,
+"name": "スナックみなみ"
+},
+{
+"amenity": "pub",
+"id": "on8395645618",
+"lat": 38.538197,
+"lng": 141.129933,
+"name": "スナック愛迎飲"
+},
+{
+"amenity": "pub",
+"id": "on8395975827",
+"lat": 38.540884,
+"lng": 141.129527,
+"name": "スナックようこ"
+},
+{
+"amenity": "bar",
+"id": "on8401176418",
+"lat": 38.540305,
+"lng": 141.06239,
+"name": "スナック停車場"
+},
+{
+"amenity": "pub",
+"id": "on8401358819",
+"lat": 38.539522,
+"lng": 141.06338,
+"name": "スナック パティオ",
+"name:en": "Snack Patio"
+},
+{
+"amenity": "pub",
+"id": "on8403858422",
+"lat": 38.538593,
+"lng": 141.061077,
+"name": "スナック ソレイユ"
+},
+{
+"amenity": "bar",
+"id": "on8424848519",
+"lat": 38.475634,
+"lng": 141.097604,
+"name": "スナック咲くら"
+},
+{
+"amenity": "pub",
+"id": "on8425563881",
+"lat": 39.714441,
+"lng": 140.11597,
+"name": "スナック まさこ"
+},
+{
+"amenity": "bar",
+"id": "on8425563905",
+"lat": 39.712498,
+"lng": 140.115495,
+"name": "スナック ダンテス"
+},
+{
+"amenity": "bar",
+"id": "on8427829318",
+"lat": 38.475199,
+"lng": 141.099036,
+"name": "スナック優",
+"phone": "+81 229 56 6120"
+},
+{
+"amenity": "pub",
+"id": "on8436403223",
+"lat": 38.628533,
+"lng": 141.197602,
+"name": "スナックいちばんぼし"
+},
+{
+"amenity": "bar",
+"id": "on8436766617",
+"lat": 38.623965,
+"lng": 141.214563,
+"name": "スナック ウィング"
+},
+{
+"addr:block_number": "２０",
+"addr:city": "石巻市",
+"addr:neighbourhood": "橋浦大須",
+"addr:province": "宮城県",
+"addr:quarter": "北上町",
+"amenity": "bar",
+"id": "on8452006517",
+"lat": 38.546076,
+"lng": 141.403969,
+"name": "スナックじゅん",
+"name:en": "Snack Jun",
+"phone": "+81 225 67 2928"
+},
+{
+"amenity": "pub",
+"id": "on8457263622",
+"lat": 38.451221,
+"lng": 141.263391,
+"name": "スナック3つの石"
+},
+{
+"amenity": "bar",
+"id": "on8459678017",
+"lat": 38.456818,
+"lng": 141.251027,
+"name": "スナック み・りゅう"
+},
+{
+"amenity": "bar",
+"id": "on8462686417",
+"lat": 38.435345,
+"lng": 141.238215,
+"name": "カラオケスナック ドーム"
+},
+{
+"amenity": "cafe",
+"id": "on8506623346",
+"lat": 38.272014,
+"lng": 140.872861,
+"name": "珈琲スナック パルファン"
+},
+{
+"amenity": "bar",
+"id": "on8515755921",
+"lat": 34.836833,
+"lng": 135.593652,
+"name": "スナック 美紗"
+},
+{
+"amenity": "bar",
+"id": "on8537898521",
+"lat": 35.771946,
+"lng": 139.644243,
+"name": "スナック 輝"
+},
+{
+"amenity": "restaurant",
+"id": "on8543389278",
+"lat": 34.668167,
+"lng": 135.43044,
+"name": "ヨッシー・スナック・アイランド",
+"name:en": "Yoshi's Snack Island"
+},
+{
+"amenity": "bar",
+"id": "on8599434616",
+"lat": 35.768132,
+"lng": 139.648385,
+"name": "スナック いつか"
+},
+{
+"amenity": "pub",
+"id": "on8630639637",
+"lat": 38.442329,
+"lng": 141.305008,
+"name": "スナック チャーム"
+},
+{
+"amenity": "bar",
+"id": "on8647691717",
+"lat": 34.725807,
+"level": "0",
+"lng": 137.693653,
+"name": "すなっく 鈴蘭"
+},
+{
+"amenity": "bar",
+"id": "on8651808392",
+"lat": 35.76674,
+"lng": 139.647168,
+"name": "スナック HANABI"
+},
+{
+"amenity": "bar",
+"id": "on8657416986",
+"lat": 35.764513,
+"lng": 139.649717,
+"name": "スナックみのる"
+},
+{
+"amenity": "pub",
+"id": "on8660776617",
+"lat": 38.906032,
+"lng": 141.565366,
+"name": "スナック和音"
+},
+{
+"amenity": "pub",
+"id": "on8660790619",
+"lat": 38.905837,
+"lng": 141.572226,
+"name": "スナック加代"
+},
+{
+"amenity": "pub",
+"id": "on8660790620",
+"lat": 38.905804,
+"lng": 141.57199,
+"name": "スナック恋"
+},
+{
+"amenity": "pub",
+"id": "on8660790717",
+"lat": 38.904656,
+"lng": 141.574784,
+"name": "スナックMAO"
+},
+{
+"amenity": "pub",
+"id": "on8660809217",
+"lat": 38.906185,
+"lng": 141.572874,
+"name": "スナックリリィ"
+},
+{
+"amenity": "bar",
+"id": "on8663874320",
+"lat": 38.886628,
+"lng": 141.655879,
+"name": "カラオケスナック いるか"
+},
+{
+"amenity": "pub",
+"id": "on8670288418",
+"lat": 38.747113,
+"lng": 140.719999,
+"name": "スナックさかみち",
+"name:en": "Snack Sakamichi"
+},
+{
+"amenity": "pub",
+"id": "on8670291317",
+"lat": 38.744943,
+"lng": 140.718994,
+"name": "スナックポパイ",
+"name:en": "Snack Popeye"
+},
+{
+"amenity": "pub",
+"id": "on8703478224",
+"lat": 38.576887,
+"lng": 140.96291,
+"name": "スナック アキ"
+},
+{
+"amenity": "pub",
+"id": "on8703478321",
+"lat": 38.576958,
+"lng": 140.963318,
+"name": "スナックココ"
+},
+{
+"amenity": "pub",
+"id": "on8703478527",
+"lat": 38.576913,
+"lng": 140.962776,
+"name": "スナック ハッピー"
+},
+{
+"amenity": "pub",
+"id": "on8703478529",
+"lat": 38.576797,
+"lng": 140.963121,
+"name": "スナック ボラカイ"
+},
+{
+"amenity": "pub",
+"id": "on8703478530",
+"lat": 38.577042,
+"lng": 140.963227,
+"name": "スナック ブルームーン"
+},
+{
+"amenity": "bar",
+"id": "on8714390871",
+"lat": 35.783278,
+"lng": 139.286805,
+"name": "スナック ゴールド",
+"website": "https://www.instagram.com/reel/DSPU2FRk35o/"
+},
+{
+"amenity": "bar",
+"id": "on8716307721",
+"lat": 38.543751,
+"lng": 140.85264,
+"name": "スナック よりみち"
+},
+{
+"amenity": "pub",
+"id": "on8726680527",
+"lat": 38.44666,
+"lng": 140.882878,
+"name": "SnackM"
+},
+{
+"amenity": "bar",
+"id": "on8730057921",
+"lat": 38.442786,
+"lng": 140.881279,
+"name": "スナックぴゅあ"
+},
+{
+"amenity": "bar",
+"id": "on8737463385",
+"lat": 35.768618,
+"lng": 139.659877,
+"name": "スナックせせらぎ"
+},
+{
+"amenity": "bar",
+"id": "on8737496623",
+"lat": 35.768707,
+"lng": 139.659977,
+"name": "スナック文"
+},
+{
+"amenity": "bar",
+"id": "on8739697154",
+"lat": 35.768291,
+"lng": 139.660786,
+"name": "パブスナック 南条"
+},
+{
+"amenity": "bar",
+"id": "on8741601596",
+"lat": 34.705038,
+"lng": 135.526092,
+"name": "スナック すずらん"
+},
+{
+"amenity": "pub",
+"id": "on8747944921",
+"lat": 38.259318,
+"lng": 140.912485,
+"name": "スナックリザーブ"
+},
+{
+"amenity": "bar",
+"id": "on8758769922",
+"lat": 35.41463,
+"lng": 136.607367,
+"name": "スナックみかど"
+},
+{
+"amenity": "bar",
+"id": "on8816965853",
+"lat": 35.381423,
+"lng": 139.920578,
+"name": "お座敷スナック BLACK"
+},
+{
+"amenity": "pub",
+"id": "on8838244216",
+"lat": 34.670188,
+"lng": 138.046176,
+"name": "スナックあや"
+},
+{
+"amenity": "bar",
+"id": "on8934196496",
+"lat": 37.942467,
+"lng": 139.111191,
+"name": "スナック ウイング"
+},
+{
+"amenity": "bar",
+"id": "on8976481416",
+"lat": 35.626806,
+"lng": 134.812058,
+"name": "スナック　ナイフ"
+},
+{
+"amenity": "bar",
+"id": "on9007609497",
+"lat": 37.020798,
+"lng": 140.113367,
+"name": "スナック集い"
+},
+{
+"amenity": "pub",
+"id": "on9019586840",
+"lat": 35.828984,
+"lng": 139.372223,
+"name": "スナック 良子"
+},
+{
+"amenity": "bar",
+"id": "on9019818694",
+"lat": 35.836684,
+"lng": 139.391664,
+"name": "スナック 夕"
+},
+{
+"amenity": "bar",
+"id": "on9019982465",
+"lat": 35.834657,
+"lng": 139.39509,
+"name": "Pub Snack New MADOKA"
+},
+{
+"amenity": "bar",
+"id": "on9019982466",
+"lat": 35.834696,
+"lng": 139.395115,
+"name": "スナック 舞"
+},
+{
+"amenity": "bar",
+"id": "on9052340783",
+"lat": 35.842659,
+"lng": 139.384791,
+"name": "スナックせろり"
+},
+{
+"amenity": "bar",
+"id": "on9052592626",
+"lat": 36.972923,
+"lng": 140.058607,
+"name": "スナックCopa"
+},
+{
+"amenity": "restaurant",
+"id": "on9085606525",
+"lat": 36.973382,
+"lng": 140.050728,
+"name": "スナック葵"
+},
+{
+"amenity": "bar",
+"id": "on9113327579",
+"lat": 35.591265,
+"lng": 139.718792,
+"name": "スナックローテンブルク"
+},
+{
+"amenity": "bar",
+"id": "on9123890917",
+"lat": 36.741369,
+"lng": 138.415529,
+"name": "スナックキューピット"
+},
+{
+"amenity": "bar",
+"id": "on9158981428",
+"lat": 36.964795,
+"lng": 140.046276,
+"name": "スナックやすらぎ"
+},
+{
+"amenity": "pub",
+"id": "on9181540810",
+"lat": 36.974856,
+"lng": 140.054499,
+"name": "和風スナックつきじ"
+},
+{
+"amenity": "bar",
+"id": "on9181981446",
+"lat": 35.733472,
+"lng": 139.725892,
+"name": "スナック ひろろ"
+},
+{
+"amenity": "bar",
+"id": "on9259110379",
+"lat": 36.964875,
+"lng": 140.031347,
+"name": "スナック順子"
+},
+{
+"amenity": "bar",
+"id": "on9277919284",
+"lat": 34.685624,
+"lng": 137.699576,
+"name": "スナック すずらん"
+},
+{
+"amenity": "bar",
+"id": "on9348376520",
+"lat": 38.91855,
+"lng": 141.333181,
+"name": "スナック彩ん"
+},
+{
+"amenity": "bar",
+"id": "on9348376531",
+"lat": 38.919392,
+"lng": 141.334471,
+"name": "スナック秋"
+},
+{
+"amenity": "pub",
+"id": "on9446145039",
+"lat": 36.97047,
+"lng": 140.028732,
+"name": "居酒屋船唄・スナック北舞"
+},
+{
+"amenity": "pub",
+"id": "on9577930369",
+"lat": 35.461051,
+"lng": 139.514862,
+"name": "スナック宴歌"
+},
+{
+"addr:block_number": "529",
+"addr:city": "青梅市",
+"addr:housenumber": "1",
+"addr:neighbourhood": "2",
+"addr:province": "東京都",
+"addr:quarter": "藤橋",
+"amenity": "bar",
+"id": "on9609295527",
+"lat": 35.801257,
+"lng": 139.305135,
+"name": "歌えるスナック 夢",
+"phone": "+81-428-31-9648"
+},
+{
+"amenity": "bar",
+"id": "on9670142145",
+"lat": 35.707472,
+"lng": 139.771364,
+"name": "居酒屋スナック リノ"
+},
+{
+"amenity": "bar",
+"id": "on9670216502",
+"lat": 35.715396,
+"lng": 139.790882,
+"name": "スナック久"
+},
+{
+"amenity": "bar",
+"id": "on9787091142",
+"lat": 35.579989,
+"level": "0",
+"lng": 139.469843,
+"name": "スナック桃"
+},
+{
+"amenity": "bar",
+"id": "on9790178985",
+"lat": 35.829793,
+"lng": 139.920333,
+"name": "スナック どりんか",
+"name:en": "Dorinka"
+},
+{
+"amenity": "bar",
+"id": "on9838061393",
+"lat": 35.800281,
+"lng": 139.967603,
+"name": "スナック ラピス"
+},
+{
+"addr:block_number": "12",
+"addr:city": "青梅市",
+"addr:housenumber": "57",
+"addr:neighbourhood": "10",
+"addr:province": "東京都",
+"addr:quarter": "河辺町",
+"amenity": "bar",
+"id": "on9905677407",
+"lat": 35.785712,
+"level": "-1",
+"lng": 139.28724,
+"name": "スナック ドリー夢",
+"phone": "+81-428-24-9839"
+},
+{
+"amenity": "bar",
+"id": "on9906710164",
+"lat": 35.823653,
+"lng": 139.919794,
+"name": "居酒屋風スナック ほっとたいむ",
+"name:en": "Hot Time"
+},
+{
+"amenity": "bar",
+"id": "on9914409317",
+"lat": 39.314695,
+"lng": 140.564849,
+"name": "スナックカプリ"
+},
+{
+"amenity": "bar",
+"id": "on9951044621",
+"lat": 43.783772,
+"lng": 142.35897,
+"name": "スナック 要"
+},
+{
+"amenity": "bar",
+"id": "on9951044622",
+"lat": 43.782291,
+"lng": 142.357635,
+"name": "スナック さくら"
+},
+{
+"id": "ow1002491510",
+"lat": 35.321963,
+"lng": 139.611192,
+"name": "喫茶・スナック　プチ　パール"
+},
+{
+"amenity": "bar",
+"id": "ow1004951008",
+"lat": 35.771118,
+"lng": 139.618416,
+"name": "スナック喫茶MoMo"
+},
+{
+"amenity": "bar",
+"id": "ow1008770442",
+"lat": 34.694225,
+"lng": 137.725258,
+"name": "スナック ぱあぷる"
+},
+{
+"amenity": "pub",
+"id": "ow1020929723",
+"lat": 35.231476,
+"lng": 139.101767,
+"name": "スナック順子"
+},
+{
+"amenity": "pub",
+"id": "ow1020929724",
+"lat": 35.231532,
+"lng": 139.101867,
+"name": "スナックニューユノハナ"
+},
+{
+"amenity": "cafe",
+"id": "ow1059209806",
+"lat": 34.915529,
+"lng": 135.726735,
+"name": "カラオケ スナック・喫茶 リファイン"
+},
+{
+"amenity": "pub",
+"id": "ow1078656810",
+"lat": 35.418243,
+"lng": 133.008787,
+"name": "スナックふじ"
+},
+{
+"amenity": "pub",
+"id": "ow1079442383",
+"lat": 35.469134,
+"lng": 133.05544,
+"name": "スナック美樹"
+},
+{
+"amenity": "bar",
+"id": "ow1092856641",
+"lat": 34.267971,
+"lng": 135.883104,
+"name": "スナック＆喫茶 やま"
+},
+{
+"amenity": "bar",
+"id": "ow1098559758",
+"lat": 34.685835,
+"lng": 137.711752,
+"name": "SNACK MISHA"
+},
+{
+"amenity": "bar",
+"id": "ow1122418835",
+"lat": 34.54415,
+"lng": 133.670124,
+"name": "スナックヒロミ"
+},
+{
+"amenity": "bar",
+"id": "ow1148728328",
+"lat": 39.224076,
+"lng": 140.526433,
+"name": "スナック洋子"
+},
+{
+"amenity": "bar",
+"id": "ow1176902448",
+"lat": 38.02642,
+"lng": 138.237851,
+"name": "スナック あっぷる"
+},
+{
+"amenity": "pub",
+"id": "ow1177805370",
+"lat": 39.751009,
+"lng": 140.069579,
+"name": "スナック新樹"
+},
+{
+"amenity": "bar",
+"id": "ow1223631913",
+"lat": 35.432715,
+"lng": 140.292859,
+"name": "スナック　ムーンライト"
+},
+{
+"amenity": "bar",
+"id": "ow1228042628",
+"lat": 39.206088,
+"lng": 140.544213,
+"name": "スナック パドック"
+},
+{
+"amenity": "bar",
+"id": "ow1237556079",
+"lat": 41.086209,
+"lng": 141.2489,
+"name": "スナック　なおちゃん"
+},
+{
+"amenity": "bar",
+"id": "ow1260569539",
+"lat": 36.224669,
+"lng": 136.195657,
+"name": "TEA＆SNACK 実来",
+"phone": "+81 776 78 5859"
+},
+{
+"amenity": "cafe",
+"id": "ow1269084695",
+"lat": 35.839339,
+"lng": 139.554434,
+"name": "スナックＫ"
+},
+{
+"amenity": "bar",
+"id": "ow1284147424",
+"lat": 37.639521,
+"lng": 140.963305,
+"name": "スナック恵夢"
+},
+{
+"amenity": "bar",
+"id": "ow1284147431",
+"lat": 37.639295,
+"lng": 140.963121,
+"name": "スナック ラベンダー"
+},
+{
+"amenity": "bar",
+"id": "ow1284147433",
+"lat": 37.639381,
+"lng": 140.964314,
+"name": "スナック　アマン"
+},
+{
+"amenity": "nightclub",
+"id": "ow1290937615",
+"lat": 34.284104,
+"lng": 134.255578,
+"name": "カラオケスナックめぐ"
+},
+{
+"amenity": "bar",
+"id": "ow1292074549",
+"lat": 37.63796,
+"lng": 140.966487,
+"name": "パブスナック　プワゾン"
+},
+{
+"amenity": "bar",
+"id": "ow1292120371",
+"lat": 37.637201,
+"lng": 140.966938,
+"name": "スナック　バカンス"
+},
+{
+"id": "ow1360047928",
+"lat": 36.209869,
+"lng": 136.162255,
+"name": "カラオケスナック静・森瀬永　歌謡教室"
+},
+{
+"amenity": "bar",
+"id": "ow1395249277",
+"lat": 36.323449,
+"lng": 139.238725,
+"name": "スナック ありがとう"
+},
+{
+"amenity": "restaurant",
+"id": "ow1451247785",
+"lat": 34.720331,
+"lng": 134.894479,
+"name": "スナック干"
+},
+{
+"id": "ow1492976726",
+"lat": 36.75415,
+"lng": 139.949501,
+"name": "スナック鈴"
+},
+{
+"id": "ow1544330982",
+"lat": 36.226449,
+"lng": 136.192338,
+"name": "SNACK M's エムズ"
+},
+{
+"id": "ow1550034731",
+"lat": 36.225839,
+"lng": 136.197122,
+"name": "喫茶&スナック つみき"
+},
+{
+"id": "ow1553721562",
+"lat": 36.2279,
+"lng": 136.199953,
+"name": "カラオケスナック HONEY♪"
+},
+{
+"amenity": "bar",
+"id": "ow186646098",
+"lat": 35.063319,
+"lng": 135.744181,
+"name": "スナック貴"
+},
+{
+"amenity": "bar",
+"id": "ow203967699",
+"lat": 34.957807,
+"lng": 135.704642,
+"name": "スナック リラ"
+},
+{
+"amenity": "nightclub",
+"id": "ow240734819",
+"lat": 42.670596,
+"lng": 141.693534,
+"name": "スナック いく"
+},
+{
+"amenity": "pub",
+"id": "ow249005225",
+"lat": 34.549484,
+"lng": 135.476835,
+"name": "スナック聖"
+},
+{
+"amenity": "pub",
+"id": "ow254126162",
+"lat": 34.702984,
+"lng": 137.737705,
+"name": "スナックABC"
+},
+{
+"amenity": "bar",
+"id": "ow258628737",
+"lat": 35.200499,
+"lng": 136.231848,
+"name": "スナック 智"
+},
+{
+"amenity": "pub",
+"id": "ow297143438",
+"lat": 44.884339,
+"lng": 141.743812,
+"name": "スナック エルム"
+},
+{
+"amenity": "bar",
+"id": "ow310919872",
+"lat": 42.10796,
+"lng": 140.578695,
+"name": "スナック絵馬里"
+},
+{
+"amenity": "pub",
+"id": "ow319803371",
+"lat": 34.83617,
+"lng": 137.399169,
+"name": "snack Win"
+},
+{
+"addr:city": "礼文町",
+"addr:neighbourhood": "トンナイ",
+"addr:province": "北海道",
+"addr:quarter": "香深村",
+"amenity": "restaurant",
+"id": "ow326850687",
+"lat": 45.302667,
+"lng": 141.047658,
+"name": "福まさ、スナックモモ",
+"smoking": "yes"
+},
+{
+"amenity": "pub",
+"id": "ow327437695",
+"lat": 41.863326,
+"lng": 140.126833,
+"name": "スナックValenti"
+},
+{
+"amenity": "bar",
+"id": "ow344017925",
+"lat": 34.597638,
+"lng": 133.76717,
+"name": "スナック吉備香"
+},
+{
+"id": "ow357059541",
+"lat": 34.595939,
+"lng": 135.507583,
+"name": "喫茶＆スナック　フローネ"
+},
+{
+"amenity": "pub",
+"id": "ow362730164",
+"lat": 34.748449,
+"lng": 137.724256,
+"name": "スナック芽女"
+},
+{
+"amenity": "pub",
+"id": "ow368766695",
+"lat": 34.661527,
+"lng": 135.556047,
+"name": "スナック＆喫茶スマイル"
+},
+{
+"amenity": "pub",
+"id": "ow370878382",
+"lat": 34.659187,
+"lng": 135.556871,
+"name": "スナックおむすび"
+},
+{
+"amenity": "bar",
+"id": "ow379358751",
+"lat": 34.655638,
+"lng": 135.549037,
+"name": "スナック久美"
+},
+{
+"addr:city": "鶴岡市",
+"amenity": "bar",
+"id": "ow386732143",
+"lat": 38.738423,
+"lng": 139.835188,
+"name": "スナック笛",
+"name:en": "Snack Fue"
+},
+{
+"amenity": "pub",
+"id": "ow387978548",
+"lat": 34.503002,
+"lng": 135.598389,
+"name": "スナック だるま"
+},
+{
+"amenity": "bar",
+"id": "ow416556057",
+"lat": 34.650557,
+"lng": 135.540539,
+"name": "スナックじょうだん"
+},
+{
+"amenity": "bar",
+"id": "ow417023896",
+"lat": 34.646228,
+"lng": 135.539824,
+"name": "スナック グローリー"
+},
+{
+"amenity": "bar",
+"id": "ow418610935",
+"lat": 34.642708,
+"lng": 135.548076,
+"name": "スナック スイレン"
+},
+{
+"amenity": "pub",
+"id": "ow425432415",
+"lat": 34.711845,
+"lng": 137.719495,
+"name": "パブ/スナック ひろさわ"
+},
+{
+"amenity": "bar",
+"id": "ow428227248",
+"lat": 34.665247,
+"lng": 135.546326,
+"name": "スナック杉"
+},
+{
+"amenity": "bar",
+"id": "ow429322362",
+"lat": 34.993232,
+"lng": 134.133808,
+"name": "スナック白馬車"
+},
+{
+"amenity": "bar",
+"id": "ow429680344",
+"lat": 34.993399,
+"lng": 134.135833,
+"name": "スナックシオン"
+},
+{
+"amenity": "bar",
+"id": "ow439363157",
+"lat": 34.664968,
+"lng": 135.549896,
+"name": "スナック やなせ"
+},
+{
+"amenity": "bar",
+"id": "ow449325503",
+"lat": 34.253049,
+"lng": 135.171809,
+"name": "スナック美千代"
+},
+{
+"amenity": "bar",
+"id": "ow454585003",
+"lat": 36.46988,
+"lng": 139.870195,
+"name": "スナック 遊加里",
+"name:en": "Yu-kari"
+},
+{
+"amenity": "karaoke_box",
+"id": "ow485763379",
+"lat": 37.653676,
+"lng": 140.485473,
+"name": "カラオケスナックなとり"
+},
+{
+"amenity": "bar",
+"id": "ow498217314",
+"lat": 34.638286,
+"lng": 138.130832,
+"name": "スナック心"
+},
+{
+"amenity": "bar",
+"id": "ow498217317",
+"lat": 34.638226,
+"lng": 138.131185,
+"name": "スナック金魚"
+},
+{
+"amenity": "bar",
+"id": "ow508488792",
+"lat": 35.064036,
+"lng": 137.050253,
+"name": "スナックのぶちゃん"
+},
+{
+"amenity": "bar",
+"id": "ow511392728",
+"lat": 35.021703,
+"lng": 137.033713,
+"name": "スナック和春"
+},
+{
+"amenity": "bar",
+"id": "ow538395778",
+"lat": 34.78302,
+"lng": 137.720721,
+"name": "歌謡スナック みなみ"
+},
+{
+"amenity": "bar",
+"id": "ow539777219",
+"lat": 35.147147,
+"lng": 136.132817,
+"name": "カラオケスナックよしこ"
+},
+{
+"amenity": "pub",
+"id": "ow545891701",
+"lat": 34.814779,
+"lng": 137.383452,
+"name": "スナック花水木"
+},
+{
+"addr:city": "一戸町",
+"addr:neighbourhood": "稲荷",
+"addr:province": "岩手県",
+"addr:quarter": "西法寺",
+"amenity": "bar",
+"id": "ow546756500",
+"lat": 40.21047,
+"lng": 141.297998,
+"name": "スナックわかな"
+},
+{
+"id": "ow547395858",
+"lat": 34.104309,
+"lng": 134.352636,
+"name": "コインスナック御所24"
+},
+{
+"amenity": "bar",
+"id": "ow547524144",
+"lat": 41.46773,
+"lng": 141.09163,
+"name": "スナックドランカー"
+},
+{
+"amenity": "bar",
+"id": "ow547817573",
+"lat": 41.467592,
+"lng": 141.092542,
+"name": "スナック雅"
+},
+{
+"amenity": "bar",
+"id": "ow565587580",
+"lat": 34.758774,
+"lng": 137.726644,
+"name": "スナック ライブラ"
+},
+{
+"amenity": "pub",
+"food": "yes",
+"id": "ow571544183",
+"lat": 34.745534,
+"lng": 137.371754,
+"name": "カラオケスナック 順子",
+"name:ja-Hira": "からおけすなっく じゅんこ"
+},
+{
+"amenity": "pub",
+"id": "ow572390463",
+"lat": 34.781665,
+"lng": 137.745805,
+"name": "Snackみどり"
+},
+{
+"amenity": "pub",
+"id": "ow574916660",
+"lat": 40.228325,
+"lng": 140.364916,
+"name": "スナック園"
+},
+{
+"amenity": "pub",
+"id": "ow574916661",
+"lat": 40.228314,
+"lng": 140.365101,
+"name": "スナック蔵"
+},
+{
+"amenity": "pub",
+"id": "ow574916670",
+"lat": 40.227993,
+"lng": 140.364991,
+"name": "スナック バード"
+},
+{
+"amenity": "bar",
+"id": "ow579743252",
+"lat": 35.834019,
+"lng": 139.389754,
+"name": "SNACK FACE"
+},
+{
+"amenity": "pub",
+"id": "ow580408495",
+"lat": 45.074968,
+"lng": 141.838421,
+"name": "和風スナック赤坂",
+"operator": "ホテルウィン"
+},
+{
+"amenity": "bar",
+"id": "ow584061044",
+"lat": 34.942183,
+"lng": 138.077233,
+"name": "スナック未来"
+},
+{
+"amenity": "bar",
+"id": "ow584186448",
+"lat": 35.438645,
+"lng": 136.760573,
+"name": "スナック上海",
+"start_date": "1959"
+},
+{
+"amenity": "pub",
+"id": "ow589448538",
+"lat": 39.312076,
+"lng": 140.566018,
+"name": "Snack さくら"
+},
+{
+"amenity": "bar",
+"id": "ow603757088",
+"lat": 34.620947,
+"lng": 133.877515,
+"name": "スナックシルク",
+"start_date": "1993"
+},
+{
+"amenity": "bar",
+"id": "ow623017488",
+"lat": 35.112969,
+"lng": 136.195778,
+"name": "スナック嵯峨"
+},
+{
+"addr:city": "四万十町",
+"addr:neighbourhood": "3-21",
+"addr:province": "高知県",
+"addr:quarter": "本町",
+"id": "ow623442154",
+"lat": 33.210141,
+"lng": 133.135339,
+"name": "スナック紬"
+},
+{
+"amenity": "bar",
+"id": "ow624068217",
+"lat": 42.725183,
+"lng": 141.877812,
+"name": "スナックジョイント愛結"
+},
+{
+"air_conditioning": "yes",
+"amenity": "bar",
+"id": "ow624368176",
+"lat": 35.216068,
+"lng": 138.917857,
+"name": "歌謡スナック ペニーレイン",
+"outdoor_seating": "no"
+},
+{
+"amenity": "bar",
+"id": "ow625293097",
+"lat": 35.112878,
+"lng": 136.19572,
+"name": "スナック アン",
+"name:en": "Snack Un"
+},
+{
+"amenity": "bar",
+"id": "ow625293100",
+"lat": 35.112858,
+"lng": 136.19528,
+"name": "スナック子子子"
+},
+{
+"amenity": "bar",
+"id": "ow625293101",
+"lat": 35.112654,
+"lng": 136.19564,
+"name": "スナックKumi"
+},
+{
+"amenity": "bar",
+"id": "ow625293102",
+"lat": 35.112584,
+"lng": 136.195612,
+"name": "スナック千加"
+},
+{
+"amenity": "pub",
+"id": "ow626067995",
+"lat": 35.456052,
+"lng": 133.052951,
+"name": "スナック悦ちゃん"
+},
+{
+"amenity": "bar",
+"id": "ow628327456",
+"lat": 34.494081,
+"lng": 133.948439,
+"name": "スナックますみ"
+},
+{
+"amenity": "bar",
+"id": "ow629151991",
+"lat": 34.183973,
+"lng": 133.712616,
+"name": "スナック榮花"
+},
+{
+"amenity": "pub",
+"id": "ow638542526",
+"lat": 35.016865,
+"lng": 136.23874,
+"name": "スナック Fizz"
+},
+{
+"id": "ow638675739",
+"lat": 35.300151,
+"lng": 138.938742,
+"name": "スナック まこ"
+},
+{
+"amenity": "bar",
+"id": "ow641851948",
+"lat": 38.118857,
+"lng": 140.038914,
+"name": "スナックチェリーポップ"
+},
+{
+"amenity": "bar",
+"id": "ow641897989",
+"lat": 38.103252,
+"lng": 140.042251,
+"name": "スナックアップル"
+},
+{
+"amenity": "bar",
+"id": "ow645669020",
+"lat": 35.761178,
+"lng": 139.618173,
+"name": "スナック 紫苑"
+},
+{
+"amenity": "pub",
+"id": "ow645963440",
+"lat": 44.483179,
+"lng": 142.347902,
+"name": "スナックことぶき"
+},
+{
+"amenity": "bar",
+"id": "ow645974859",
+"lat": 35.112698,
+"lng": 136.195944,
+"name": "スナックＭ"
+},
+{
+"amenity": "bar",
+"id": "ow660225407",
+"lat": 36.247445,
+"lng": 139.530153,
+"name": "スナック マロニエ"
+},
+{
+"id": "ow672640417",
+"lat": 34.893079,
+"lng": 136.933219,
+"name": "スナック古都"
+},
+{
+"amenity": "bar",
+"id": "ow677787503",
+"lat": 40.192446,
+"lng": 141.767328,
+"name": "スナック中の橋"
+},
+{
+"amenity": "bar",
+"id": "ow677796867",
+"lat": 40.191524,
+"lng": 141.769367,
+"name": "スナックマリオネット"
+},
+{
+"amenity": "bar",
+"id": "ow684288585",
+"lat": 36.236439,
+"lng": 139.529559,
+"name": "スナック パンダ"
+},
+{
+"amenity": "pub",
+"id": "ow688151236",
+"lat": 35.70104,
+"lng": 140.085957,
+"name": "コーヒー＆スナック　みえ"
+},
+{
+"amenity": "bar",
+"id": "ow727101305",
+"lat": 34.529694,
+"lng": 135.956999,
+"name": "スナック宴"
+},
+{
+"amenity": "bar",
+"id": "ow751519619",
+"lat": 40.329141,
+"lng": 140.742728,
+"name": "スナックみちくさ"
+},
+{
+"amenity": "bar",
+"id": "ow762595116",
+"lat": 38.689942,
+"lng": 141.1867,
+"name": "スナック夢華"
+},
+{
+"amenity": "bar",
+"id": "ow769538219",
+"lat": 38.896568,
+"lng": 141.567479,
+"name": "スナック アンブレラ"
+},
+{
+"amenity": "pub",
+"id": "ow781990324",
+"lat": 39.385111,
+"lng": 140.056147,
+"name": "スナックらん"
+},
+{
+"amenity": "bar",
+"id": "ow785276427",
+"lat": 35.35424,
+"lng": 139.33816,
+"name": "snack らん"
+},
+{
+"amenity": "pub",
+"id": "ow812852141",
+"lat": 39.391838,
+"lng": 140.047525,
+"name": "スナックプラチナ"
+},
+{
+"amenity": "pub",
+"id": "ow814801263",
+"lat": 40.189407,
+"lng": 140.787086,
+"name": "スナック アイドル"
+},
+{
+"amenity": "pub",
+"id": "ow814807879",
+"lat": 40.188333,
+"lng": 140.788943,
+"name": "スナック ユミ"
+},
+{
+"amenity": "pub",
+"id": "ow814807940",
+"lat": 40.189949,
+"lng": 140.789205,
+"name": "スナック ムーンライト"
+},
+{
+"amenity": "pub",
+"id": "ow815156312",
+"lat": 40.191692,
+"lng": 140.789481,
+"name": "スナック キャッツアイ"
+},
+{
+"amenity": "pub",
+"id": "ow819031291",
+"lat": 39.386326,
+"lng": 140.04235,
+"name": "スナック&カラオケ ロールス"
+},
+{
+"amenity": "bar",
+"id": "ow821390063",
+"lat": 39.751302,
+"lng": 140.069058,
+"name": "スナックおふく"
+},
+{
+"amenity": "pub",
+"id": "ow821401693",
+"lat": 39.749485,
+"lng": 140.069352,
+"name": "スナック郁子"
+},
+{
+"amenity": "pub",
+"id": "ow829029135",
+"lat": 40.227923,
+"lng": 140.364743,
+"name": "スナック クローバー"
+},
+{
+"amenity": "bar",
+"id": "ow834236430",
+"lat": 36.19591,
+"lng": 139.70948,
+"name": "パブ＆スナックグリーングラス"
+},
+{
+"amenity": "bar",
+"id": "ow841259407",
+"lat": 35.661662,
+"lng": 134.964527,
+"name": "スナック ポニー"
+},
+{
+"amenity": "bar",
+"id": "ow866968240",
+"lat": 40.158337,
+"lng": 140.333197,
+"name": "スナック AI"
+},
+{
+"amenity": "bar",
+"id": "ow871792882",
+"lat": 35.367587,
+"lng": 139.388097,
+"name": "スナック柴"
+},
+{
+"amenity": "pub",
+"id": "ow884269439",
+"lat": 40.088121,
+"lng": 140.090577,
+"name": "スナック 富士岳"
+},
+{
+"amenity": "restaurant",
+"id": "ow898025480",
+"lat": 37.393302,
+"lng": 140.321559,
+"name": "スナックきらり"
+},
+{
+"amenity": "bar",
+"id": "ow898262760",
+"lat": 36.297015,
+"lng": 139.041194,
+"name": "ミュージックスナック再会"
+},
+{
+"amenity": "bar",
+"id": "ow898510833",
+"lat": 36.296302,
+"lng": 139.045905,
+"name": "snack Mirai"
+},
+{
+"amenity": "cafe",
+"id": "ow898510860",
+"lat": 36.296489,
+"lng": 139.047379,
+"name": "スナック＆喫茶　テルミニ"
+},
+{
+"amenity": "pub",
+"id": "ow962618374",
+"lat": 40.268553,
+"lng": 140.556898,
+"name": "スナック 灯"
+},
+{
+"amenity": "bar",
+"id": "ow965348173",
+"lat": 35.83301,
+"lng": 139.385959,
+"name": "Snack Tomato"
+},
+{
+"amenity": "bar",
+"id": "ow971396460",
+"lat": 37.020174,
+"lng": 140.119791,
+"name": "スナック舞姫"
+}
+]
