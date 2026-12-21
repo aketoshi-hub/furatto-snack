@@ -239,6 +239,13 @@
 "name:en": "Snack Shop (Amaha-ya)"
 },
 {
+"amenity": "bar",
+"id": "on10718576674",
+"lat": 33.501513,
+"lng": 130.517513,
+"name": "スナック きゃらばん"
+},
+{
 "amenity": "pub",
 "id": "on10734404719",
 "lat": 35.700207,
@@ -338,6 +345,13 @@
 "name:en": "Muscle Snack",
 "opening_hours": "Su-Mo, We-Th 17:00-23:00; Fr-Sa 17:00-01:00",
 "phone": "080-4401-4763"
+},
+{
+"amenity": "bar",
+"id": "on10925456303",
+"lat": 33.559205,
+"lng": 130.327442,
+"name": "スナックビーボン。"
 },
 {
 "addr:block_number": "1",
@@ -618,11 +632,131 @@
 "name": "スナックぽんた"
 },
 {
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "9",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "bar",
+"id": "on11774975060",
+"lat": 33.241376,
+"level": "2",
+"lng": 131.605371,
+"name": "スナック　沙羅"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "9",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "bar",
+"id": "on11775060805",
+"lat": 33.241411,
+"level": "4",
+"lng": 131.605369,
+"name": "スナック　スウィング",
+"phone": "+81-97-537-3065"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "9",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "bar",
+"id": "on11775060806",
+"lat": 33.241412,
+"level": "4",
+"lng": 131.605402,
+"name": "スナック serai",
+"phone": "+81-97-535-0868"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "9",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "bar",
+"id": "on11775723648",
+"lat": 33.241347,
+"level": "1",
+"lng": 131.605604,
+"name": "スナック　玉手箱",
+"opening_hours": "20:00-01:00",
+"phone": "+81-97-578-6666",
+"website": "https://www.snakaranavi.net/shop.php?sno=17074"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "7",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "nightclub",
+"id": "on11778280011",
+"lat": 33.241365,
+"level": "3",
+"lng": 131.605672,
+"name": "スナック　泥の華",
+"phone": "+81-97-532-3570"
+},
+{
+"amenity": "bar",
+"id": "on11786802792",
+"lat": 33.240078,
+"lng": 131.604695,
+"name": "スナック初音"
+},
+{
+"amenity": "bar",
+"id": "on11786802797",
+"lat": 33.240058,
+"lng": 131.604614,
+"name": "SNACK　美穂"
+},
+{
+"amenity": "bar",
+"id": "on11786802798",
+"lat": 33.240039,
+"lng": 131.604613,
+"name": "SNACK　みさこ"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "7",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "bar",
+"id": "on11818672019",
+"lat": 33.241425,
+"level": "4",
+"lng": 131.605767,
+"name": "スナック Sugar",
+"phone": "+81-97-573-3737"
+},
+{
 "amenity": "bar",
 "id": "on11846000140",
 "lat": 38.120023,
 "lng": 139.44875,
 "name": "スナックArisu"
+},
+{
+"amenity": "bar",
+"id": "on11865867577",
+"lat": 33.240589,
+"level": "1",
+"lng": 131.605737,
+"name": "スナック　デン"
 },
 {
 "amenity": "bar",
@@ -665,6 +799,48 @@
 "lat": 35.694158,
 "lng": 139.813032,
 "name": "スナックみゆき"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "4",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "nightclub",
+"id": "on11965890871",
+"lat": 33.241332,
+"level": "2",
+"lng": 131.605972,
+"name": "スナック　彩晴"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "4",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "nightclub",
+"id": "on11965890878",
+"lat": 33.241371,
+"level": "4",
+"lng": 131.605959,
+"name": "スナック　どんかち",
+"phone": "+81-97-537-1938"
+},
+{
+"addr:block_number": "6",
+"addr:city": "大分市",
+"addr:housenumber": "1",
+"addr:neighbourhood": "2丁目",
+"addr:province": "大分県",
+"addr:quarter": "都町",
+"amenity": "nightclub",
+"id": "on11966069533",
+"lat": 33.241295,
+"lng": 131.60627,
+"name": "スナック　Oku"
 },
 {
 "amenity": "bar",
@@ -966,6 +1142,14 @@
 },
 {
 "amenity": "bar",
+"check_date": "2025-03-02",
+"id": "on12629845944",
+"lat": 33.581507,
+"lng": 130.350911,
+"name": "スナック　TOMO"
+},
+{
+"amenity": "bar",
 "id": "on12749365876",
 "lat": 35.720813,
 "lng": 139.856522,
@@ -1057,10 +1241,32 @@
 },
 {
 "amenity": "bar",
+"bar": "snack",
+"cuisine": "snack",
+"id": "on12801297610",
+"lat": 33.279521,
+"lng": 131.504365,
+"name": "スナックＺＥＲＯ",
+"name:en": "Snack ZERO",
+"phone": "+81 977 21 5788"
+},
+{
+"amenity": "bar",
 "id": "on12805573316",
 "lat": 35.408312,
 "lng": 139.591333,
 "name": "スナックきゃんでぃ〜"
+},
+{
+"amenity": "bar",
+"bar": "snack",
+"description": "Japanese-style snack bar",
+"id": "on12805925770",
+"lat": 33.278766,
+"lng": 131.504663,
+"name": "ノイシーズ",
+"phone": "+81 70 8903 1952",
+"website": "https://www.facebook.com/profile.php?id=100093988052333"
 },
 {
 "amenity": "bar",
@@ -1071,12 +1277,189 @@
 "name": "スナックべにばな"
 },
 {
+"addr:city": "別府市",
+"addr:floor": "2",
+"addr:full": "大分県別府市北浜1丁目15-11 愛媛屋ビル210",
+"addr:housenumber": "15-11",
+"addr:province": "大分県",
+"amenity": "bar",
+"description": "All-you-can-drink 1h ¥3000 incl. charge; card accepted; popular with women and tourists; opened Dec 2024",
+"id": "on12827403329",
+"lat": 33.279239,
+"lng": 131.505928,
+"name": "別府ストーリースナック・デルソーレ",
+"name:en": "Beppu Story Snack Del Sole",
+"name:ja-Latn": "Beppu Sutōrī Sunakku Derusōre",
+"opening_hours": "Su-Th 20:00-23:45; Fr-Sa 20:00-24:00",
+"phone": "+81-90-8226-1851",
+"website": "https://www.instagram.com/storysnack.delsole"
+},
+{
+"addr:city": "別府市",
+"addr:floor": "0",
+"addr:full": "大分県別府市北浜1丁目11-18 ローズガーデンビル1F",
+"addr:housenumber": "11-18",
+"addr:province": "大分県",
+"amenity": "bar",
+"bar": "snack",
+"cuisine": "philippine;japanese",
+"id": "on12827637763",
+"lat": 33.278946,
+"lng": 131.505749,
+"name": "Tagay Philippine Snack Bar Beppu",
+"name:ja-Latn": "Tagai Firipin Sunakku Bā Beppu",
+"opening_hours": "Mo-Sa 20:00-02:00",
+"phone": "+81-977-76-8560"
+},
+{
+"amenity": "bar",
+"bar": "snack",
+"cuisine": "japanese",
+"id": "on12827637781",
+"lat": 33.278874,
+"lng": 131.505555,
+"name": "アールデコ",
+"name:en": "Art Deco",
+"name:ja-Latn": "Āru Deko",
+"opening_hours": "Mo-Su 19:00-24:00",
+"phone": "+81-977-24-0501",
+"reservation": "yes",
+"smoking": "yes",
+"website": "https://art-deco1993.com/"
+},
+{
+"amenity": "pub",
+"id": "on12843389617",
+"lat": 33.835924,
+"lng": 130.734864,
+"name": "和風スナック ゆき"
+},
+{
 "amenity": "bar",
 "id": "on12843624021",
 "lat": 35.602473,
 "level": "1",
 "lng": 139.617377,
 "name": "スナックNORA"
+},
+{
+"addr:block_number": "1",
+"addr:city": "別府市",
+"addr:housenumber": "1-15",
+"addr:province": "大分県",
+"amenity": "bar",
+"id": "on12844330114",
+"lat": 33.278456,
+"lng": 131.503131,
+"name": "スナック kirari",
+"name:en": "Snack Kirari",
+"name:ja-Latn": "Sunakku Kirari",
+"opening_hours": "Mo-Sa 21:00-02:00; Su off"
+},
+{
+"addr:block_number": "1",
+"addr:city": "別府市",
+"addr:floor": "3",
+"addr:housenumber": "4-9",
+"addr:province": "大分県",
+"amenity": "bar",
+"contact:website": "http://nomiya.web.fc2.com/top.html",
+"id": "on12844753510",
+"lat": 33.278443,
+"lng": 131.503629,
+"name": "スナックめぐみ",
+"name:en": "Snack Megumi",
+"name:ja-Latn": "Sunakku Megumi",
+"opening_hours": "Mo-Su 19:00-02:00",
+"phone": "+81 97 721 3587"
+},
+{
+"addr:block_number": "1",
+"addr:city": "別府市",
+"addr:floor": "2",
+"addr:housenumber": "4-18",
+"addr:province": "大分県",
+"amenity": "nightclub",
+"id": "on12846828106",
+"lat": 33.278633,
+"lng": 131.504372,
+"name": "和ごころスナック花笑み",
+"name:en": "Wagokoro Snack Hanaemi",
+"name:ja-Latn": "Wagokoro Sunakku Hanaemi",
+"opening_hours": "Mo-Sa 19:00-01:00; Su off",
+"phone": "+81 97 721 3410"
+},
+{
+"addr:block_number": "4",
+"addr:city": "別府市",
+"addr:housenumber": "13",
+"addr:province": "大分県",
+"amenity": "bar",
+"id": "on12846828144",
+"lat": 33.278049,
+"lng": 131.504243,
+"name": "スナック有希",
+"name:en": "Snack Yuki",
+"name:ja-Latn": "Sunakku Yuki",
+"phone": "+81 97 725 7437"
+},
+{
+"addr:block_number": "1",
+"addr:city": "別府市",
+"addr:housenumber": "8-8",
+"addr:province": "大分県",
+"amenity": "bar",
+"id": "on12847122060",
+"lat": 33.278688,
+"lng": 131.504997,
+"name": "スナックみき",
+"name:en": "Snack Miki",
+"name:ja-Latn": "Sunakku Miki",
+"phone": "+81 97 725 0399"
+},
+{
+"addr:block_number": "1",
+"addr:city": "別府市",
+"addr:housenumber": "8-8",
+"addr:province": "大分県",
+"amenity": "bar",
+"id": "on12847122061",
+"lat": 33.278639,
+"lng": 131.505007,
+"name": "スナックN",
+"name:en": "Snack N",
+"name:ja-Latn": "Sunakku N"
+},
+{
+"addr:city": "別府市",
+"addr:full": "大分県別府市元町16-2",
+"addr:housenumber": "16-2",
+"addr:province": "大分県",
+"amenity": "bar",
+"id": "on12851720957",
+"lat": 33.277566,
+"lng": 131.505743,
+"name": "スナックアイリス",
+"name:en": "Snack Iris",
+"name:ja-Latn": "Sunakku Airisu",
+"opening_hours": "Mo-Sa 19:00-01:00",
+"phone": "+81-977-25-8321"
+},
+{
+"addr:block_number": "第2小野ビル",
+"addr:city": "別府市",
+"addr:full": "大分県別府市北浜1丁目8番16号 第2小野ビル",
+"addr:housenumber": "1-8-16",
+"addr:province": "大分県",
+"amenity": "bar",
+"id": "on12856481954",
+"lat": 33.278379,
+"lng": 131.505405,
+"name": "スナック テンズハーツ",
+"name:en": "Snack Ten's Hearts",
+"name:ja-Latn": "Sunakku Tenzu Hātsu",
+"opening_hours": "Mo-We,Fr-Sa 21:00-02:00",
+"phone": "+81-977-23-8879"
 },
 {
 "amenity": "bar",
@@ -1197,6 +1580,13 @@
 "name": "スナック Melody"
 },
 {
+"amenity": "bar",
+"id": "on12885582083",
+"lat": 32.568961,
+"lng": 130.656653,
+"name": "スナック遊子"
+},
+{
 "addr:block_number": "2番",
 "addr:city": "大阪市",
 "addr:housenumber": "15号",
@@ -1261,6 +1651,21 @@
 "name": "LIQUR&SNACK HALF TIME"
 },
 {
+"addr:city": "別府市",
+"addr:full": "大分県別府市千代町7-22",
+"addr:housenumber": "7-22",
+"addr:province": "大分県",
+"amenity": "bar",
+"bar": "snack",
+"id": "on12996477849",
+"lat": 33.274472,
+"lng": 131.505763,
+"name": "香織",
+"name:en": "Kaori",
+"name:ja-Latn": "Kaori",
+"phone": "+81 977 24 2594"
+},
+{
 "amenity": "bar",
 "id": "on13016674766",
 "lat": 37.918542,
@@ -1307,6 +1712,14 @@
 "name": "スナック ロマンス"
 },
 {
+"amenity": "bar",
+"check_date": "2025-08-07",
+"id": "on13056142890",
+"lat": 33.582867,
+"lng": 130.358532,
+"name": "おばんざいスナック桃色横丁"
+},
+{
 "amenity": "cafe",
 "check_date": "2025-08-10",
 "cuisine": "coffee_shop",
@@ -1318,6 +1731,16 @@
 "outdoor_seating": "yes",
 "payment:cash": "yes",
 "payment:credit_cards": "no"
+},
+{
+"addr:floor": "1",
+"amenity": "bar",
+"check_date": "2025-08-14",
+"id": "on13070861156",
+"lat": 33.582367,
+"level": "0",
+"lng": 130.361413,
+"name": "ネオスナック桃"
 },
 {
 "amenity": "bar",
@@ -1344,10 +1767,25 @@
 },
 {
 "amenity": "bar",
+"id": "on13091732278",
+"lat": 33.832233,
+"lng": 130.737217,
+"name": "スナック桂子"
+},
+{
+"amenity": "bar",
 "id": "on13115718833",
 "lat": 37.920669,
 "lng": 139.10656,
 "name": "スナック寿じゅ"
+},
+{
+"amenity": "bar",
+"check_date": "2025-09-09",
+"id": "on13130368575",
+"lat": 33.589149,
+"lng": 130.413301,
+"name": "スナック　銀の蔵"
 },
 {
 "amenity": "pub",
@@ -1463,6 +1901,13 @@
 },
 {
 "amenity": "bar",
+"id": "on1343026929",
+"lat": 31.54358,
+"lng": 130.538685,
+"name": "スナック志津"
+},
+{
+"amenity": "bar",
 "id": "on13432284515",
 "lat": 34.731507,
 "lng": 134.850645,
@@ -1516,6 +1961,14 @@
 "lat": 35.713315,
 "lng": 139.36104,
 "name": "スナックふれんど"
+},
+{
+"amenity": "bar",
+"check_date": "2026-03-13",
+"id": "on13644815501",
+"lat": 33.578893,
+"lng": 130.378368,
+"name": "スナックさちこ"
 },
 {
 "amenity": "pub",
@@ -1597,6 +2050,20 @@
 "phone": "+81-869-22-0334"
 },
 {
+"amenity": "pub",
+"id": "on13866443496",
+"lat": 26.342267,
+"lng": 127.815825,
+"name": "スナック 舞々"
+},
+{
+"amenity": "pub",
+"id": "on13866444602",
+"lat": 26.342205,
+"lng": 127.815121,
+"name": "スナック友情"
+},
+{
 "amenity": "bar",
 "id": "on13872531806",
 "lat": 34.681661,
@@ -1630,6 +2097,13 @@
 "lat": 34.73843,
 "lng": 135.486551,
 "name": "スナック　Kana"
+},
+{
+"amenity": "bar",
+"id": "on13913435915",
+"lat": 33.840906,
+"lng": 130.724505,
+"name": "スナック喫茶ナナ"
 },
 {
 "amenity": "pub",
@@ -1669,11 +2143,47 @@
 "name:en": "Snack"
 },
 {
+"amenity": "pub",
+"id": "on13968685953",
+"lat": 26.341496,
+"lng": 127.816408,
+"name": "スナック真子"
+},
+{
+"amenity": "pub",
+"id": "on13985366809",
+"lat": 26.342703,
+"lng": 127.813868,
+"name": "スナック歩"
+},
+{
+"amenity": "bar",
+"check_date": "2026-07-06",
+"id": "on13992209282",
+"lat": 33.586037,
+"lng": 130.40432,
+"name": "スナックよっちゃん"
+},
+{
 "amenity": "bar",
 "id": "on14013703936",
 "lat": 37.875833,
 "lng": 138.963276,
 "name": "スナック　まき"
+},
+{
+"amenity": "bar",
+"id": "on14025214276",
+"lat": 26.205501,
+"lng": 127.698114,
+"name": "スナック マーリン"
+},
+{
+"amenity": "bar",
+"id": "on14026196803",
+"lat": 26.205524,
+"lng": 127.698129,
+"name": "スナック ジェミニ"
 },
 {
 "addr:block_number": "350",
@@ -1687,6 +2197,15 @@
 "name": "スナックUran",
 "opening_hours": "We-Su 19:00-24:00",
 "phone": "+81-48-547-3115"
+},
+{
+"amenity": "bar",
+"food": "snacks",
+"id": "on14070263010",
+"lat": 26.352462,
+"lng": 127.828677,
+"name": "スナック モナリザ",
+"name:en": "SNACK MONA-LISA"
 },
 {
 "addr:housenumber": "１一６",
@@ -1825,6 +2344,20 @@
 "lat": 38.229169,
 "lng": 140.884336,
 "name": "スナック 麗"
+},
+{
+"amenity": "bar",
+"id": "on14188362300",
+"lat": 33.165959,
+"lng": 130.417639,
+"name": "スナック スカイブルー"
+},
+{
+"amenity": "bar",
+"id": "on14188424101",
+"lat": 33.165913,
+"lng": 130.417654,
+"name": "スナック ボタン"
 },
 {
 "amenity": "bar",
@@ -2004,6 +2537,68 @@
 "name": "スナックラッキー"
 },
 {
+"amenity": "bar",
+"check_date": "2026-11-09",
+"id": "on14359711378",
+"lat": 33.583201,
+"lng": 130.3606,
+"name": "スナック　リブ"
+},
+{
+"addr:block_number": "9",
+"addr:city": "うるま市",
+"addr:housenumber": "5",
+"addr:neighbourhood": "一丁目",
+"addr:province": "沖縄県",
+"addr:quarter": "白浜",
+"amenity": "bar",
+"id": "on14366020760",
+"lat": 26.430537,
+"lng": 127.829411,
+"name": "スナック鈴",
+"phone": "098-965-0706"
+},
+{
+"addr:block_number": "51",
+"addr:city": "うるま市",
+"addr:housenumber": "24",
+"addr:neighbourhood": "一丁目",
+"addr:province": "沖縄県",
+"amenity": "bar",
+"id": "on14366030831",
+"lat": 26.430563,
+"lng": 127.828845,
+"name": "スナック優駿",
+"phone": "098-964-4389"
+},
+{
+"addr:block_number": "51",
+"addr:city": "うるま市",
+"addr:housenumber": "23",
+"addr:neighbourhood": "一丁目",
+"addr:province": "沖縄県",
+"amenity": "bar",
+"id": "on14366030845",
+"lat": 26.431153,
+"lng": 127.82909,
+"name": "スナックず",
+"opening_hours": "Tu, Th 21:00-02:00; Fr-Sa 21:00-03:00",
+"phone": "098-964-1750"
+},
+{
+"addr:block_number": "50",
+"addr:city": "うるま市",
+"addr:housenumber": "2",
+"addr:neighbourhood": "一丁目",
+"addr:province": "沖縄県",
+"amenity": "bar",
+"id": "on14366034571",
+"lat": 26.430758,
+"lng": 127.828553,
+"name": "スナックB'z",
+"name:en": "Snack B'z"
+},
+{
 "addr:block_number": "2-20",
 "addr:city": "渋谷区",
 "addr:neighbourhood": "円山町",
@@ -2066,6 +2661,69 @@
 "name": "カラオケスナックのん"
 },
 {
+"amenity": "bar",
+"id": "on14494634235",
+"lat": 32.589387,
+"lng": 131.671017,
+"name": "スナック樹"
+},
+{
+"amenity": "bar",
+"id": "on14495488484",
+"lat": 32.588901,
+"lng": 131.671231,
+"name": "スナック美和"
+},
+{
+"amenity": "bar",
+"id": "on14495488709",
+"lat": 32.588631,
+"lng": 131.671677,
+"name": "スナックあじさい"
+},
+{
+"amenity": "bar",
+"id": "on14495488712",
+"lat": 32.588465,
+"lng": 131.671692,
+"name": "snack桜-ou-"
+},
+{
+"amenity": "bar",
+"id": "on14495637906",
+"lat": 33.222667,
+"lng": 130.361507,
+"name": "snack トケイダイ"
+},
+{
+"amenity": "bar",
+"id": "on14501277060",
+"lat": 32.586084,
+"lng": 131.668722,
+"name": "Snack 音BAR さちんこ"
+},
+{
+"amenity": "bar",
+"id": "on14505362292",
+"lat": 32.584652,
+"lng": 131.66987,
+"name": "スナックマミ"
+},
+{
+"amenity": "bar",
+"id": "on14505362404",
+"lat": 32.584525,
+"lng": 131.669867,
+"name": "スナック絹"
+},
+{
+"amenity": "bar",
+"id": "on14506304327",
+"lat": 32.584655,
+"lng": 131.670063,
+"name": "スナック 哲"
+},
+{
 "amenity": "pub",
 "id": "on1569197412",
 "lat": 35.700942,
@@ -2112,6 +2770,22 @@
 },
 {
 "amenity": "pub",
+"id": "on1799113364",
+"lat": 26.21614,
+"lng": 127.695671,
+"name": "スナック ゆうゆう"
+},
+{
+"amenity": "pub",
+"id": "on1805072350",
+"lat": 26.218163,
+"level": "-1",
+"lng": 127.723907,
+"name": "スナック さち",
+"name:en": "Snack Sachi"
+},
+{
+"amenity": "pub",
 "id": "on1881824294",
 "lat": 35.746575,
 "level": "1",
@@ -2136,6 +2810,25 @@
 "lng": 139.685879,
 "name": "スナック みやび",
 "name:ja-Hira": "スナック みやび"
+},
+{
+"amenity": "bar",
+"id": "on1992323240",
+"lat": 26.332218,
+"lng": 126.808384,
+"name": "スナックなな"
+},
+{
+"amenity": "bar",
+"cuisine": "regional",
+"id": "on1992323308",
+"lat": 26.330398,
+"lng": 126.807723,
+"name": "すなっくひなちゃん",
+"name:en": "Snack Hina-chan",
+"opening_hours": "Mo-Su 20:00-27:00; Th off",
+"phone": "098-985-7085",
+"website": "https://www.instagram.com/kmj_hinachan/"
 },
 {
 "amenity": "pub",
@@ -2176,6 +2869,13 @@
 "lng": 139.599904,
 "name": "SNACK ゆき",
 "outdoor_seating": "no"
+},
+{
+"amenity": "pub",
+"id": "on2090461949",
+"lat": 33.235078,
+"lng": 131.605315,
+"name": "スナック シャンソン"
 },
 {
 "amenity": "pub",
@@ -2593,6 +3293,13 @@
 "lat": 35.694254,
 "lng": 137.91535,
 "name": "和風スナックちむちむ"
+},
+{
+"amenity": "pub",
+"id": "on2706958095",
+"lat": 32.697507,
+"lng": 128.845205,
+"name": "スナック"
 },
 {
 "amenity": "bar",
@@ -4128,6 +4835,13 @@
 "lng": 135.431838,
 "name": "ボードウォーク・スナック",
 "name:en": "Boardwalk Snacks"
+},
+{
+"amenity": "bar",
+"id": "on4922338020",
+"lat": 33.237841,
+"lng": 131.608693,
+"name": "カラオケスナック海"
 },
 {
 "amenity": "bar",
@@ -5889,6 +6603,13 @@
 },
 {
 "amenity": "bar",
+"id": "on5294996686",
+"lat": 28.380512,
+"lng": 129.491086,
+"name": "スナックMK"
+},
+{
+"amenity": "bar",
 "id": "on5295054005",
 "lat": 34.76699,
 "lng": 137.720466,
@@ -5991,6 +6712,13 @@
 "lat": 34.410762,
 "lng": 135.310973,
 "name": "スナック ロング"
+},
+{
+"amenity": "nightclub",
+"id": "on5302817363",
+"lat": 28.380983,
+"lng": 129.492992,
+"name": "スナック again"
 },
 {
 "amenity": "pub",
@@ -6248,6 +6976,13 @@
 "lng": 139.771593,
 "name": "パブスナックLaLa麻里子",
 "name:en": "Pub Snack LaLa Mariko"
+},
+{
+"amenity": "bar",
+"id": "on5362512356",
+"lat": 28.380997,
+"lng": 129.492585,
+"name": "スナックつぼみ"
 },
 {
 "amenity": "pub",
@@ -7507,6 +8242,30 @@
 },
 {
 "amenity": "pub",
+"id": "on5885017099",
+"lat": 26.68199,
+"lng": 127.97588,
+"name": "Snack cafe",
+"name:en": "Snack cafe Ai"
+},
+{
+"amenity": "pub",
+"id": "on5885046585",
+"lat": 26.682741,
+"lng": 127.974228,
+"name": "スナック道",
+"name:en": "Snack road"
+},
+{
+"amenity": "pub",
+"id": "on5885046785",
+"lat": 26.682701,
+"lng": 127.97402,
+"name": "スナック喫茶ルミ",
+"name:en": "Snack cafe Rumi"
+},
+{
+"amenity": "pub",
 "id": "on5887260023",
 "lat": 35.264163,
 "lng": 136.255513,
@@ -8002,6 +8761,48 @@
 "name": "スナックＨＡＮＡ"
 },
 {
+"amenity": "bar",
+"id": "on6191332175",
+"lat": 33.620497,
+"lng": 130.425162,
+"name": "スナックK"
+},
+{
+"amenity": "bar",
+"id": "on6191332176",
+"lat": 33.620451,
+"lng": 130.425138,
+"name": "スナックガス燈"
+},
+{
+"amenity": "bar",
+"id": "on6194192500",
+"lat": 33.618195,
+"lng": 130.426151,
+"name": "スナック瞳"
+},
+{
+"amenity": "bar",
+"id": "on6197708236",
+"lat": 33.615898,
+"lng": 130.422731,
+"name": "スナック赤ぼっち"
+},
+{
+"amenity": "bar",
+"id": "on6198543156",
+"lat": 33.617906,
+"lng": 130.423427,
+"name": "スナックM"
+},
+{
+"amenity": "bar",
+"id": "on6239033694",
+"lat": 33.621022,
+"lng": 130.42023,
+"name": "スナック楽園"
+},
+{
 "amenity": "pub",
 "id": "on6239135081",
 "lat": 35.109201,
@@ -8035,11 +8836,36 @@
 "name": "スナックまいせん"
 },
 {
+"amenity": "bar",
+"id": "on6261141166",
+"lat": 33.614041,
+"lng": 130.434445,
+"name": "スナックはる"
+},
+{
 "amenity": "pub",
 "id": "on6288538691",
 "lat": 35.939813,
 "lng": 139.60931,
 "name": "スナック心心"
+},
+{
+"amenity": "bar",
+"id": "on6312162515",
+"lat": 33.313453,
+"level": "1",
+"lng": 130.51234,
+"name": "スナックかおる",
+"outdoor_seating": "no"
+},
+{
+"amenity": "bar",
+"id": "on6312167101",
+"lat": 33.313454,
+"level": "1",
+"lng": 130.512381,
+"name": "和風スナック幸竹",
+"outdoor_seating": "no"
 },
 {
 "amenity": "pub",
@@ -8316,6 +9142,13 @@
 "lat": 35.43873,
 "lng": 139.363944,
 "name": "カジュアルスナック LUXOR"
+},
+{
+"amenity": "bar",
+"id": "on6747595132",
+"lat": 33.544302,
+"lng": 130.398748,
+"name": "スナック弥生"
 },
 {
 "amenity": "bar",
@@ -9276,6 +10109,13 @@
 "name": "カラオケ スナック 夢"
 },
 {
+"amenity": "bar",
+"id": "on7106032485",
+"lat": 32.741599,
+"lng": 129.875492,
+"name": "スナック　喫茶　どん底"
+},
+{
 "amenity": "pub",
 "id": "on7111486004",
 "lat": 34.728987,
@@ -10172,6 +11012,13 @@
 "name": "スナック和"
 },
 {
+"amenity": "pub",
+"id": "on7875150588",
+"lat": 25.832929,
+"lng": 131.231117,
+"name": "スナック島情"
+},
+{
 "amenity": "bar",
 "id": "on7877007959",
 "lat": 35.487121,
@@ -10884,6 +11731,20 @@
 },
 {
 "amenity": "bar",
+"id": "on8811007671",
+"lat": 33.447392,
+"lng": 129.975472,
+"name": "我楽太閤白馬車（スナック白馬車）"
+},
+{
+"amenity": "bar",
+"id": "on8811008120",
+"lat": 33.446984,
+"lng": 129.972691,
+"name": "スナックちえ"
+},
+{
+"amenity": "bar",
 "id": "on8816965853",
 "lat": 35.381423,
 "lng": 139.920578,
@@ -10895,6 +11756,13 @@
 "lat": 34.670188,
 "lng": 138.046176,
 "name": "スナックあや"
+},
+{
+"amenity": "bar",
+"id": "on8915271065",
+"lat": 33.544659,
+"lng": 130.380553,
+"name": "Snack ふじ"
 },
 {
 "amenity": "bar",
@@ -11037,6 +11905,27 @@
 "name": "居酒屋船唄・スナック北舞"
 },
 {
+"amenity": "bar",
+"id": "on9500741394",
+"lat": 26.220318,
+"lng": 127.714383,
+"name": "スナック　再会"
+},
+{
+"amenity": "bar",
+"id": "on9500741399",
+"lat": 26.219971,
+"lng": 127.719915,
+"name": "スナック　Rookie"
+},
+{
+"amenity": "bar",
+"id": "on9526776110",
+"lat": 33.734178,
+"lng": 130.465341,
+"name": "スナック瑠璃"
+},
+{
 "amenity": "pub",
 "id": "on9577930369",
 "lat": 35.461051,
@@ -11073,6 +11962,13 @@
 },
 {
 "amenity": "bar",
+"id": "on9679493144",
+"lat": 33.543157,
+"lng": 130.381254,
+"name": "SNACK Lupinus"
+},
+{
+"amenity": "bar",
 "id": "on9787091142",
 "lat": 35.579989,
 "level": "0",
@@ -11093,6 +11989,13 @@
 "lat": 35.800281,
 "lng": 139.967603,
 "name": "スナック ラピス"
+},
+{
+"amenity": "pub",
+"id": "on9847979603",
+"lat": 33.542446,
+"lng": 130.380508,
+"name": "スナックはな"
 },
 {
 "addr:block_number": "12",
@@ -11250,6 +12153,12 @@
 "name": "スナック パドック"
 },
 {
+"id": "ow1236750373",
+"lat": 32.938834,
+"lng": 130.556914,
+"name": "スナック桃華"
+},
+{
 "amenity": "bar",
 "id": "ow1237556079",
 "lat": 41.086209,
@@ -11321,10 +12230,45 @@
 },
 {
 "amenity": "bar",
+"id": "ow1382898365",
+"lat": 32.575937,
+"lng": 130.661915,
+"name": "和風スナック暖簾"
+},
+{
+"amenity": "bar",
+"id": "ow1386004668",
+"lat": 32.572459,
+"lng": 130.660304,
+"name": "スナックきらり"
+},
+{
+"amenity": "bar",
+"id": "ow1387420535",
+"lat": 33.835912,
+"lng": 130.735038,
+"name": "スナック 夢姫"
+},
+{
+"amenity": "bar",
 "id": "ow1395249277",
 "lat": 36.323449,
 "lng": 139.238725,
 "name": "スナック ありがとう"
+},
+{
+"amenity": "bar",
+"id": "ow1429245127",
+"lat": 33.839437,
+"lng": 130.733914,
+"name": "スナック&カラオケ あうる"
+},
+{
+"amenity": "bar",
+"id": "ow1431633706",
+"lat": 33.838382,
+"lng": 130.734378,
+"name": "スナック喫茶リンプル"
 },
 {
 "amenity": "restaurant",
@@ -11356,6 +12300,20 @@
 "lat": 36.2279,
 "lng": 136.199953,
 "name": "カラオケスナック HONEY♪"
+},
+{
+"amenity": "bar",
+"id": "ow1594885619",
+"lat": 32.588358,
+"lng": 131.671542,
+"name": "スナック アン"
+},
+{
+"amenity": "bar",
+"id": "ow1594901104",
+"lat": 32.589941,
+"lng": 131.670498,
+"name": "スナックとも"
 },
 {
 "amenity": "bar",
@@ -11931,6 +12889,14 @@
 },
 {
 "amenity": "bar",
+"id": "ow757079981",
+"lat": 32.464609,
+"lng": 131.155575,
+"name": "スナック 美奈登",
+"name:en": "Snack Minato"
+},
+{
+"amenity": "bar",
 "id": "ow762595116",
 "lat": 38.689942,
 "lng": 141.1867,
@@ -12082,6 +13048,14 @@
 "lat": 36.296489,
 "lng": 139.047379,
 "name": "スナック＆喫茶　テルミニ"
+},
+{
+"amenity": "bar",
+"id": "ow899333043",
+"lat": 33.182804,
+"lng": 131.035281,
+"name": "スナック ヨーヨー",
+"outdoor_seating": "no"
 },
 {
 "amenity": "pub",
