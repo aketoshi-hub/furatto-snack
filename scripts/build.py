@@ -8,6 +8,7 @@
 - data/addr.json    緯度経度→都道府県・市区町村（国土地理院）
 - data/muni.json    市区町村の一覧（ホットペッパーの住所を切り分ける用）
 - data/hotpepper.json  ホットペッパーのスナック（Cloudflareのビルドで毎回取る。無ければ使わない）
+- data/opendata.json  自治体の食品営業許可オープンデータから拾ったスナック（collect_opendata.py）
 """
 from __future__ import annotations
 
@@ -204,6 +205,13 @@ def from_hp(h, M):
     return s
 
 
+def from_od(x, M):
+    p, c = split_addr(x["addr"], M)
+    return {"id": x["id"], "src": "od", "name": x["name"], "lat": x["lat"], "lng": x["lng"], "pref": p, "city": c,
+            "addr": x["addr"], "od_org": x.get("org", ""), "od_title": x.get("title", ""), "od_license": x.get("license", ""),
+            "od_page": x.get("page", ""), "approx": x.get("geo") == "gsi"}
+
+
 def norm(n):
     return re.sub(r"(スナック|ｽﾅｯｸ|snack|\s|　|・|＆|&|ー|-)", "", n or "", flags=re.I).lower()
 
@@ -238,6 +246,23 @@ def build_data():
                     h[k] = v
             h["osm_id"] = o["id"]
     spots = hp + [o for o in osm if o["id"] not in used]
+    # 自治体の営業許可データ：すでに載っている店（近くて名前が似ている）は足さない
+    g2 = defaultdict(list)
+    for s in spots:
+        g2[(round(s["lat"], 2), round(s["lng"], 2))].append(s)
+    for x in load(DATA / "opendata.json", []):
+        o = from_od(x, M)
+        nx = norm(o["name"])
+        dup = False
+        for dx in (-0.01, 0, 0.01):
+            for dy in (-0.01, 0, 0.01):
+                for t in g2.get((round(o["lat"] + dy, 2), round(o["lng"] + dx, 2)), []):
+                    nt = norm(t["name"])
+                    if nx and nt and (nx in nt or nt in nx) and dist(o, t) < (400 if o["approx"] else 150):
+                        dup = True
+        if not dup:
+            spots.append(o)
+            g2[(round(o["lat"], 2), round(o["lng"], 2))].append(o)
     for s in spots:
         s["price_max"] = price_max(s.get("price"))
         if s["pref"] not in PREFS:
@@ -449,12 +474,12 @@ def page(path, title, body, desc="", lang="ja", canonical=True, extra_head="", n
     logo = (f'<a class="logo" href="/en/"><span>SNACK</span> OTAKU</a>' if en else f'<a class="logo" href="/">ふらっと<span>スナック</span></a>')
     foot = ("""<footer><div class="wrap">
 <p>Data: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) /
-<a href="http://webservice.recruit.co.jp/" target="_blank" rel="noopener">Powered by HotPepper Web Service</a> / Map tiles: GSI Japan.</p>
+<a href="http://webservice.recruit.co.jp/" target="_blank" rel="noopener">Powered by HotPepper Web Service</a> / municipal open data (food business licences) / Map tiles: GSI Japan.</p>
 <p>Information may be old or wrong. Please check with the bar before you go. We take no responsibility for any trouble.</p>
 <p>Run by <a href="https://www.mirai-agency.com/" target="_blank" rel="noopener">Mirai Agency Inc.</a> · <a href="/about/">About</a></p></div></footer>"""
             if en else """<footer><div class="wrap">
 <p>データ：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>（ODbL）／
-<a href="http://webservice.recruit.co.jp/" target="_blank" rel="noopener">Powered by ホットペッパー Webサービス</a>／地図：国土地理院</p>
+<a href="http://webservice.recruit.co.jp/" target="_blank" rel="noopener">Powered by ホットペッパー Webサービス</a>／自治体の食品営業許可オープンデータ（出典は各店のページ）／地図：国土地理院</p>
 <p>掲載の情報は古かったり違っていることがあります。行く前にお店へ確かめてください。掲載情報によるトラブルの責任は負えません。</p>
 <p>運営：<a href="https://www.mirai-agency.com/" target="_blank" rel="noopener">未来エージェンシー株式会社</a>　<a href="/about/">このサイトについて</a></p></div></footer>""")
     alt = ""
@@ -576,6 +601,14 @@ def shop_page(s, near, nf=None):
     src = "ホットペッパー グルメ" if s["src"] == "hp" else "OpenStreetMap"
     if s.get("osm_id") and s["src"] == "hp":
         src += "・OpenStreetMap"
+    od_note = ""
+    if s["src"] == "od":
+        lic = f"（{e(s['od_license'])}）" if s.get("od_license") else ""
+        src = f'{e(s["od_org"])}「<a href="{e(s["od_page"])}" target="_blank" rel="noopener">{e(s["od_title"])}</a>」{lic}を加工して作成'
+        od_note = ('<p class="notice">'
+                   '📋 自治体が公開している食品営業許可の一覧から載せた店です。わかるのは店名と住所まで。'
+                   '今も営業しているかは、行く前にGoogleマップなどで確かめてください。'
+                   + ('位置は住所から出したおおよその場所です。' if s.get("approx") else '') + '</p>')
     body = f"""<div class="wrap">{crumb}{photo}
 <h1 style="margin:10px 0 2px;font-size:26px;line-height:1.4">{e(s["name"])}</h1>
 <div class="muted">{e(s["pref"])}{e(s["city"])}{(" ・ " + e(s["genre"])) if s.get("genre") else ""}</div>
@@ -583,7 +616,7 @@ def shop_page(s, near, nf=None):
 <div class="chips">{chips}</div>
 <p class="status" id="here">📍 <button class="btn" style="flex:none;padding:4px 10px" onclick="here()">ここから何分？</button></p>
 <div class="actions">{''.join(acts)}</div>
-{NOTICE}
+{od_note}{NOTICE}
 <div class="tiles">{''.join(tiles)}</div>
 {menu_html}
 <h2>地図</h2><div id="map"></div>
@@ -727,7 +760,8 @@ def about_page():
 <h2>データのもと</h2>
 <p>店の位置と名前は <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>（© OpenStreetMap contributors、ODbL）と、
 <a href="http://webservice.recruit.co.jp/" target="_blank" rel="noopener">ホットペッパー Webサービス</a>から。写真・予算・カラオケの有無などはホットペッパー掲載店だけに付いています（画像提供：ホットペッパー グルメ）。
-近くの施設はページを開いたときにOpenStreetMapから読み込みます。地図は国土地理院の地図です。</p>
+このほか、都道府県・市が公開している「食品等営業許可・届出一覧」（オープンデータ）から、店名に「スナック」とある飲食店を足しています。出典の自治体とデータ名は各店のページに書いています。
+近くの施設はOpenStreetMapのデータです。地図は国土地理院の地図です。</p>
 <h2 id="fix">間違い・閉店・掲載の取り下げ</h2>
 <p>閉店や間違い、お店の方で掲載をやめたい場合は、<a href="https://www.mirai-agency.com/" target="_blank" rel="noopener">未来エージェンシーのサイト</a>のお問い合わせからご連絡ください。OpenStreetMapの情報は、誰でも<a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>で直せます。直した内容は毎月1回このサイトに反映します。</p>
 <h2>ご注意</h2><p>営業時間・料金・カラオケの有無は変わります。行く前にお店に確かめてください。掲載情報によるトラブルの責任は負いかねます。お酒は20歳になってから。飲んだら運転しないでください。</p>
@@ -839,6 +873,7 @@ def en_shop_page(s, near, nf=None):
 <div id="near" class="near-list">{fac_html(nf, en=True)}</div>
 <h2>More snack bars nearby</h2>{f'<div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
 <p>{GBTN.format(u=gsearch("スナック", s["lat"], s["lng"]), t="See every snack bar around here on Google Maps")}</p>
+{'<p class="muted">Listed from a municipal food-business licence list (' + e(s.get("od_org","")) + '). We only know the name and address; check Google Maps to see if it is still open.</p>' if s["src"] == "od" else ''}
 <p class="muted" style="margin-top:20px"><a href="{surl(s)}">日本語ページ</a> · New to snack bars? Read <a href="/en/guide/walking-in/">Walking in as a first-timer</a>.</p></div>
 <script>window.SHOP={{lat:{s["lat"]},lng:{s["lng"]},name:{json.dumps(s["name"], ensure_ascii=False)}}};window.LANG="en";</script>
 <script src="/static/shop.js" defer></script>"""
@@ -958,8 +993,10 @@ def main():
         (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     else:
         (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    hp = sum(1 for s in spots if s["src"] == "hp")
-    print(f"spots {len(spots)} (hotpepper {hp}, osm {len(spots) - hp}), pages {len(urls)}")
+    c = defaultdict(int)
+    for s in spots:
+        c[s["src"]] += 1
+    print(f"spots {len(spots)} (hotpepper {c['hp']}, osm {c['osm']}, opendata {c['od']}), pages {len(urls)}")
 
 
 if __name__ == "__main__":
