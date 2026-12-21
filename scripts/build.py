@@ -207,6 +207,14 @@ def from_hp(h, M):
 
 def from_od(x, M):
     p, c = split_addr(x["addr"], M)
+    if not p:  # 「佐世保市…」のように県が無い住所は、市区町村名から県を当てる
+        hit = {(pp, cc) for pp, cs in M.items() for cc in cs if x["addr"].startswith(cc)}
+        if not hit:
+            m = re.match(r"(.+?市)(.+?区)?", x["addr"])
+            if m:
+                hit = {(pp, m.group(0)) for pp, cs in M.items() for cc in cs if cc.startswith(m.group(1))}
+        if len({h[0] for h in hit}) == 1:
+            p, c = sorted(hit, key=lambda h: -len(h[1]))[0]
     return {"id": x["id"], "src": "od", "name": x["name"], "lat": x["lat"], "lng": x["lng"], "pref": p, "city": c,
             "addr": x["addr"], "od_org": x.get("org", ""), "od_title": x.get("title", ""), "od_license": x.get("license", ""),
             "od_page": x.get("page", ""), "approx": x.get("geo") == "gsi"}
