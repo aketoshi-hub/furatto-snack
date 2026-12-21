@@ -12,7 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "raw" / "osm"
-FILTERS = ["nwr/amenity", "nwr/shop", "nwr/bar", "nwr/leisure", "nwr/building=commercial,retail"]
+FILTERS = ["nwr/amenity", "nwr/shop", "nwr/bar", "nwr/leisure", "nwr/building=commercial,retail", "nwr/railway=station",
+           "nwr/tourism=hotel,guest_house,hostel,motel"]
 
 WORD = re.compile(r"(スナック|ｽﾅｯｸ|スナツク|snack)", re.I)
 NOT = re.compile(r"(スナックコーナー|スナック菓子|スナックフード|snack ?corner|snack ?food|スナックショップ|フードコート|"
@@ -37,6 +38,30 @@ def wanted(t: dict) -> bool:
     if t.get("highway") or t.get("railway"):
         return False
     return True
+
+
+def facility(t: dict):
+    """近くの施設の種類。スナックの店ページに「近くの駅・コンビニ…」として出す。"""
+    a, sh, to = t.get("amenity", ""), t.get("shop", ""), t.get("tourism", "")
+    if t.get("railway") == "station" and t.get("name"):
+        return "station"
+    if sh == "convenience":
+        return "conv"
+    if to in ("hotel", "guest_house", "hostel", "motel") and t.get("name"):
+        return "hotel"
+    if a in ("restaurant", "fast_food") and re.search(r"ramen|noodle", t.get("cuisine", "")) and t.get("name"):
+        return "ramen"
+    if a in ("atm", "bank"):
+        return "atm"
+    if a == "taxi":
+        return "taxi"
+    if a == "karaoke_box":
+        return "karaoke"
+    if a == "public_bath" and t.get("name"):
+        return "bath"
+    if a == "police":
+        return "police"
+    return None
 
 
 def centroid(g):
@@ -67,7 +92,7 @@ def main():
     subprocess.run(["osmium", "tags-filter", "-O", "-o", f"/tmp/{region}-f.osm.pbf", str(pbf), *FILTERS], check=True)
     subprocess.run(["osmium", "export", "-O", "-f", "geojsonseq", "--add-unique-id=type_id", "-o", f"/tmp/{region}.geojsonseq",
                     f"/tmp/{region}-f.osm.pbf"], check=True)
-    uniq = {}
+    uniq, fac = {}, []
     with open(f"/tmp/{region}.geojsonseq", encoding="utf-8") as f:
         for line in f:
             line = line.strip().lstrip("\x1e")
@@ -76,6 +101,12 @@ def main():
             ft = json.loads(line)
             t = ft.get("properties") or {}
             uid = ft.get("id") or ""
+            fk = facility(t)
+            if fk:
+                c = centroid(ft["geometry"])
+                if c:
+                    nm = t.get("name") or t.get("brand") or t.get("operator") or ""
+                    fac.append([fk, nm, t.get("name:en", ""), round(c[0], 5), round(c[1], 5)])
             if not uid or not wanted(t):
                 continue
             c = centroid(ft["geometry"])
@@ -93,7 +124,9 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     with gzip.open(OUT / f"r-{region}.json.gz", "wt", encoding="utf-8") as f:
         json.dump(list(uniq.values()), f, ensure_ascii=False)
-    print(region, len(uniq))
+    with gzip.open(OUT / f"f-{region}.json.gz", "wt", encoding="utf-8") as f:
+        json.dump(fac, f, ensure_ascii=False, separators=(",", ":"))
+    print(region, len(uniq), "facilities", len(fac))
 
 
 if __name__ == "__main__":

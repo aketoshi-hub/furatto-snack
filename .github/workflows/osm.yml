@@ -25,7 +25,7 @@ jobs:
       - name: 抜き出す
         run: python3 scripts/osm_snack.py ${{ matrix.region }}
       - name: 保存
-        run: bash scripts/save.sh "OSMのスナック（${{ matrix.region }}）" data/raw/osm/r-${{ matrix.region }}.json.gz
+        run: bash scripts/save.sh "OSMのスナック（${{ matrix.region }}）" data/raw/osm/r-${{ matrix.region }}.json.gz data/raw/osm/f-${{ matrix.region }}.json.gz
   merge:
     needs: osm
     if: always()

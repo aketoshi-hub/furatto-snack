@@ -249,6 +249,65 @@ def build_data():
     return spots
 
 
+FAC = [("station", "🚉 駅", "🚉 Station", 1000), ("conv", "🏪 コンビニ", "🏪 Convenience store", 500),
+       ("hotel", "🏨 ホテル・宿", "🏨 Hotel", 800), ("ramen", "🍜 シメのラーメン", "🍜 Late-night ramen", 600),
+       ("atm", "🏧 ATM・銀行", "🏧 ATM / bank", 500), ("taxi", "🚕 タクシー乗り場", "🚕 Taxi stand", 800),
+       ("karaoke", "🎤 カラオケボックス", "🎤 Karaoke box", 600), ("bath", "♨ 銭湯・温泉", "♨ Bathhouse", 1000),
+       ("police", "👮 交番", "👮 Police box", 800)]
+FAC_DEF = {"atm": ("ATM", "ATM"), "taxi": ("タクシー乗り場", "Taxi stand"), "police": ("交番", "Police box"), "conv": ("コンビニ", "Convenience store")}
+
+
+def load_facilities():
+    import gzip
+    grid = defaultdict(list)
+    for f in sorted((DATA / "raw" / "osm").glob("f-*.json.gz")):
+        for k, nm, en, la, lo in json.load(gzip.open(f, "rt", encoding="utf-8")):
+            grid[(int(la * 100), int(lo * 100))].append((k, nm, en, la, lo))
+    return grid
+
+
+def nearby_fac(s, grid):
+    gy, gx = int(s["lat"] * 100), int(s["lng"] * 100)
+    by = defaultdict(list)
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            for k, nm, en, la, lo in grid.get((gy + dy, gx + dx), []):
+                d = dist(s, {"lat": la, "lng": lo})
+                by[k].append((d, nm, en, la, lo))
+    out = {}
+    for k, _j, _e, r in FAC:
+        seen, l = set(), []
+        for x in sorted(by.get(k, [])):
+            if x[0] > r:
+                break
+            key = x[1] or f"{x[3]:.4f}"
+            if key in seen:
+                continue
+            seen.add(key)
+            l.append(x)
+            if len(l) == 3:
+                break
+        if l:
+            out[k] = l
+    return out
+
+
+def fac_html(nf, en=False):
+    if not nf:
+        return ('<p class="muted">No data for this area yet.</p>' if en else '<p class="muted">この辺りの施設の情報はまだありません。</p>')
+    parts = []
+    for k, j, e_, _r in FAC:
+        if k not in nf:
+            continue
+        lis = ""
+        for d, nm, en_n, la, lo in nf[k]:
+            label = (en and en_n) or nm or FAC_DEF.get(k, ("", ""))[1 if en else 0]
+            mins = f"{walk_min(d)} min" if en else f"徒歩{walk_min(d)}分"
+            lis += f'<li><a target="_blank" rel="noopener" href="{walkdir(la, lo)}">{e(label)}</a><span>{mins}</span></li>'
+        parts.append(f'<div class="near-cat"><b>{e_ if en else j}</b><ul>{lis}</ul></div>')
+    return "".join(parts)
+
+
 def mood(s, en=False):
     """ふんいきの目印。データにあるものだけ。"""
     out = []
@@ -450,7 +509,7 @@ def leaflet_head():
 
 # ---------- 店のページ ----------
 
-def shop_page(s, near):
+def shop_page(s, near, nf=None):
     tiles = []
 
     def tile(k, v, sub=""):
@@ -517,8 +576,8 @@ def shop_page(s, near):
 <div class="tiles">{''.join(tiles)}</div>
 {menu_html}
 <h2>地図</h2><div id="map"></div>
-<h2>近くの施設・店</h2><p class="muted">駅・コンビニ・ホテル・シメのラーメン・ATMなど。OpenStreetMapから今読み込んでいます。</p>
-<div id="near" class="near-list"><p class="muted">読み込み中…</p></div>
+<h2>近くの施設・店</h2><p class="muted">駅・コンビニ・ホテル・シメのラーメン・ATMなど。名前を押すと徒歩ルートが開きます（OpenStreetMapより）。</p>
+<div id="near" class="near-list">{fac_html(nf)}</div>
 {f'<h2>近くのスナック</h2><div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
 <p class="muted" style="margin-top:20px">情報のもと：{src}。間違いや閉店に気づいたら<a href="/about/#fix">こちら</a>から教えてください。</p>
 </div>
@@ -713,7 +772,7 @@ def show_card():
             f'<table style="width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px">{rows}</table>')
 
 
-def en_shop_page(s, near):
+def en_shop_page(s, near, nf=None):
     tiles = []
 
     def tile(k, v, sub=""):
@@ -757,8 +816,8 @@ def en_shop_page(s, near):
 {f'<h2>Price notes (Japanese)</h2><p lang="ja">{e(memo)}</p><p class="muted">Copied from the listing. Prices change — ask at the door.</p>' if memo else ''}
 {show_card()}
 <h2>Map</h2><div id="map"></div>
-<h2>Nearby</h2><p class="muted">Station, convenience store, hotel, late-night ramen, ATM, taxi stand — loaded live from OpenStreetMap.</p>
-<div id="near" class="near-list"><p class="muted">Loading…</p></div>
+<h2>Nearby</h2><p class="muted">Station, convenience store, hotel, late-night ramen, ATM, taxi stand. Tap a name for walking directions (from OpenStreetMap).</p>
+<div id="near" class="near-list">{fac_html(nf, en=True)}</div>
 {f'<h2>More snack bars nearby</h2><div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
 <p class="muted" style="margin-top:20px"><a href="{surl(s)}">日本語ページ</a> · New to snack bars? Read <a href="/en/guide/walking-in/">Walking in as a first-timer</a>.</p></div>
 <script>window.SHOP={{lat:{s["lat"]},lng:{s["lng"]},name:{json.dumps(s["name"], ensure_ascii=False)}}};window.LANG="en";</script>
@@ -822,15 +881,17 @@ def main():
     for x in spots:
         if x.get("english"):
             x["flags"] |= F_ENPAGE
+    fgrid = load_facilities()
     urls = ["/", "/near/", "/guide/", "/about/", "/en/", "/en/near/", "/en/guide/", "/en/glossary/"]
     for s in spots:
         gy, gx = int(s["lat"] * 100), int(s["lng"] * 100)
         cand = [(dist(s, o), o) for dy in (-1, 0, 1) for dx in (-1, 0, 1) for o in grid.get((gy + dy, gx + dx), []) if o is not s]
         near = sorted((c for c in cand if c[0] < 1000), key=lambda c: c[0])[:8]
-        write(surl(s), shop_page(s, near))
+        nf = nearby_fac(s, fgrid)
+        write(surl(s), shop_page(s, near, nf))
         urls.append(surl(s))
         if s["flags"] & F_ENPAGE:
-            write(f"/en/s/{s['id']}/", en_shop_page(s, near))
+            write(f"/en/s/{s['id']}/", en_shop_page(s, near, nf))
             urls.append(f"/en/s/{s['id']}/")
     for pref, items in by_pref.items():
         bc = defaultdict(list)
