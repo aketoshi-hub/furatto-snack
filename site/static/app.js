@@ -77,6 +77,12 @@ ${EN && s[11] ? `<div class="meta">${esc(s[11])}</div>` : ""}${dd}<div class="me
 <div class="btns"><a class="btn" href="${url}">${T.det}</a><a class="btn walk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${s[2]},${s[3]}&travelmode=walking">${T.walk}</a></div></div></div>`;
     }).join("");
     $("more").hidden = list.length <= shown;
+    const g = document.getElementById("gmore");
+    if (g) {
+      const gq = me ? `https://www.google.com/maps/search/${encodeURIComponent("スナック")}/@${me[0]},${me[1]},16z`
+        : `https://www.google.com/maps/search/${encodeURIComponent("スナック " + (window.PREFS[pref - 1] || "") + " " + q)}`;
+      g.href = gq; g.hidden = false;
+    }
     drawMap(list.slice(0, 500));
   }
 

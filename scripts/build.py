@@ -78,6 +78,15 @@ def dist(a, b):
     return math.hypot(dx, dy)
 
 
+def gsearch(q, lat=None, lng=None):
+    base = "https://www.google.com/maps/search/" + urllib.parse.quote(q)
+    return base + (f"/@{lat},{lng},15z" if lat is not None else "")
+
+
+GBTN = ('<a class="btn" style="flex:none;background:#fff7d1;border-color:#f1dd8a" target="_blank" rel="noopener" href="{u}">'
+        '🔎 {t}</a>')
+
+
 def walk_min(m):
     return max(1, round(m * 1.25 / 80))
 
@@ -580,7 +589,8 @@ def shop_page(s, near, nf=None):
 <h2>地図</h2><div id="map"></div>
 <h2>近くの施設・店</h2><p class="muted">駅・コンビニ・ホテル・シメのラーメン・ATMなど。名前を押すと徒歩ルートが開きます（OpenStreetMapより）。</p>
 <div id="near" class="near-list">{fac_html(nf)}</div>
-{f'<h2>近くのスナック</h2><div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
+<h2>近くのスナック</h2>{f'<div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
+<p>{GBTN.format(u=gsearch("スナック", s["lat"], s["lng"]), t="この辺りのスナックをGoogleマップでも見る")}</p>
 <p class="muted" style="margin-top:20px">情報のもと：{src}。間違いや閉店に気づいたら<a href="/about/#fix">こちら</a>から教えてください。</p>
 </div>
 <script>window.SHOP={{lat:{s["lat"]},lng:{s["lng"]},name:{json.dumps(s["name"], ensure_ascii=False)}}};window.LANG="ja";</script>
@@ -607,6 +617,7 @@ def pref_page(pref, items, cities):
     body = f"""<div class="wrap"><div class="crumb"><a href="/">トップ</a> › {e(pref)}</div>
 <h1 style="font-size:26px;margin:10px 0">{e(pref)}のスナック <small class="muted">{len(items)}軒</small></h1>
 <p><a class="bigbtn" href="/near/?pref={n}">🗺 地図で{e(pref)}をさがす</a></p>
+<p>{GBTN.format(u=gsearch("スナック " + pref), t=f"{pref}のスナックをGoogleマップでも見る")}</p>
 <h2>市区町村からさがす</h2><div class="citylist">{cl}</div>
 <h2>{e(pref)}のスナック（写真・情報の多い順）</h2>{list_body(top)}
 {NOTICE}</div>"""
@@ -619,6 +630,8 @@ def city_page(pref, city, items):
     body = f"""<div class="wrap"><div class="crumb"><a href="/">トップ</a> › <a href="{aurl(pref)}">{e(pref)}</a> › {e(city)}</div>
 <h1 style="font-size:26px;margin:10px 0">{e(city)}のスナック <small class="muted">{len(items)}軒</small></h1>
 <p><a class="bigbtn" href="/near/?pref={n}&q={urllib.parse.quote(city)}">🗺 地図で見る・絞り込む</a></p>
+<p>{GBTN.format(u=gsearch("スナック " + pref + city), t=f"{city}のスナックをGoogleマップでも見る")}</p>
+<p class="muted">このサイトに載っていない店も、Googleマップならたいてい出てきます。</p>
 {NOTICE}{list_body(items)}</div>"""
     return page(aurl(pref, city), f"{city}（{pref}）のスナック {len(items)}軒｜{SITE_NAME}", body,
                 f"{pref}{city}のスナック{len(items)}軒。ねだん・カラオケ・営業時間・写真・歩いての道案内・近くのコンビニやホテル。")
@@ -638,7 +651,9 @@ def app_page(en=False):
 <div class="grp"><label><input type="checkbox" data-f="1"> Karaoke</label><label><input type="checkbox" data-f="2"> English OK</label>
 <label><input type="checkbox" data-f="4"> Cards</label><label><input type="checkbox" data-f="8"> Non-smoking</label>
 <label><input type="checkbox" data-f="16"> With photo</label><label><input type="checkbox" data-f="128"> Open late</label></div></div>
-<div id="map"></div><p class="status" id="status"></p><div class="cards" id="list"></div><button class="more" id="more" hidden>Show more</button>
+<div id="map"></div><p class="status" id="status"></p>
+<p><a id="gmore" hidden class="btn" style="background:#fff7d1;border-color:#f1dd8a" target="_blank" rel="noopener" href="#">🔎 See every snack bar around here on Google Maps</a></p>
+<div class="cards" id="list"></div><button class="more" id="more" hidden>Show more</button>
 NOTICE</div>""".replace("NOTICE", NOTICE_EN)
         opts = "".join(f'<option value="{i + 1}">{p}</option>' for i, p in enumerate(PREFS_EN))
     else:
@@ -652,7 +667,9 @@ NOTICE</div>""".replace("NOTICE", NOTICE_EN)
 <div class="grp"><label><input type="checkbox" data-f="1"> カラオケあり</label><label><input type="checkbox" data-f="2"> 英語OK</label>
 <label><input type="checkbox" data-f="4"> カード可</label><label><input type="checkbox" data-f="8"> 禁煙</label><label><input type="checkbox" data-f="256"> たばこOK</label>
 <label><input type="checkbox" data-f="16"> 写真あり</label><label><input type="checkbox" data-f="128"> 深夜も営業</label><label><input type="checkbox" data-f="64"> 飲み放題</label></div></div>
-<div id="map"></div><p class="status" id="status"></p><div class="cards" id="list"></div><button class="more" id="more" hidden>もっと見る</button>
+<div id="map"></div><p class="status" id="status"></p>
+<p><a id="gmore" hidden class="btn" style="background:#fff7d1;border-color:#f1dd8a" target="_blank" rel="noopener" href="#">🔎 このあたりのスナックをGoogleマップでも見る（載っていない店も出ます）</a></p>
+<div class="cards" id="list"></div><button class="more" id="more" hidden>もっと見る</button>
 NOTICE</div>""".replace("NOTICE", NOTICE)
         opts = "".join(f'<option value="{i + 1}">{p}</option>' for i, p in enumerate(PREFS))
     body = body.replace("PREFOPTS", opts)
@@ -820,7 +837,8 @@ def en_shop_page(s, near, nf=None):
 <h2>Map</h2><div id="map"></div>
 <h2>Nearby</h2><p class="muted">Station, convenience store, hotel, late-night ramen, ATM, taxi stand. Tap a name for walking directions (from OpenStreetMap).</p>
 <div id="near" class="near-list">{fac_html(nf, en=True)}</div>
-{f'<h2>More snack bars nearby</h2><div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
+<h2>More snack bars nearby</h2>{f'<div class="near-cat"><ul>{nb}</ul></div>' if nb else ''}
+<p>{GBTN.format(u=gsearch("スナック", s["lat"], s["lng"]), t="See every snack bar around here on Google Maps")}</p>
 <p class="muted" style="margin-top:20px"><a href="{surl(s)}">日本語ページ</a> · New to snack bars? Read <a href="/en/guide/walking-in/">Walking in as a first-timer</a>.</p></div>
 <script>window.SHOP={{lat:{s["lat"]},lng:{s["lng"]},name:{json.dumps(s["name"], ensure_ascii=False)}}};window.LANG="en";</script>
 <script src="/static/shop.js" defer></script>"""
@@ -835,7 +853,7 @@ def en_city_page(c):
     dl = "".join(f'<a class="btn" style="flex:none" href="/en/near/?c={la},{lo}&r=600">📍 {e(n)}</a>' for n, la, lo in c["districts"])
     body = f"""<section class="hero"><div class="wrap"><h1>{c["icon"]} Snack bars in <em>{e(c["name"])}</em></h1><p>{e(c["lead"])}</p>
 <a class="bigbtn" href="/en/near/?c={lat},{lng}&r={c["radius"]}">🗺 Map of {len(items)} bars</a></div></section>
-<div class="wrap"><h2>Jump to a district</h2><div style="display:flex;flex-wrap:wrap;gap:6px">{dl}</div>
+<div class="wrap"><p>{GBTN.format(u=gsearch("スナック", lat, lng), t="See every snack bar here on Google Maps")}</p><h2>Jump to a district</h2><div style="display:flex;flex-wrap:wrap;gap:6px">{dl}</div>
 <article class="guide">{c["html"]}</article>
 <h2>Snack bars in {e(c["name"])}</h2><p class="muted">English-friendly and bars with photos first. Names are shown in Japanese, as on the signboard.</p>
 {list_body(items, en=True, limit=200)}
